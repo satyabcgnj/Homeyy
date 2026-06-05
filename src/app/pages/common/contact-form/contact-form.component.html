@@ -1,0 +1,59 @@
+<section class="contact-section">
+    <div class="container contact-wrapper">
+        <div class="contact-info">
+            <p class="tag">Contact Our Team</p>
+            <h2 class="title">Get In Touch With Us</h2>
+            <p class="desc">Have questions or need support? Fill out the form and our team will respond quickly to
+                assist you with your AI and digital solutions needs.</p>
+        </div>
+
+        <div class="contact-form">
+
+            <form [formGroup]="contact_Form">
+                <div class="form-grid">
+                    <div>
+                        <input type="text" placeholder="First name here" formControlName="Name">
+                        <div *ngIf="Submitted && this.contact_Form.get('Name').hasError('required')"
+                            class="invalid_feedback">
+                            First name is required.</div>
+                    </div>
+
+                    <div>
+                        <input type="text" placeholder="Last name here" formControlName="Last_Name">
+                        <div *ngIf="Submitted && this.contact_Form.get('Last_Name').hasError('required')"
+                            class="invalid_feedback">
+                            Last name is required.</div>
+                    </div>
+
+                    <div>
+                        <input type="email" placeholder="Add email id" formControlName="Email">
+                        <div *ngIf="Submitted && this.contact_Form.get('Email').hasError('required')"
+                            class="invalid_feedback"> Email is required.</div>
+                        <div *ngIf="Submitted && this.contact_Form.get('Email').hasError('pattern')"
+                            class="invalid_feedback"> Email must be a valid email address</div>
+                    </div>
+
+                    <div>
+                        <input type="text" placeholder="How can we help you?" formControlName="Mobile" maxlength="10">
+                        <div *ngIf="Submitted && this.contact_Form.get('Mobile').hasError('required')"
+                            class="invalid_feedback">
+                            This field is required.</div>
+                    </div>
+
+                </div>
+
+                <textarea placeholder="Comments" formControlName="Msg"></textarea>
+
+                <button class="quote-btn">
+                    <span>GET A QUOTE</span>
+                    <i class="corner top-left"></i>
+                    <i class="corner bottom-right"></i>
+                </button>
+
+            </form>
+
+        </div>
+    </div>
+</section>
+
+

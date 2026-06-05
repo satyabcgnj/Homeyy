@@ -1,0 +1,123 @@
+<section class="quote-section">
+  <div class="card">
+
+    <div class="progress">
+      <div class="bar" [style.width.%]="(step / totalSteps) * 100"></div>
+    </div>
+
+    <div class="content">
+
+      <div class="left">
+
+        <div *ngIf="step === 1">
+          <h2>Get Free Quotes on <br> New, Affordable Roofing</h2>
+          <p>The fastest way to compare roofing prices. Get a free quote on new roofing for your home.</p>
+          <label>Zip Code</label>
+          <div class="input-group">
+            <input [(ngModel)]="form.zip" placeholder="Enter Zip Code">
+            <button (click)="nextStep()">➤</button>
+          </div>
+        </div>
+
+        <div *ngIf="step === 2">
+          <h2>What do you need help with?</h2>
+          <div class="options full">
+            <button (click)="select('Install')">Roof Install</button>
+            <button (click)="select('Replace')">Roof Replace</button>
+            <button (click)="select('Repair')">Roof Repair</button>
+          </div>
+        </div>
+
+        <div *ngIf="step === 3">
+          <h2>What type of roofing do you need?</h2>
+          <div class="options full">
+            <button (click)="select('Urgent')">Asphalt Shingle</button>
+            <button (click)="select('Later')">Cedar Shake</button>
+            <button (click)="select('Later')">Metal</button>
+            <button (click)="select('Later')">Tar</button>
+            <button (click)="select('Later')">Tile</button>
+            <button (click)="select('Later')">Natural Slate</button>
+          </div>
+        </div>
+
+
+        <div *ngIf="step === 4">
+          <h2>How soon do you want to start?</h2>
+          <div class="options full">
+            <button (click)="select('Urgent')">Immediately</button>
+            <button (click)="select('Later')">Within 6 months</button>
+            <button (click)="select('Later')">Not sure</button>
+          </div>
+        </div>
+
+
+        <div *ngIf="step === 5">
+          <h2>Do you own your home?</h2>
+          <div class="options full">
+            <button (click)="select('Urgent')">Yes</button>
+            <button (click)="select('Later')">No</button>
+          </div>
+        </div>
+
+        <div *ngIf="step === 6" class="step form-step">
+          <h2>You're almost there!</h2>
+          <div class="form-group">
+            <label>First Name</label>
+            <input type="text" [(ngModel)]="form.firstName" placeholder="Enter first name">
+          </div>
+
+          <div class="form-group">
+            <label>Last Name</label>
+            <input type="text" [(ngModel)]="form.lastName" placeholder="Enter last name">
+          </div>
+          <button class="next-btn" (click)="submitForm()">Next</button>
+        </div>
+
+
+          <div *ngIf="step === 7" class="step form-step">
+          <h2>Contact Details</h2>
+          <div class="form-group">
+            <label>Address</label>
+            <input type="text" [(ngModel)]="form.address" placeholder="Enter address">
+          </div>
+
+          <div class="form-group">
+            <label>zipcode</label>
+            <input type="text" [(ngModel)]="form.zipcode" placeholder="Enter zipcode">
+          </div>
+
+          <div class="form-group">
+            <label>Email</label>
+            <input type="text" [(ngModel)]="form.email" placeholder="Enter Email">
+          </div>
+
+          <button class="next-btn" (click)="submit_Form()">Next</button>
+        </div>
+
+        <div *ngIf="step === 8" class="final">
+          <h2>Thank You 🎉</h2>
+          <p>We’ll connect you with contractors shortly.</p>
+        </div>
+
+      </div>
+
+      <div class="right">
+        <div class="hero_popup_image">
+
+          <img src="../../../../assets/images/services/image_shape.png" class="radius_shape">
+
+          <div class="popup_image">
+            <picture>
+              <source 
+                type="image/webp">
+              <img [src]="imageUrl" alt="Roofing">
+            </picture>
+          </div>
+
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+

@@ -1,0 +1,51 @@
+import { Component, OnInit } from '@angular/core';
+import { FormBuilder, FormGroup, Validators } from '@angular/forms';
+import { CommonService } from 'src/app/services/common.service';
+
+@Component({
+  selector: 'app-contact-form',
+  templateUrl: './contact-form.component.html',
+  styleUrls: ['./contact-form.component.scss'],
+})
+export class ContactFormComponent implements OnInit {
+  contact_Form: any = FormGroup;
+  Submitted: boolean = false;
+
+  constructor(
+    private FB: FormBuilder,
+    public CF:CommonService
+  ) {
+
+  }
+
+  ngOnInit(): void {
+    this.contact_Form = this.FB.group({
+      Name: ['', [Validators.required]],
+      Last_Name: ['', [Validators.required]],
+      Email: ['', [Validators.required, Validators.pattern(/^\w+([\.-]?\w+)*@\w+([\.-]?\w+)*(\.\w{2,3})+$/)]],
+      Mobile: ['', [Validators.required]],
+      Msg:['']
+    })
+  }
+
+
+   Submit() {
+    this.Submitted = true;
+    if (this.contact_Form.valid) {
+      this.Submitted = false;
+      this.CF.SwalSuccess('Our representative will reach out to you soon.','Thank you')
+      this.contact_Form.reset();
+    } else {
+
+    }
+  }
+}
+
+
+
+
+
+
+
+
+

@@ -1,0 +1,80 @@
+.grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  text-align: center;
+}
+
+.item {
+  padding: 50px 20px;
+  position: relative;
+}
+
+.item::after {
+  content: "";
+  position: absolute;
+  right: 0;
+     top: 15%;
+    height: 70%;
+  width: 1.5px;
+  background: #ff6a00;
+  opacity: 0.6;
+}
+
+.item:last-child::after {
+  display: none;
+}
+
+.icon-wrap {
+  width: 110px;
+  height: 110px;
+  margin: auto;
+  border-radius: 50%;
+  border: 1.5px dotted #ff6a00;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.icon {
+  width: 90px;
+  height: 90px;
+  background: #274b5f;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.icon svg {
+  width: 32px;
+  height: 32px;
+  stroke: #fff;
+  fill: none;
+  stroke-width: 2;
+}
+
+.item h3 {
+  margin-top: 22px;
+  font-size: 20px;
+  font-weight: 600;
+  color: #1f2933;
+}
+
+.item p {
+  margin-top: 12px;
+  color: #6b7280;
+  font-size: 15px;
+  line-height: 1.8;
+}
+
+.hours {
+  text-align: center;
+  margin: 55px;
+  font-size: 17px;
+  color: #444;
+}
+
+.hours strong {
+  font-weight: 600;
+  color: #222;
+}

@@ -1,0 +1,42 @@
+<section id="Header">
+    <div class="container-fluid">
+        <nav class="navbar navbar-expand-lg navbar-dark bg-dark">
+
+            <div class="nav-left">
+                <img class="img_height" src="../../../assets/images/logo.png" [routerLink]="['/']"
+                    style="cursor:pointer;" />
+            </div>
+
+            <!-- TOGGLER -->
+            <button class="navbar-toggler" (click)="toggleNavbar()">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+
+            <!-- CENTER + RIGHT -->
+            <div class="collapse navbar-collapse" [ngClass]="{ show: isCollapsed }">
+
+                <!-- CENTER: MENU -->
+                <ul class="navbar-nav nav-center">
+                    <li class="nav-item" *ngFor="let item of navItems" routerLinkActive="active">
+                        <a class="nav-link" [routerLink]="item.link">
+                            <span>{{ item.label }}</span>
+                        </a>
+                    </li>
+                </ul>
+
+                <!-- RIGHT: BUTTON -->
+                <div class="nav-right">
+                    <button class="quote-btn">
+                        <span>GET A QUOTE</span>
+                        <i class="corner top-left"></i>
+                        <i class="corner bottom-right"></i>
+                    </button>
+                </div>
+
+            </div>
+
+        </nav>
+
+    </div>
+
+</section>

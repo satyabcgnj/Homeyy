@@ -1,0 +1,264 @@
+<section id="hero">
+  <div class="overlay"></div>
+  <div class="container hero-content">
+    <p class="tagline">Welcome To HVAC Master</p>
+    <h1> Quality Garage Door <br> Installations & Repairs</h1>
+    <h5 class="sub_tag">Mod tempor incididunt ut laboret dolore magna aliqua
+      tenim adnim veniam quis nostrud
+      exercitation ullamco.</h5>
+    <div class="cta-group">
+
+      <button class="primary-btn">
+        Book A Service <i class="fa-solid fa-arrow-right-long"></i>
+      </button>
+
+      <button class="secondary-btn">
+        Get A Quote <i class="fa-solid fa-arrow-right-long"></i>
+      </button>
+    </div>
+
+  </div>
+</section>
+
+<!-- *\----------------------------- About us ------------------------------------\* -->
+
+<section class="about-section">
+  <div class="container">
+
+    <div class="left">
+      <img src="../../../assets/images/home/about1.jpg" alt="Worker">
+    </div>
+
+    <div class="right">
+      <span class="tag">ABOUT US</span>
+      <h2 class="title"> Reliable Home Repairs And Renovations</h2>
+
+      <p class="desc">
+        Expert services you can trust for every repair and renovation project,
+        ensuring lasting results, exceptional quality, and peace of mind for you
+        and your home, every time we visit.
+      </p>
+
+      <div class="features">
+        <div class="feature">
+          <div class="icon">
+            <i class="fa-solid fa-trophy"></i>
+          </div>
+          <div>
+            <h4>Experienced, Skilled Team</h4>
+            <p>Our experienced team provides expert solutions tailored to your renovation.</p>
+          </div>
+        </div>
+
+        <div class="feature">
+          <div class="icon">
+            <i class="fa-solid fa-headset"></i>
+          </div>
+          <div>
+            <h4>Support 24/7</h4>
+            <p>Emergency services are available 24/7 for urgent repairs.</p>
+          </div>
+        </div>
+      </div>
+
+      <div class="actions">
+        <button class="primary-btn"> About Us</button>
+        <div class="call">
+          <div class="call-icon"><i class="fa-solid fa-phone-volume"></i></div>
+          <div class="call-text">Call Us Now:<strong>1-555-678-888</strong></div>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+
+<!-- *\------------------------------ Stats --------------------------\* -->
+
+<section class="stats">
+  <div class="stat">
+    <stats-form [target]="20 " suffix="K+">
+      <div title>Services Completed</div>
+    </stats-form>
+  </div>
+
+  <div class="stat">
+    <stats-form [target]="4.8" suffix="/5">
+      <div title>By 1,200 customers</div>
+    </stats-form>
+  </div>
+
+  <div class="stat">
+    <stats-form [target]="10" suffix="K+">
+      <div title>Satisfied Customers</div>
+    </stats-form>
+  </div>
+
+  <div class="stat">
+    <stats-form [target]="10" suffix="K+">
+      <div title>Years Of Experience</div>
+    </stats-form>
+  </div>
+</section>
+
+
+<!-- *\\-----------------------------------------\\* -->
+
+<section class="services">
+  <div class="container">
+
+    <span class="tag">List Of Services</span>
+
+    <h2>
+      Find <span>Home Improvement</span> Contractors for All Your Needs
+    </h2>
+
+    <p class="desc">
+      Choose a service and get tailored quotes for your home improvement needs.
+      Applying takes less than a minute.
+    </p>
+
+    <div class="tabs">
+      <button class="active">Interior</button>
+      <button>Exterior</button>
+    </div>
+
+    <div class="grid">
+      <div class="card" *ngFor="let item of services" (click)="redirect_to(item)">
+        <div class="icon">
+          <img [src]="item.icon" [alt]="item.title">
+        </div>
+        <h4>{{ item.title }}</h4>
+      </div>
+    </div>
+
+  </div>
+</section>
+<!-- *\------------------------------ Get a Qoute --------------------------\* -->
+
+<section class="quote">
+  <div class="container">
+
+    
+
+    <div class="right">
+      <span class="tag">GET A QUOTE</span>
+      <h2 class="title">Book Our Expert <br> quote Today!</h2>
+      <p class="desc">
+        From plumbing to electrical and HVAC, our skilled experts are ready to handle all your
+        home repair & maintenance needs. Schedule your service today!
+      </p>
+      <button class="primary-btn">Contact Us</button>
+    </div>
+
+
+    <div class="left">
+      <img src="../../../assets/images/home/counter1.jpg" alt="quote">
+
+      <div class="call-box">
+        <div class="icon">
+          <i class="fa-solid fa-phone-volume"></i>
+        </div>
+        <div class="info">
+          <span>Call Us Now:</span>
+          <h3>1-555-678-888</h3>
+        </div>
+      </div>
+    </div>
+
+  </div>
+</section>
+
+<!-- *\------------------------------ Why choose --------------------------\* -->
+
+
+<section class="why">
+  <div class="container">
+
+    <div class="left">
+      <span class="tag">WHY CHOOSE US</span>
+
+      <h2 class="title">
+        Expert HVAC Solutions You <br>Can Rely On For Year-Round <br> Comfort</h2>
+
+      <p class="desc">
+        Our skilled team provides top-notch air conditioning services, from installation
+        to repair and maintenance, ensuring your system runs efficiently for year-round comfort.
+      </p>
+
+      <button class="primary-btn">About Us</button>
+    </div>
+
+    <div class="right">
+
+      <div class="card" *ngFor="let item of features">
+        <div class="icon" [innerHTML]="item.icon">
+        </div>
+
+        <h3>{{item.title}}</h3>
+        <p>{{item.desc}}</p>
+      </div>
+
+    </div>
+
+  </div>
+</section>
+
+<!-- *\--------------------------- Marquee------------------------------\* -->
+
+<div class="marquee-container">
+  <div class="marquee-track">
+    <div class="marquee-content">
+      <span class="item" *ngFor="let s of marquee">
+        <i class="icon fa-solid fa-screwdriver-wrench"></i> <span>{{s.title}}</span>
+      </span>
+
+      <span class="item" *ngFor="let s of marquee">
+        <i class="icon fa-solid fa-screwdriver-wrench"></i> <span>{{s.title}}</span>
+      </span>
+    </div>
+  </div>
+</div>
+
+<!-- *\----------------------  our project  ----------------------------\* -->
+
+<section class="project">
+  <div class="container">
+
+    <span class="tag">Our Projects</span>
+
+    <h2 class="title">
+      Amazing Work Results</h2>
+
+    <p class="desc">
+      We pride ourselves on delivering consistent, high-quality services that you can depend on.
+      Whether it’s a small fix or a large-scale renovation
+    </p>
+
+    <div class="compare-grid">
+
+      <app-image-compare [before]="'https://hadiman-next.vercel.app/images/projects/1-2.jpg'"
+        [after]="'https://hadiman-next.vercel.app/images/projects/1-1.jpg'">
+      </app-image-compare>
+
+      <app-image-compare [before]="'https://hadiman-next.vercel.app/images/projects/2-2.jpg'"
+        [after]="'https://hadiman-next.vercel.app/images/projects/2-1.jpg'">
+      </app-image-compare>
+
+      <app-image-compare [before]="'https://hadiman-next.vercel.app/images/projects/3-2.jpg'"
+        [after]="'https://hadiman-next.vercel.app/images/projects/3-1.jpg'">
+      </app-image-compare>
+
+      <app-image-compare [before]="'https://hadiman-next.vercel.app/images/projects/4-2.jpg'"
+        [after]="'https://hadiman-next.vercel.app/images/projects/4-1.jpg'">
+      </app-image-compare>
+
+    </div>
+
+  </div>
+</section>
+
+<!-- ===================================== -->
+
+<app-contact-form></app-contact-form>
