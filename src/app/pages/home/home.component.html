@@ -1,22 +1,18 @@
 <section id="hero">
   <div class="overlay"></div>
   <div class="container hero-content">
-    <p class="tagline">Welcome To HVAC Master</p>
-    <h1> Quality Garage Door <br> Installations & Repairs</h1>
-    <h5 class="sub_tag">Mod tempor incididunt ut laboret dolore magna aliqua
-      tenim adnim veniam quis nostrud
-      exercitation ullamco.</h5>
+    <p class="tagline">Welcome To Homeyy</p>
+    <h1>Every Home Upgrade.<br> One Trusted Team.</h1>
+    <h5 class="sub_tag">Same-day quotes, fixed pricing, and zero surprises. Your home deserves better. So do you.</h5>
     <div class="cta-group">
 
-      <button class="primary-btn">
-        Book A Service <i class="fa-solid fa-arrow-right-long"></i>
-      </button>
 
-      <button class="secondary-btn">
-        Get A Quote <i class="fa-solid fa-arrow-right-long"></i>
-      </button>
+       <button class="quote-btn" (click)="redirect()">
+          <span>Book A Service <i class="fa-solid fa-arrow-right-long"></i></span>
+          <i class="corner top-left"></i>
+          <i class="corner bottom-right"></i>
+        </button>
     </div>
-
   </div>
 </section>
 
@@ -26,7 +22,7 @@
   <div class="container">
 
     <div class="left">
-      <img src="../../../assets/images/home/about1.jpg" alt="Worker">
+      <img src="../../../assets/images/home/about1.png" alt="Worker">
     </div>
 
     <div class="right">
@@ -62,10 +58,15 @@
       </div>
 
       <div class="actions">
-        <button class="primary-btn"> About Us</button>
+        <button class="quote-btn" (click)="redirect_two('/about-us')">
+          <span>About Us</span>
+          <i class="corner top-left"></i>
+          <i class="corner bottom-right"></i>
+        </button>
         <div class="call">
           <div class="call-icon"><i class="fa-solid fa-phone-volume"></i></div>
-          <div class="call-text">Call Us Now:<strong>1-555-678-888</strong></div>
+          <div class="call-text">Call Us Now:<strong><a href="tel:+1 (561) 665 0332">+1 (561) 665 0332</a></strong>
+          </div>
         </div>
       </div>
 
@@ -84,7 +85,7 @@
   </div>
 
   <div class="stat">
-    <stats-form [target]="4.8" suffix="/5">
+    <stats-form [target]="4" suffix=".8/5★">
       <div title>By 1,200 customers</div>
     </stats-form>
   </div>
@@ -96,7 +97,7 @@
   </div>
 
   <div class="stat">
-    <stats-form [target]="10" suffix="K+">
+    <stats-form [target]="10" suffix="+">
       <div title>Years Of Experience</div>
     </stats-form>
   </div>
@@ -140,7 +141,7 @@
 <section class="quote">
   <div class="container">
 
-    
+
 
     <div class="right">
       <span class="tag">GET A QUOTE</span>
@@ -149,7 +150,12 @@
         From plumbing to electrical and HVAC, our skilled experts are ready to handle all your
         home repair & maintenance needs. Schedule your service today!
       </p>
-      <button class="primary-btn">Contact Us</button>
+
+      <button class="quote-btn" (click)="redirect_two('/contact-us')">
+        <span>Contact Us</span>
+        <i class="corner top-left"></i>
+        <i class="corner bottom-right"></i>
+      </button>
     </div>
 
 
@@ -162,7 +168,7 @@
         </div>
         <div class="info">
           <span>Call Us Now:</span>
-          <h3>1-555-678-888</h3>
+          <h3><a href="tel:+1 (561) 665 0332">+1 (561) 665 0332</a></h3>
         </div>
       </div>
     </div>
@@ -187,7 +193,11 @@
         to repair and maintenance, ensuring your system runs efficiently for year-round comfort.
       </p>
 
-      <button class="primary-btn">About Us</button>
+      <button class="quote-btn" (click)="redirect_two('/about-us')">
+         <span>About Us</span>
+         <i class="corner top-left"></i>
+         <i class="corner bottom-right"></i>
+      </button>
     </div>
 
     <div class="right">
@@ -261,4 +271,4 @@
 
 <!-- ===================================== -->
 
-<app-contact-form></app-contact-form>
+<app-contact-form id="contact"></app-contact-form>

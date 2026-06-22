@@ -32,6 +32,20 @@ export class HeaderComponent implements OnInit {
     this.isCollapsed = !this.isCollapsed;
   }
 
+  redirect_to(path: any) {
+    this.router.navigateByUrl(`${path.link}`)
+    this.isCollapsed = !this.isCollapsed;
+  }
+
+
+  redirect() {
+    this.router.navigate(['/']);
+    setTimeout(() => {
+      this.router.navigate(['/'], { fragment: 'contact' });
+    }, 10);
+    this.isCollapsed = !this.isCollapsed;
+  }
+
 }
 
 

@@ -1,0 +1,180 @@
+<div class="quote-wizard">
+  <div class="wizard-card">
+    <div class="wizard-header">
+      <div class="stepper" *ngIf="currentStep > 0 && currentStep < steps.length - 1">
+        <div class="step" *ngFor="let step of steps.slice(1, steps.length - 1); let i = index"
+          [ngClass]="{ active: currentStep === i + 1, completed: currentStep > i + 1 }"> {{ i + 1 }}
+        </div>
+      </div>
+      <h2 class="capatilize">{{ steps[currentStep]?.title }}</h2>
+      <p *ngIf="steps[currentStep]?.subtitle">{{ steps[currentStep]?.subtitle }} </p>
+    </div>
+
+    <div class="wizard-body">
+      <form [formGroup]="form" class="quote-form">
+        <ng-container [ngSwitch]="steps[currentStep]?.type">
+
+          <ng-container *ngSwitchCase="'intro'">
+            <div class="intro-page">
+              <div class="zip-section">
+                <label class="zip-label">
+                  Zip Code
+                </label>
+
+                <div class="zip-row">
+                  <input type="text" class="zip-input" placeholder="08820" formControlName="zipCode" maxlength="5" />
+                  <button class="zip-btn" type="button" (click)="next()">
+                    ➤
+                  </button>
+                </div>
+
+                <div class="field-error" *ngIf="isFieldInvalid('zipCode')">
+                  Enter a valid 5-digit zip code.
+                </div>
+              </div>
+            </div>
+          </ng-container>
+
+          <ng-container *ngSwitchCase="'buttons'">
+            <button *ngFor="let option of steps[currentStep]?.options; let last = last" class="primary-btn"
+              type="button"
+              [class.mb-15]="!last"
+              [class.selected]="form.get(steps[currentStep]?.field || '')?.value === option"
+              (click)="selectOption(steps[currentStep]?.field, option)">{{ option }}
+            </button>
+
+            <div class="field-error" *ngIf="steps[currentStep]?.field && isFieldInvalid(steps[currentStep]?.field!)">
+              Please choose an option to continue.
+            </div>
+          </ng-container>
+
+
+          <ng-container *ngSwitchCase="'inputs'">
+            <div class="form-group" *ngFor="let field of steps[currentStep]?.fields">
+              <label>{{ field.label }}</label>
+              <input [type]="field.inputType" [placeholder]="field.placeholder" [formControlName]="field.key">
+              <div class="field-error" *ngIf="isFieldInvalid(field.key)">
+                {{ field.label }} is required.
+              </div>
+            </div>
+            <button class="primary-btn" type="button" (click)="next()"> Continue </button>
+          </ng-container>
+
+          <ng-container *ngSwitchCase="'location'">
+            <div class="form-group" *ngFor="let field of steps[currentStep]?.fields">
+              <label>{{ field.label }}</label>
+              <input [type]="field.inputType" [placeholder]="field.placeholder" [formControlName]="field.key">
+              <div class="field-error" *ngIf="isFieldInvalid(field.key)">
+                {{ field.label }} is required.
+              </div>
+            </div>
+
+            <div class="form-group">
+              <label>Purchase Time Frame</label>
+              <div class="option-grid">
+                <button type="button" class="option-btn" *ngFor="let option of steps[currentStep]?.options"
+                  [class.selected]="form.get('purchaseTimeFrame')?.value === option"
+                  (click)="selectOption('purchaseTimeFrame', option)">
+                  {{ option }}
+                </button>
+              </div>
+              <div class="field-error" *ngIf="isFieldInvalid('purchaseTimeFrame')">
+                Please select when you want to start the project.
+              </div>
+            </div>
+
+            <div class="checkbox-row">
+              <input type="checkbox" formControlName="authorized">
+              <span> I am authorized to make changes to the property </span>
+            </div>
+            <div class="field-error" *ngIf="isFieldInvalid('authorized')">
+              You must confirm authorization to continue.
+            </div>
+
+            <button class="primary-btn mt-2" type="button" (click)="next()"> Continue</button>
+
+          </ng-container>
+
+
+          <ng-container *ngSwitchCase="'contact'">
+            <div class="form-group">
+              <label>Mobile Number</label>
+              <input type="text" placeholder="(XXX) XXX-XXXX" formControlName="phone">
+              <div class="field-error" *ngIf="isFieldInvalid('phone')">
+                Enter a valid phone number.
+              </div>
+            </div>
+
+            <div class="form-group">
+              <label>Best time to call</label>
+              <div class="option-grid">
+                <button type="button" class="option-btn" *ngFor="let option of steps[currentStep]?.options"
+                  [class.selected]="form.get('bestTimeToCall')?.value === option"
+                  (click)="selectOption('bestTimeToCall', option)">
+                  {{ option }}
+                </button>
+              </div>
+              <div class="field-error" *ngIf="isFieldInvalid('bestTimeToCall')">
+                Please select the best time to call.
+              </div>
+            </div>
+
+            <div class="form-group">
+              <label>Email</label>
+              <input type="email" placeholder="Email" formControlName="email">
+              <div class="field-error" *ngIf="isFieldInvalid('email')">
+                Enter a valid email address.
+              </div>
+            </div>
+
+            <p class="disclaimer">
+              By clicking Get a quote today - no obligation!, you agree to the Terms of Service and Privacy Policy of
+              home-improvements.co, as well as Angi's Terms and Privacy Policy. You authorize home-improvements.co, its
+              partners, and its service professionals, or parties acting on their behalf, and Angi and its service
+              professionals, or parties acting on their behalf, to call and send text messages to the phone number you
+              provided using automated technology and prerecorded messages for marketing purposes, including
+              communications regarding my project and future projects. Reply STOP to opt out, HELP for help. Message
+              frequency varies. Msg & data rates may apply. By giving your authorization, you are not obliged to purchase
+              any products or services, and you understand that you may revoke your consent at any time. For California
+              residents, please refer to our CCPA privacy notice.</p>
+
+            <button class="primary-btn" type="button" (click)="submitForm()">Get A Quote Today</button>
+
+          </ng-container>
+
+          <ng-container *ngSwitchCase="'success'">
+            <div class="success-page">
+              <h3>
+                Keep an eye out for NEW phone numbers!
+                It's probably us trying to contact you.
+              </h3>
+
+              <h4>1. One of our local pros</h4>
+              <p>will be in touch with you very soon!</p>
+
+              <p>IMPORTANT: whilst we aim to call you back as soon as possible,we know that this is important to you and
+                if you are only available to discuss right now,please call on +1(561) 665 0332</p>
+
+              <h4>2. Please make sure</h4>
+              <p>you have your phone on you at all times.</p>
+
+              <h4>3. During the call</h4>
+              <p>make sure our pros have accurately confirmed your request.</p>
+
+              <h4>4. Feel free to take your time</h4>
+              <p>and ask as many questions as you like. we're here to serve you!</p>
+
+            </div>
+
+          </ng-container>
+        </ng-container>
+      </form>
+    </div>
+
+
+    <div class="wizard-footer" *ngIf="currentStep > 0 && currentStep < steps.length - 1">
+      <button class="btn-back" (click)="previous()">❮ Go Back</button>
+    </div>
+
+  </div>
+</div>

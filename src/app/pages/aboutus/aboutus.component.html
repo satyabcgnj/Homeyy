@@ -13,11 +13,11 @@
   <div class="container">
 
     <div class="left">
-      <img src="../../../assets/images/home/about1.jpg" alt="Worker">
+      <img src="../../../assets/images/home/about1.png" alt="Worker">
     </div>
 
     <div class="right">
-      <span class="tag">ABOUT US</span>
+      <span class="tag">About Us</span>
       <h2 class="title"> Reliable Home Repairs And Renovations</h2>
 
       <p class="desc">
@@ -47,15 +47,6 @@
           </div>
         </div>
       </div>
-
-      <div class="actions">
-        <button class="primary-btn"> About Us</button>
-        <div class="call">
-          <div class="call-icon"><i class="fa-solid fa-phone-volume"></i></div>
-          <div class="call-text">Call Us Now:<strong>1-555-678-888</strong></div>
-        </div>
-      </div>
-
     </div>
   </div>
 </section>
@@ -71,7 +62,7 @@
   </div>
 
   <div class="stat">
-    <stats-form [target]="4.8" suffix="/5">
+    <stats-form [target]="4" suffix=".8/5 ★">
       <div title>By 1,200 customers</div>
     </stats-form>
   </div>
@@ -83,7 +74,7 @@
   </div>
 
   <div class="stat">
-    <stats-form [target]="10" suffix="K+">
+    <stats-form [target]="10" suffix="+">
       <div title>Years Of Experience</div>
     </stats-form>
   </div>
@@ -103,19 +94,25 @@
         </div>
         <div class="info">
           <span>Call Us Now:</span>
-          <h3>1-555-678-888</h3>
+          <h3><a href="tel:+1 (561) 665 0332">+1 (561) 665 0332</a></h3>
         </div>
       </div>
     </div>
 
     <div class="right">
-      <span class="tag">GET A QUOTE</span>
+      <span class="tag">Get A Quote</span>
       <h2 class="title">Book Our Expert <br> quote Today!</h2>
       <p class="desc">
         From plumbing to electrical and HVAC, our skilled experts are ready to handle all your
         home repair & maintenance needs. Schedule your service today!
       </p>
-      <button class="primary-btn">Contact Us</button>
+   
+       <button class="quote-btn" (click)="redirect_two('/contact-us')">
+        <span>Contact Us</span>
+        <i class="corner top-left"></i>
+        <i class="corner bottom-right"></i>
+      </button>
+   
     </div>
 
   </div>

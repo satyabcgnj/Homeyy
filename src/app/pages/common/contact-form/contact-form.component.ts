@@ -11,9 +11,25 @@ export class ContactFormComponent implements OnInit {
   contact_Form: any = FormGroup;
   Submitted: boolean = false;
 
+  services = [
+    'AC & Heat',
+    'Bathroom',
+    'Door',
+    'Flooring',
+    'Fencing',
+    'Gutter',
+    'Home Security',
+    'Kitchen',
+    'Plumbing',
+    'Roofing',
+    'Solar',
+    'Siding',
+    'Window'
+  ];
+
   constructor(
     private FB: FormBuilder,
-    public CF:CommonService
+    public CF: CommonService
   ) {
 
   }
@@ -21,19 +37,19 @@ export class ContactFormComponent implements OnInit {
   ngOnInit(): void {
     this.contact_Form = this.FB.group({
       Name: ['', [Validators.required]],
-      Last_Name: ['', [Validators.required]],
-      Email: ['', [Validators.required, Validators.pattern(/^\w+([\.-]?\w+)*@\w+([\.-]?\w+)*(\.\w{2,3})+$/)]],
       Mobile: ['', [Validators.required]],
-      Msg:['']
-    })
+      Email: ['', [Validators.required, Validators.pattern(/^\w+([\.-]?\w+)*@\w+([\.-]?\w+)*([\.]\w{2,3})+$/)]],
+      Service: ['', [Validators.required]],
+      Msg: ['']
+    });
   }
 
 
-   Submit() {
+  Submit() {
     this.Submitted = true;
     if (this.contact_Form.valid) {
       this.Submitted = false;
-      this.CF.SwalSuccess('Our representative will reach out to you soon.','Thank you')
+      this.CF.SwalSuccess('Our representative will reach out to you soon.', 'Thank you')
       this.contact_Form.reset();
     } else {
 

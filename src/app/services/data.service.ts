@@ -41,7 +41,58 @@ export class DataService {
             description: `We have protected over 100 homes in your city over last 2 years. Licensed, insured, and backed by a lifetime workmanship warranty. Free inspection — same-day response.`,
             buttonText: 'Get Free Affordable Quotes',
             backgroundImage: '../../../../assets/images/banners/siding.jpg'
+        },
+
+        kitchen: {
+            title: `Get Free Quotes your <br>Kitchen Remodelling <br>under 2 hours.`,
+            description: `We have protected over 100 homes in your city over last 2 years. Licensed, insured, and backed by a lifetime workmanship warranty. Free inspection — same-day response.`,
+            buttonText: 'Get Free Affordable Quotes',
+            backgroundImage: '../../../../assets/images/banners/siding.jpg'
+        },
+
+        plumbing: {
+            title: `Get Free Quotes your <br>Plumbing Remodelling <br>under 2 hours.`,
+            description: `We have protected over 100 homes in your city over last 2 years. Licensed, insured, and backed by a lifetime workmanship warranty. Free inspection — same-day response.`,
+            buttonText: 'Get Free Affordable Quotes',
+            backgroundImage: '../../../../assets/images/banners/siding.jpg'
+        },
+        door: {
+            title: `Get Free Quotes your <br>Door Remodelling <br>under 2 hours.`,
+            description: `We have protected over 100 homes in your city over last 2 years. Licensed, insured, and backed by a lifetime workmanship warranty. Free inspection — same-day response.`,
+            buttonText: 'Get Free Affordable Quotes',
+            backgroundImage: '../../../../assets/images/banners/siding.jpg'
+        },
+        flooring: {
+            title: `Get Free Quotes your <br> Flooring Remodelling <br>under 2 hours.`,
+            description: `We have protected over 100 homes in your city over last 2 years. Licensed, insured, and backed by a lifetime workmanship warranty. Free inspection — same-day response.`,
+            buttonText: 'Get Free Affordable Quotes',
+            backgroundImage: '../../../../assets/images/banners/siding.jpg'
+        },
+        gutter: {
+            title: `Get Free Quotes your <br>Gutter Remodelling <br>under 2 hours.`,
+            description: `We have protected over 100 homes in your city over last 2 years. Licensed, insured, and backed by a lifetime workmanship warranty. Free inspection — same-day response.`,
+            buttonText: 'Get Free Affordable Quotes',
+            backgroundImage: '../../../../assets/images/banners/siding.jpg'
+        },
+        fencing: {
+            title: `Get Free Quotes your <br>Fencing Remodelling <br>under 2 hours.`,
+            description: `We have protected over 100 homes in your city over last 2 years. Licensed, insured, and backed by a lifetime workmanship warranty. Free inspection — same-day response.`,
+            buttonText: 'Get Free Affordable Quotes',
+            backgroundImage: '../../../../assets/images/banners/siding.jpg'
+        },
+        solar: {
+            title: `Get Free Quotes your <br>Solar Remodelling <br>under 2 hours.`,
+            description: `We have protected over 100 homes in your city over last 2 years. Licensed, insured, and backed by a lifetime workmanship warranty. Free inspection — same-day response.`,
+            buttonText: 'Get Free Affordable Quotes',
+            backgroundImage: '../../../../assets/images/banners/siding.jpg'
+        },
+        homesecurity: {
+            title: `Get Free Quotes your <br>Home Security Remodelling <br>under 2 hours.`,
+            description: `We have protected over 100 homes in your city over last 2 years. Licensed, insured, and backed by a lifetime workmanship warranty. Free inspection — same-day response.`,
+            buttonText: 'Get Free Affordable Quotes',
+            backgroundImage: '../../../../assets/images/banners/siding.jpg'
         }
+  
     };
 
     // *\----------------------------- feature-strip ------------------------------------\*
@@ -245,7 +296,296 @@ export class DataService {
                         'Get free quotes from several of the top bathroom remodeling companies in your.'
                 }
             ]
-        }
+        },
+
+
+        kitchen: {
+            tag: 'ABOUT US',
+            title: 'Reliable Plumbing Services You Can Trust',
+            description: 'We deliver reliable plumbing solutions for everything from small repairs to major installations.',
+            image: '../../../../assets/images/banners/about-4.jpg',
+            experience: '25+',
+            experienceText: 'Year Of <br> Experience',
+            buttonText: 'About Us',
+            phone: '1-555-678-888',
+            features: [
+                {
+                    icon: 'fa-solid fa-award',
+                    title: 'Find top contractors',
+                    description: 'We make it easy to find top-rated and prescreened bathroom remodeling companies near you.'
+                },
+                {
+                    icon: 'fa-solid fa-hand-holding-dollar',
+                    title: 'Compare Prices',
+                    description:
+                        'The easiest way to get bids from several bathroom manufacturers and contractors.'
+                },
+                {
+                    icon: 'fa-solid fa-hourglass-half',
+                    title: 'Increase Home Value',
+                    description:
+                        'Improve your curb appeal and invest in your home with premium bathroom.'
+                },
+                {
+                    icon: 'fa-solid fa-headset',
+                    title: '100% Free Quote',
+                    description:
+                        'Get free quotes from several of the top bathroom remodeling companies in your.'
+                }
+            ]
+        },
+
+        plumbing: {
+            tag: 'ABOUT US',
+            title: 'Reliable Plumbing Services You Can Trust',
+            description: 'We deliver reliable plumbing solutions for everything from small repairs to major installations.',
+            image: '../../../../assets/images/banners/about-4.jpg',
+            experience: '25+',
+            experienceText: 'Year Of <br> Experience',
+            buttonText: 'About Us',
+            phone: '1-555-678-888',
+            features: [
+                {
+                    icon: 'fa-solid fa-award',
+                    title: 'Find top contractors',
+                    description: 'We make it easy to find top-rated and prescreened bathroom remodeling companies near you.'
+                },
+                {
+                    icon: 'fa-solid fa-hand-holding-dollar',
+                    title: 'Compare Prices',
+                    description:
+                        'The easiest way to get bids from several bathroom manufacturers and contractors.'
+                },
+                {
+                    icon: 'fa-solid fa-hourglass-half',
+                    title: 'Increase Home Value',
+                    description:
+                        'Improve your curb appeal and invest in your home with premium bathroom.'
+                },
+                {
+                    icon: 'fa-solid fa-headset',
+                    title: '100% Free Quote',
+                    description:
+                        'Get free quotes from several of the top bathroom remodeling companies in your.'
+                }
+            ]
+        },
+
+        door: {
+            tag: 'ABOUT US',
+            title: 'Reliable Plumbing Services You Can Trust',
+            description: 'We deliver reliable plumbing solutions for everything from small repairs to major installations.',
+            image: '../../../../assets/images/banners/about-4.jpg',
+            experience: '25+',
+            experienceText: 'Year Of <br> Experience',
+            buttonText: 'About Us',
+            phone: '1-555-678-888',
+            features: [
+                {
+                    icon: 'fa-solid fa-award',
+                    title: 'Find top contractors',
+                    description: 'We make it easy to find top-rated and prescreened bathroom remodeling companies near you.'
+                },
+                {
+                    icon: 'fa-solid fa-hand-holding-dollar',
+                    title: 'Compare Prices',
+                    description:
+                        'The easiest way to get bids from several bathroom manufacturers and contractors.'
+                },
+                {
+                    icon: 'fa-solid fa-hourglass-half',
+                    title: 'Increase Home Value',
+                    description:
+                        'Improve your curb appeal and invest in your home with premium bathroom.'
+                },
+                {
+                    icon: 'fa-solid fa-headset',
+                    title: '100% Free Quote',
+                    description:
+                        'Get free quotes from several of the top bathroom remodeling companies in your.'
+                }
+            ]
+        },
+
+        flooring: {
+            tag: 'ABOUT US',
+            title: 'Reliable Plumbing Services You Can Trust',
+            description: 'We deliver reliable plumbing solutions for everything from small repairs to major installations.',
+            image: '../../../../assets/images/banners/about-4.jpg',
+            experience: '25+',
+            experienceText: 'Year Of <br> Experience',
+            buttonText: 'About Us',
+            phone: '1-555-678-888',
+            features: [
+                {
+                    icon: 'fa-solid fa-award',
+                    title: 'Find top contractors',
+                    description: 'We make it easy to find top-rated and prescreened bathroom remodeling companies near you.'
+                },
+                {
+                    icon: 'fa-solid fa-hand-holding-dollar',
+                    title: 'Compare Prices',
+                    description:
+                        'The easiest way to get bids from several bathroom manufacturers and contractors.'
+                },
+                {
+                    icon: 'fa-solid fa-hourglass-half',
+                    title: 'Increase Home Value',
+                    description:
+                        'Improve your curb appeal and invest in your home with premium bathroom.'
+                },
+                {
+                    icon: 'fa-solid fa-headset',
+                    title: '100% Free Quote',
+                    description:
+                        'Get free quotes from several of the top bathroom remodeling companies in your.'
+                }
+            ]
+        },
+
+        gutter: {
+            tag: 'ABOUT US',
+            title: 'Reliable Plumbing Services You Can Trust',
+            description: 'We deliver reliable plumbing solutions for everything from small repairs to major installations.',
+            image: '../../../../assets/images/banners/about-4.jpg',
+            experience: '25+',
+            experienceText: 'Year Of <br> Experience',
+            buttonText: 'About Us',
+            phone: '1-555-678-888',
+            features: [
+                {
+                    icon: 'fa-solid fa-award',
+                    title: 'Find top contractors',
+                    description: 'We make it easy to find top-rated and prescreened bathroom remodeling companies near you.'
+                },
+                {
+                    icon: 'fa-solid fa-hand-holding-dollar',
+                    title: 'Compare Prices',
+                    description:
+                        'The easiest way to get bids from several bathroom manufacturers and contractors.'
+                },
+                {
+                    icon: 'fa-solid fa-hourglass-half',
+                    title: 'Increase Home Value',
+                    description:
+                        'Improve your curb appeal and invest in your home with premium bathroom.'
+                },
+                {
+                    icon: 'fa-solid fa-headset',
+                    title: '100% Free Quote',
+                    description:
+                        'Get free quotes from several of the top bathroom remodeling companies in your.'
+                }
+            ]
+        },
+
+        fencing: {
+            tag: 'ABOUT US',
+            title: 'Reliable Plumbing Services You Can Trust',
+            description: 'We deliver reliable plumbing solutions for everything from small repairs to major installations.',
+            image: '../../../../assets/images/banners/about-4.jpg',
+            experience: '25+',
+            experienceText: 'Year Of <br> Experience',
+            buttonText: 'About Us',
+            phone: '1-555-678-888',
+            features: [
+                {
+                    icon: 'fa-solid fa-award',
+                    title: 'Find top contractors',
+                    description: 'We make it easy to find top-rated and prescreened bathroom remodeling companies near you.'
+                },
+                {
+                    icon: 'fa-solid fa-hand-holding-dollar',
+                    title: 'Compare Prices',
+                    description:
+                        'The easiest way to get bids from several bathroom manufacturers and contractors.'
+                },
+                {
+                    icon: 'fa-solid fa-hourglass-half',
+                    title: 'Increase Home Value',
+                    description:
+                        'Improve your curb appeal and invest in your home with premium bathroom.'
+                },
+                {
+                    icon: 'fa-solid fa-headset',
+                    title: '100% Free Quote',
+                    description:
+                        'Get free quotes from several of the top bathroom remodeling companies in your.'
+                }
+            ]
+        },
+
+        solar: {
+            tag: 'ABOUT US',
+            title: 'Reliable Plumbing Services You Can Trust',
+            description: 'We deliver reliable plumbing solutions for everything from small repairs to major installations.',
+            image: '../../../../assets/images/banners/about-4.jpg',
+            experience: '25+',
+            experienceText: 'Year Of <br> Experience',
+            buttonText: 'About Us',
+            phone: '1-555-678-888',
+            features: [
+                {
+                    icon: 'fa-solid fa-award',
+                    title: 'Find top contractors',
+                    description: 'We make it easy to find top-rated and prescreened bathroom remodeling companies near you.'
+                },
+                {
+                    icon: 'fa-solid fa-hand-holding-dollar',
+                    title: 'Compare Prices',
+                    description:
+                        'The easiest way to get bids from several bathroom manufacturers and contractors.'
+                },
+                {
+                    icon: 'fa-solid fa-hourglass-half',
+                    title: 'Increase Home Value',
+                    description:
+                        'Improve your curb appeal and invest in your home with premium bathroom.'
+                },
+                {
+                    icon: 'fa-solid fa-headset',
+                    title: '100% Free Quote',
+                    description:
+                        'Get free quotes from several of the top bathroom remodeling companies in your.'
+                }
+            ]
+        },
+
+        homesecurity: {
+            tag: 'ABOUT US',
+            title: 'Reliable Plumbing Services You Can Trust',
+            description: 'We deliver reliable plumbing solutions for everything from small repairs to major installations.',
+            image: '../../../../assets/images/banners/about-4.jpg',
+            experience: '25+',
+            experienceText: 'Year Of <br> Experience',
+            buttonText: 'About Us',
+            phone: '1-555-678-888',
+            features: [
+                {
+                    icon: 'fa-solid fa-award',
+                    title: 'Find top contractors',
+                    description: 'We make it easy to find top-rated and prescreened bathroom remodeling companies near you.'
+                },
+                {
+                    icon: 'fa-solid fa-hand-holding-dollar',
+                    title: 'Compare Prices',
+                    description:
+                        'The easiest way to get bids from several bathroom manufacturers and contractors.'
+                },
+                {
+                    icon: 'fa-solid fa-hourglass-half',
+                    title: 'Increase Home Value',
+                    description:
+                        'Improve your curb appeal and invest in your home with premium bathroom.'
+                },
+                {
+                    icon: 'fa-solid fa-headset',
+                    title: '100% Free Quote',
+                    description:
+                        'Get free quotes from several of the top bathroom remodeling companies in your.'
+                }
+            ]
+        },
 
     };
 
@@ -286,7 +626,64 @@ export class DataService {
             { target: 5, suffix: ' + Yrs', title: 'Certified Installer Experience' },
             { target: 5, suffix: '.0 ★', title: 'Google Rating (200+ Reviews)' },
             { target: 15, suffix: 'Yrs', title: 'Material Warranty (Fiber Cement)' }
+        ],
+
+        kitchen: [
+            { target: 200, suffix: ' +', title: 'Homes Sided in your city' },
+            { target: 5, suffix: ' + Yrs', title: 'Certified Installer Experience' },
+            { target: 5, suffix: '.0 ★', title: 'Google Rating (200+ Reviews)' },
+            { target: 15, suffix: 'Yrs', title: 'Material Warranty (Fiber Cement)' }
+        ],
+        
+        plumbing: [
+            { target: 200, suffix: ' +', title: 'Homes Sided in your city' },
+            { target: 5, suffix: ' + Yrs', title: 'Certified Installer Experience' },
+            { target: 5, suffix: '.0 ★', title: 'Google Rating (200+ Reviews)' },
+            { target: 15, suffix: 'Yrs', title: 'Material Warranty (Fiber Cement)' }
+        ],
+
+        door: [
+            { target: 200, suffix: ' +', title: 'Homes Sided in your city' },
+            { target: 5, suffix: ' + Yrs', title: 'Certified Installer Experience' },
+            { target: 5, suffix: '.0 ★', title: 'Google Rating (200+ Reviews)' },
+            { target: 15, suffix: 'Yrs', title: 'Material Warranty (Fiber Cement)' }
+        ],
+
+        flooring: [
+            { target: 200, suffix: ' +', title: 'Homes Sided in your city' },
+            { target: 5, suffix: ' + Yrs', title: 'Certified Installer Experience' },
+            { target: 5, suffix: '.0 ★', title: 'Google Rating (200+ Reviews)' },
+            { target: 15, suffix: 'Yrs', title: 'Material Warranty (Fiber Cement)' }
+        ],
+
+        gutter: [
+            { target: 200, suffix: ' +', title: 'Homes Sided in your city' },
+            { target: 5, suffix: ' + Yrs', title: 'Certified Installer Experience' },
+            { target: 5, suffix: '.0 ★', title: 'Google Rating (200+ Reviews)' },
+            { target: 15, suffix: 'Yrs', title: 'Material Warranty (Fiber Cement)' }
+        ],
+
+        fencing: [
+            { target: 200, suffix: ' +', title: 'Homes Sided in your city' },
+            { target: 5, suffix: ' + Yrs', title: 'Certified Installer Experience' },
+            { target: 5, suffix: '.0 ★', title: 'Google Rating (200+ Reviews)' },
+            { target: 15, suffix: 'Yrs', title: 'Material Warranty (Fiber Cement)' }
+        ],
+
+        solar: [
+            { target: 200, suffix: ' +', title: 'Homes Sided in your city' },
+            { target: 5, suffix: ' + Yrs', title: 'Certified Installer Experience' },
+            { target: 5, suffix: '.0 ★', title: 'Google Rating (200+ Reviews)' },
+            { target: 15, suffix: 'Yrs', title: 'Material Warranty (Fiber Cement)' }
+        ],
+
+        homesecurity: [
+            { target: 200, suffix: ' +', title: 'Homes Sided in your city' },
+            { target: 5, suffix: ' + Yrs', title: 'Certified Installer Experience' },
+            { target: 5, suffix: '.0 ★', title: 'Google Rating (200+ Reviews)' },
+            { target: 15, suffix: 'Yrs', title: 'Material Warranty (Fiber Cement)' }
         ]
+
     };
 
 
@@ -610,7 +1007,543 @@ export class DataService {
                         'Replace siding and windows in one project for maximum savings — bundled projects are 2–3x the value and our installers are already there.'
                 }
             ]
-        }
+        },
+        
+        kitchen: {
+            tag: 'WHAT WE DO?',
+            title: 'Complete Exterior Solutions — From Repair to Full Replacement',
+            description:
+                " Whether you're replacing storm-damaged panels, upgrading your entire exterior, or bundling siding with windows and gutters for maximum value, our certified crew delivers lasting results.",
+            buttonText: 'View All Services',
+
+            services: [
+                {
+                    title: 'Vinyl Siding ',
+                    image: 'https://hadiman-next.vercel.app/images/services/2-1.jpg',
+                    icon: 'fa-solid fa-faucet-drip',
+                    description:
+                        'Cost-effective, low-maintenance, and available in 100+ colors. Lifetime fade and impact warranty on premium lines.'
+                },
+                {
+                    title: 'Fiber Cement Siding',
+                    image: 'https://hadiman-next.vercel.app/images/services/2-2.jpg',
+                    icon: 'fa-solid fa-toilet',
+                    description:
+                        'James Hardie and similar — fire-resistant, rot-proof, and virtually maintenance-free. 50-year material warranty.'
+                },
+                {
+                    title: 'Engineered Wood Siding',
+                    image: 'https://hadiman-next.vercel.app/images/services/2-3.jpg',
+                    icon: 'fa-solid fa-wrench',
+                    description:
+                        "LP SmartSide and similar — the look of real wood with superior durability. Impact-resistant, paintable, 50-year warranty."
+                },
+                {
+                    title: 'Insulated Siding',
+                    image: 'https://hadiman-next.vercel.app/images/services/2-4.jpg',
+                    icon: 'fa-solid fa-temperature-high',
+                    description:
+                        'Foam-backed panels that eliminate thermal bridging, reduce drafts, and cut energy bills by up to 20%.'
+                },
+                {
+                    title: 'Siding Repair',
+                    image: 'https://hadiman-next.vercel.app/images/services/2-5.jpg',
+                    icon: 'fa-solid fa-screwdriver-wrench',
+                    description:
+                        'Cracked, warped, or storm-damaged panels repaired with matched materials. Insurance documentation included.'
+                },
+                {
+                    title: 'Storm Damage Replacement',
+                    image: 'https://hadiman-next.vercel.app/images/services/2-6.jpg',
+                    icon: 'fa-solid fa-toolbox',
+                    description:
+                        'Fast response to hail and wind damage. Full insurance claim assistance — we handle the paperwork.'
+                },
+                {
+                    title: 'Trim & Soffit / Fascia',
+                    image: 'https://hadiman-next.vercel.app/images/services/2-5.jpg',
+                    icon: 'fa-solid fa-screwdriver-wrench',
+                    description:
+                        'Aluminum or PVC trim, soffits, and fascia to complete the exterior. Color-matched to your new siding.'
+                },
+                {
+                    title: 'Siding + Windows Bundle',
+                    image: 'https://hadiman-next.vercel.app/images/services/2-6.jpg',
+                    icon: 'fa-solid fa-toolbox',
+                    description:
+                        'Replace siding and windows in one project for maximum savings — bundled projects are 2–3x the value and our installers are already there.'
+                }
+            ]
+        },
+
+        plumbing: {
+            tag: 'WHAT WE DO?',
+            title: 'Complete Exterior Solutions — From Repair to Full Replacement',
+            description:
+                " Whether you're replacing storm-damaged panels, upgrading your entire exterior, or bundling siding with windows and gutters for maximum value, our certified crew delivers lasting results.",
+            buttonText: 'View All Services',
+
+            services: [
+                {
+                    title: 'Vinyl Siding ',
+                    image: 'https://hadiman-next.vercel.app/images/services/2-1.jpg',
+                    icon: 'fa-solid fa-faucet-drip',
+                    description:
+                        'Cost-effective, low-maintenance, and available in 100+ colors. Lifetime fade and impact warranty on premium lines.'
+                },
+                {
+                    title: 'Fiber Cement Siding',
+                    image: 'https://hadiman-next.vercel.app/images/services/2-2.jpg',
+                    icon: 'fa-solid fa-toilet',
+                    description:
+                        'James Hardie and similar — fire-resistant, rot-proof, and virtually maintenance-free. 50-year material warranty.'
+                },
+                {
+                    title: 'Engineered Wood Siding',
+                    image: 'https://hadiman-next.vercel.app/images/services/2-3.jpg',
+                    icon: 'fa-solid fa-wrench',
+                    description:
+                        "LP SmartSide and similar — the look of real wood with superior durability. Impact-resistant, paintable, 50-year warranty."
+                },
+                {
+                    title: 'Insulated Siding',
+                    image: 'https://hadiman-next.vercel.app/images/services/2-4.jpg',
+                    icon: 'fa-solid fa-temperature-high',
+                    description:
+                        'Foam-backed panels that eliminate thermal bridging, reduce drafts, and cut energy bills by up to 20%.'
+                },
+                {
+                    title: 'Siding Repair',
+                    image: 'https://hadiman-next.vercel.app/images/services/2-5.jpg',
+                    icon: 'fa-solid fa-screwdriver-wrench',
+                    description:
+                        'Cracked, warped, or storm-damaged panels repaired with matched materials. Insurance documentation included.'
+                },
+                {
+                    title: 'Storm Damage Replacement',
+                    image: 'https://hadiman-next.vercel.app/images/services/2-6.jpg',
+                    icon: 'fa-solid fa-toolbox',
+                    description:
+                        'Fast response to hail and wind damage. Full insurance claim assistance — we handle the paperwork.'
+                },
+                {
+                    title: 'Trim & Soffit / Fascia',
+                    image: 'https://hadiman-next.vercel.app/images/services/2-5.jpg',
+                    icon: 'fa-solid fa-screwdriver-wrench',
+                    description:
+                        'Aluminum or PVC trim, soffits, and fascia to complete the exterior. Color-matched to your new siding.'
+                },
+                {
+                    title: 'Siding + Windows Bundle',
+                    image: 'https://hadiman-next.vercel.app/images/services/2-6.jpg',
+                    icon: 'fa-solid fa-toolbox',
+                    description:
+                        'Replace siding and windows in one project for maximum savings — bundled projects are 2–3x the value and our installers are already there.'
+                }
+            ]
+        },
+
+        door: {
+            tag: 'WHAT WE DO?',
+            title: 'Complete Exterior Solutions — From Repair to Full Replacement',
+            description:
+                " Whether you're replacing storm-damaged panels, upgrading your entire exterior, or bundling siding with windows and gutters for maximum value, our certified crew delivers lasting results.",
+            buttonText: 'View All Services',
+
+            services: [
+                {
+                    title: 'Vinyl Siding ',
+                    image: 'https://hadiman-next.vercel.app/images/services/2-1.jpg',
+                    icon: 'fa-solid fa-faucet-drip',
+                    description:
+                        'Cost-effective, low-maintenance, and available in 100+ colors. Lifetime fade and impact warranty on premium lines.'
+                },
+                {
+                    title: 'Fiber Cement Siding',
+                    image: 'https://hadiman-next.vercel.app/images/services/2-2.jpg',
+                    icon: 'fa-solid fa-toilet',
+                    description:
+                        'James Hardie and similar — fire-resistant, rot-proof, and virtually maintenance-free. 50-year material warranty.'
+                },
+                {
+                    title: 'Engineered Wood Siding',
+                    image: 'https://hadiman-next.vercel.app/images/services/2-3.jpg',
+                    icon: 'fa-solid fa-wrench',
+                    description:
+                        "LP SmartSide and similar — the look of real wood with superior durability. Impact-resistant, paintable, 50-year warranty."
+                },
+                {
+                    title: 'Insulated Siding',
+                    image: 'https://hadiman-next.vercel.app/images/services/2-4.jpg',
+                    icon: 'fa-solid fa-temperature-high',
+                    description:
+                        'Foam-backed panels that eliminate thermal bridging, reduce drafts, and cut energy bills by up to 20%.'
+                },
+                {
+                    title: 'Siding Repair',
+                    image: 'https://hadiman-next.vercel.app/images/services/2-5.jpg',
+                    icon: 'fa-solid fa-screwdriver-wrench',
+                    description:
+                        'Cracked, warped, or storm-damaged panels repaired with matched materials. Insurance documentation included.'
+                },
+                {
+                    title: 'Storm Damage Replacement',
+                    image: 'https://hadiman-next.vercel.app/images/services/2-6.jpg',
+                    icon: 'fa-solid fa-toolbox',
+                    description:
+                        'Fast response to hail and wind damage. Full insurance claim assistance — we handle the paperwork.'
+                },
+                {
+                    title: 'Trim & Soffit / Fascia',
+                    image: 'https://hadiman-next.vercel.app/images/services/2-5.jpg',
+                    icon: 'fa-solid fa-screwdriver-wrench',
+                    description:
+                        'Aluminum or PVC trim, soffits, and fascia to complete the exterior. Color-matched to your new siding.'
+                },
+                {
+                    title: 'Siding + Windows Bundle',
+                    image: 'https://hadiman-next.vercel.app/images/services/2-6.jpg',
+                    icon: 'fa-solid fa-toolbox',
+                    description:
+                        'Replace siding and windows in one project for maximum savings — bundled projects are 2–3x the value and our installers are already there.'
+                }
+            ]
+        },
+
+        flooring: {
+            tag: 'WHAT WE DO?',
+            title: 'Complete Exterior Solutions — From Repair to Full Replacement',
+            description:
+                " Whether you're replacing storm-damaged panels, upgrading your entire exterior, or bundling siding with windows and gutters for maximum value, our certified crew delivers lasting results.",
+            buttonText: 'View All Services',
+
+            services: [
+                {
+                    title: 'Vinyl Siding ',
+                    image: 'https://hadiman-next.vercel.app/images/services/2-1.jpg',
+                    icon: 'fa-solid fa-faucet-drip',
+                    description:
+                        'Cost-effective, low-maintenance, and available in 100+ colors. Lifetime fade and impact warranty on premium lines.'
+                },
+                {
+                    title: 'Fiber Cement Siding',
+                    image: 'https://hadiman-next.vercel.app/images/services/2-2.jpg',
+                    icon: 'fa-solid fa-toilet',
+                    description:
+                        'James Hardie and similar — fire-resistant, rot-proof, and virtually maintenance-free. 50-year material warranty.'
+                },
+                {
+                    title: 'Engineered Wood Siding',
+                    image: 'https://hadiman-next.vercel.app/images/services/2-3.jpg',
+                    icon: 'fa-solid fa-wrench',
+                    description:
+                        "LP SmartSide and similar — the look of real wood with superior durability. Impact-resistant, paintable, 50-year warranty."
+                },
+                {
+                    title: 'Insulated Siding',
+                    image: 'https://hadiman-next.vercel.app/images/services/2-4.jpg',
+                    icon: 'fa-solid fa-temperature-high',
+                    description:
+                        'Foam-backed panels that eliminate thermal bridging, reduce drafts, and cut energy bills by up to 20%.'
+                },
+                {
+                    title: 'Siding Repair',
+                    image: 'https://hadiman-next.vercel.app/images/services/2-5.jpg',
+                    icon: 'fa-solid fa-screwdriver-wrench',
+                    description:
+                        'Cracked, warped, or storm-damaged panels repaired with matched materials. Insurance documentation included.'
+                },
+                {
+                    title: 'Storm Damage Replacement',
+                    image: 'https://hadiman-next.vercel.app/images/services/2-6.jpg',
+                    icon: 'fa-solid fa-toolbox',
+                    description:
+                        'Fast response to hail and wind damage. Full insurance claim assistance — we handle the paperwork.'
+                },
+                {
+                    title: 'Trim & Soffit / Fascia',
+                    image: 'https://hadiman-next.vercel.app/images/services/2-5.jpg',
+                    icon: 'fa-solid fa-screwdriver-wrench',
+                    description:
+                        'Aluminum or PVC trim, soffits, and fascia to complete the exterior. Color-matched to your new siding.'
+                },
+                {
+                    title: 'Siding + Windows Bundle',
+                    image: 'https://hadiman-next.vercel.app/images/services/2-6.jpg',
+                    icon: 'fa-solid fa-toolbox',
+                    description:
+                        'Replace siding and windows in one project for maximum savings — bundled projects are 2–3x the value and our installers are already there.'
+                }
+            ]
+        },
+
+        gutter: {
+            tag: 'WHAT WE DO?',
+            title: 'Complete Exterior Solutions — From Repair to Full Replacement',
+            description:
+                " Whether you're replacing storm-damaged panels, upgrading your entire exterior, or bundling siding with windows and gutters for maximum value, our certified crew delivers lasting results.",
+            buttonText: 'View All Services',
+
+            services: [
+                {
+                    title: 'Vinyl Siding ',
+                    image: 'https://hadiman-next.vercel.app/images/services/2-1.jpg',
+                    icon: 'fa-solid fa-faucet-drip',
+                    description:
+                        'Cost-effective, low-maintenance, and available in 100+ colors. Lifetime fade and impact warranty on premium lines.'
+                },
+                {
+                    title: 'Fiber Cement Siding',
+                    image: 'https://hadiman-next.vercel.app/images/services/2-2.jpg',
+                    icon: 'fa-solid fa-toilet',
+                    description:
+                        'James Hardie and similar — fire-resistant, rot-proof, and virtually maintenance-free. 50-year material warranty.'
+                },
+                {
+                    title: 'Engineered Wood Siding',
+                    image: 'https://hadiman-next.vercel.app/images/services/2-3.jpg',
+                    icon: 'fa-solid fa-wrench',
+                    description:
+                        "LP SmartSide and similar — the look of real wood with superior durability. Impact-resistant, paintable, 50-year warranty."
+                },
+                {
+                    title: 'Insulated Siding',
+                    image: 'https://hadiman-next.vercel.app/images/services/2-4.jpg',
+                    icon: 'fa-solid fa-temperature-high',
+                    description:
+                        'Foam-backed panels that eliminate thermal bridging, reduce drafts, and cut energy bills by up to 20%.'
+                },
+                {
+                    title: 'Siding Repair',
+                    image: 'https://hadiman-next.vercel.app/images/services/2-5.jpg',
+                    icon: 'fa-solid fa-screwdriver-wrench',
+                    description:
+                        'Cracked, warped, or storm-damaged panels repaired with matched materials. Insurance documentation included.'
+                },
+                {
+                    title: 'Storm Damage Replacement',
+                    image: 'https://hadiman-next.vercel.app/images/services/2-6.jpg',
+                    icon: 'fa-solid fa-toolbox',
+                    description:
+                        'Fast response to hail and wind damage. Full insurance claim assistance — we handle the paperwork.'
+                },
+                {
+                    title: 'Trim & Soffit / Fascia',
+                    image: 'https://hadiman-next.vercel.app/images/services/2-5.jpg',
+                    icon: 'fa-solid fa-screwdriver-wrench',
+                    description:
+                        'Aluminum or PVC trim, soffits, and fascia to complete the exterior. Color-matched to your new siding.'
+                },
+                {
+                    title: 'Siding + Windows Bundle',
+                    image: 'https://hadiman-next.vercel.app/images/services/2-6.jpg',
+                    icon: 'fa-solid fa-toolbox',
+                    description:
+                        'Replace siding and windows in one project for maximum savings — bundled projects are 2–3x the value and our installers are already there.'
+                }
+            ]
+        },
+
+        fencing: {
+            tag: 'WHAT WE DO?',
+            title: 'Complete Exterior Solutions — From Repair to Full Replacement',
+            description:
+                " Whether you're replacing storm-damaged panels, upgrading your entire exterior, or bundling siding with windows and gutters for maximum value, our certified crew delivers lasting results.",
+            buttonText: 'View All Services',
+
+            services: [
+                {
+                    title: 'Vinyl Siding ',
+                    image: 'https://hadiman-next.vercel.app/images/services/2-1.jpg',
+                    icon: 'fa-solid fa-faucet-drip',
+                    description:
+                        'Cost-effective, low-maintenance, and available in 100+ colors. Lifetime fade and impact warranty on premium lines.'
+                },
+                {
+                    title: 'Fiber Cement Siding',
+                    image: 'https://hadiman-next.vercel.app/images/services/2-2.jpg',
+                    icon: 'fa-solid fa-toilet',
+                    description:
+                        'James Hardie and similar — fire-resistant, rot-proof, and virtually maintenance-free. 50-year material warranty.'
+                },
+                {
+                    title: 'Engineered Wood Siding',
+                    image: 'https://hadiman-next.vercel.app/images/services/2-3.jpg',
+                    icon: 'fa-solid fa-wrench',
+                    description:
+                        "LP SmartSide and similar — the look of real wood with superior durability. Impact-resistant, paintable, 50-year warranty."
+                },
+                {
+                    title: 'Insulated Siding',
+                    image: 'https://hadiman-next.vercel.app/images/services/2-4.jpg',
+                    icon: 'fa-solid fa-temperature-high',
+                    description:
+                        'Foam-backed panels that eliminate thermal bridging, reduce drafts, and cut energy bills by up to 20%.'
+                },
+                {
+                    title: 'Siding Repair',
+                    image: 'https://hadiman-next.vercel.app/images/services/2-5.jpg',
+                    icon: 'fa-solid fa-screwdriver-wrench',
+                    description:
+                        'Cracked, warped, or storm-damaged panels repaired with matched materials. Insurance documentation included.'
+                },
+                {
+                    title: 'Storm Damage Replacement',
+                    image: 'https://hadiman-next.vercel.app/images/services/2-6.jpg',
+                    icon: 'fa-solid fa-toolbox',
+                    description:
+                        'Fast response to hail and wind damage. Full insurance claim assistance — we handle the paperwork.'
+                },
+                {
+                    title: 'Trim & Soffit / Fascia',
+                    image: 'https://hadiman-next.vercel.app/images/services/2-5.jpg',
+                    icon: 'fa-solid fa-screwdriver-wrench',
+                    description:
+                        'Aluminum or PVC trim, soffits, and fascia to complete the exterior. Color-matched to your new siding.'
+                },
+                {
+                    title: 'Siding + Windows Bundle',
+                    image: 'https://hadiman-next.vercel.app/images/services/2-6.jpg',
+                    icon: 'fa-solid fa-toolbox',
+                    description:
+                        'Replace siding and windows in one project for maximum savings — bundled projects are 2–3x the value and our installers are already there.'
+                }
+            ]
+        },
+
+        solar: {
+            tag: 'WHAT WE DO?',
+            title: 'Complete Exterior Solutions — From Repair to Full Replacement',
+            description:
+                " Whether you're replacing storm-damaged panels, upgrading your entire exterior, or bundling siding with windows and gutters for maximum value, our certified crew delivers lasting results.",
+            buttonText: 'View All Services',
+
+            services: [
+                {
+                    title: 'Vinyl Siding ',
+                    image: 'https://hadiman-next.vercel.app/images/services/2-1.jpg',
+                    icon: 'fa-solid fa-faucet-drip',
+                    description:
+                        'Cost-effective, low-maintenance, and available in 100+ colors. Lifetime fade and impact warranty on premium lines.'
+                },
+                {
+                    title: 'Fiber Cement Siding',
+                    image: 'https://hadiman-next.vercel.app/images/services/2-2.jpg',
+                    icon: 'fa-solid fa-toilet',
+                    description:
+                        'James Hardie and similar — fire-resistant, rot-proof, and virtually maintenance-free. 50-year material warranty.'
+                },
+                {
+                    title: 'Engineered Wood Siding',
+                    image: 'https://hadiman-next.vercel.app/images/services/2-3.jpg',
+                    icon: 'fa-solid fa-wrench',
+                    description:
+                        "LP SmartSide and similar — the look of real wood with superior durability. Impact-resistant, paintable, 50-year warranty."
+                },
+                {
+                    title: 'Insulated Siding',
+                    image: 'https://hadiman-next.vercel.app/images/services/2-4.jpg',
+                    icon: 'fa-solid fa-temperature-high',
+                    description:
+                        'Foam-backed panels that eliminate thermal bridging, reduce drafts, and cut energy bills by up to 20%.'
+                },
+                {
+                    title: 'Siding Repair',
+                    image: 'https://hadiman-next.vercel.app/images/services/2-5.jpg',
+                    icon: 'fa-solid fa-screwdriver-wrench',
+                    description:
+                        'Cracked, warped, or storm-damaged panels repaired with matched materials. Insurance documentation included.'
+                },
+                {
+                    title: 'Storm Damage Replacement',
+                    image: 'https://hadiman-next.vercel.app/images/services/2-6.jpg',
+                    icon: 'fa-solid fa-toolbox',
+                    description:
+                        'Fast response to hail and wind damage. Full insurance claim assistance — we handle the paperwork.'
+                },
+                {
+                    title: 'Trim & Soffit / Fascia',
+                    image: 'https://hadiman-next.vercel.app/images/services/2-5.jpg',
+                    icon: 'fa-solid fa-screwdriver-wrench',
+                    description:
+                        'Aluminum or PVC trim, soffits, and fascia to complete the exterior. Color-matched to your new siding.'
+                },
+                {
+                    title: 'Siding + Windows Bundle',
+                    image: 'https://hadiman-next.vercel.app/images/services/2-6.jpg',
+                    icon: 'fa-solid fa-toolbox',
+                    description:
+                        'Replace siding and windows in one project for maximum savings — bundled projects are 2–3x the value and our installers are already there.'
+                }
+            ]
+        },
+
+        homesecurity: {
+            tag: 'WHAT WE DO?',
+            title: 'Complete Exterior Solutions — From Repair to Full Replacement',
+            description:
+                " Whether you're replacing storm-damaged panels, upgrading your entire exterior, or bundling siding with windows and gutters for maximum value, our certified crew delivers lasting results.",
+            buttonText: 'View All Services',
+
+            services: [
+                {
+                    title: 'Vinyl Siding ',
+                    image: 'https://hadiman-next.vercel.app/images/services/2-1.jpg',
+                    icon: 'fa-solid fa-faucet-drip',
+                    description:
+                        'Cost-effective, low-maintenance, and available in 100+ colors. Lifetime fade and impact warranty on premium lines.'
+                },
+                {
+                    title: 'Fiber Cement Siding',
+                    image: 'https://hadiman-next.vercel.app/images/services/2-2.jpg',
+                    icon: 'fa-solid fa-toilet',
+                    description:
+                        'James Hardie and similar — fire-resistant, rot-proof, and virtually maintenance-free. 50-year material warranty.'
+                },
+                {
+                    title: 'Engineered Wood Siding',
+                    image: 'https://hadiman-next.vercel.app/images/services/2-3.jpg',
+                    icon: 'fa-solid fa-wrench',
+                    description:
+                        "LP SmartSide and similar — the look of real wood with superior durability. Impact-resistant, paintable, 50-year warranty."
+                },
+                {
+                    title: 'Insulated Siding',
+                    image: 'https://hadiman-next.vercel.app/images/services/2-4.jpg',
+                    icon: 'fa-solid fa-temperature-high',
+                    description:
+                        'Foam-backed panels that eliminate thermal bridging, reduce drafts, and cut energy bills by up to 20%.'
+                },
+                {
+                    title: 'Siding Repair',
+                    image: 'https://hadiman-next.vercel.app/images/services/2-5.jpg',
+                    icon: 'fa-solid fa-screwdriver-wrench',
+                    description:
+                        'Cracked, warped, or storm-damaged panels repaired with matched materials. Insurance documentation included.'
+                },
+                {
+                    title: 'Storm Damage Replacement',
+                    image: 'https://hadiman-next.vercel.app/images/services/2-6.jpg',
+                    icon: 'fa-solid fa-toolbox',
+                    description:
+                        'Fast response to hail and wind damage. Full insurance claim assistance — we handle the paperwork.'
+                },
+                {
+                    title: 'Trim & Soffit / Fascia',
+                    image: 'https://hadiman-next.vercel.app/images/services/2-5.jpg',
+                    icon: 'fa-solid fa-screwdriver-wrench',
+                    description:
+                        'Aluminum or PVC trim, soffits, and fascia to complete the exterior. Color-matched to your new siding.'
+                },
+                {
+                    title: 'Siding + Windows Bundle',
+                    image: 'https://hadiman-next.vercel.app/images/services/2-6.jpg',
+                    icon: 'fa-solid fa-toolbox',
+                    description:
+                        'Replace siding and windows in one project for maximum savings — bundled projects are 2–3x the value and our installers are already there.'
+                }
+            ]
+        },
     };
 
     // *\----------------------------- marquee Content  ------------------------------------\*
@@ -660,7 +1593,79 @@ export class DataService {
             { title: 'Insulated / Energy Upgrade', icon: 'icon fa-solid fa-screwdriver-wrench' },
             { title: 'Full Exterior Bundle', icon: 'icon fa-solid fa-screwdriver-wrench' },
             { title: 'HOA / Rental Properties', icon: 'icon fa-solid fa-screwdriver-wrench' }
-        ]
+        ],
+
+         kitchen: [
+            { title: 'Fiber Cement / Premium', icon: 'icon fa-solid fa-screwdriver-wrench' },
+            { title: 'ComVinyl / Budget-Friendlymercial', icon: 'icon fa-solid fa-screwdriver-wrench' },
+            { title: 'Storm Damage Claim', icon: 'icon fa-solid fa-screwdriver-wrench' },
+            { title: 'Insulated / Energy Upgrade', icon: 'icon fa-solid fa-screwdriver-wrench' },
+            { title: 'Full Exterior Bundle', icon: 'icon fa-solid fa-screwdriver-wrench' },
+            { title: 'HOA / Rental Properties', icon: 'icon fa-solid fa-screwdriver-wrench' }
+        ],
+
+         plumbing: [
+            { title: 'Fiber Cement / Premium', icon: 'icon fa-solid fa-screwdriver-wrench' },
+            { title: 'ComVinyl / Budget-Friendlymercial', icon: 'icon fa-solid fa-screwdriver-wrench' },
+            { title: 'Storm Damage Claim', icon: 'icon fa-solid fa-screwdriver-wrench' },
+            { title: 'Insulated / Energy Upgrade', icon: 'icon fa-solid fa-screwdriver-wrench' },
+            { title: 'Full Exterior Bundle', icon: 'icon fa-solid fa-screwdriver-wrench' },
+            { title: 'HOA / Rental Properties', icon: 'icon fa-solid fa-screwdriver-wrench' }
+        ],
+
+         door: [
+            { title: 'Fiber Cement / Premium', icon: 'icon fa-solid fa-screwdriver-wrench' },
+            { title: 'ComVinyl / Budget-Friendlymercial', icon: 'icon fa-solid fa-screwdriver-wrench' },
+            { title: 'Storm Damage Claim', icon: 'icon fa-solid fa-screwdriver-wrench' },
+            { title: 'Insulated / Energy Upgrade', icon: 'icon fa-solid fa-screwdriver-wrench' },
+            { title: 'Full Exterior Bundle', icon: 'icon fa-solid fa-screwdriver-wrench' },
+            { title: 'HOA / Rental Properties', icon: 'icon fa-solid fa-screwdriver-wrench' }
+        ],
+
+         flooring: [
+            { title: 'Fiber Cement / Premium', icon: 'icon fa-solid fa-screwdriver-wrench' },
+            { title: 'ComVinyl / Budget-Friendlymercial', icon: 'icon fa-solid fa-screwdriver-wrench' },
+            { title: 'Storm Damage Claim', icon: 'icon fa-solid fa-screwdriver-wrench' },
+            { title: 'Insulated / Energy Upgrade', icon: 'icon fa-solid fa-screwdriver-wrench' },
+            { title: 'Full Exterior Bundle', icon: 'icon fa-solid fa-screwdriver-wrench' },
+            { title: 'HOA / Rental Properties', icon: 'icon fa-solid fa-screwdriver-wrench' }
+        ],
+
+         gutter: [
+            { title: 'Fiber Cement / Premium', icon: 'icon fa-solid fa-screwdriver-wrench' },
+            { title: 'ComVinyl / Budget-Friendlymercial', icon: 'icon fa-solid fa-screwdriver-wrench' },
+            { title: 'Storm Damage Claim', icon: 'icon fa-solid fa-screwdriver-wrench' },
+            { title: 'Insulated / Energy Upgrade', icon: 'icon fa-solid fa-screwdriver-wrench' },
+            { title: 'Full Exterior Bundle', icon: 'icon fa-solid fa-screwdriver-wrench' },
+            { title: 'HOA / Rental Properties', icon: 'icon fa-solid fa-screwdriver-wrench' }
+        ],
+
+         fencing: [
+            { title: 'Fiber Cement / Premium', icon: 'icon fa-solid fa-screwdriver-wrench' },
+            { title: 'ComVinyl / Budget-Friendlymercial', icon: 'icon fa-solid fa-screwdriver-wrench' },
+            { title: 'Storm Damage Claim', icon: 'icon fa-solid fa-screwdriver-wrench' },
+            { title: 'Insulated / Energy Upgrade', icon: 'icon fa-solid fa-screwdriver-wrench' },
+            { title: 'Full Exterior Bundle', icon: 'icon fa-solid fa-screwdriver-wrench' },
+            { title: 'HOA / Rental Properties', icon: 'icon fa-solid fa-screwdriver-wrench' }
+        ],
+
+         solar: [
+            { title: 'Fiber Cement / Premium', icon: 'icon fa-solid fa-screwdriver-wrench' },
+            { title: 'ComVinyl / Budget-Friendlymercial', icon: 'icon fa-solid fa-screwdriver-wrench' },
+            { title: 'Storm Damage Claim', icon: 'icon fa-solid fa-screwdriver-wrench' },
+            { title: 'Insulated / Energy Upgrade', icon: 'icon fa-solid fa-screwdriver-wrench' },
+            { title: 'Full Exterior Bundle', icon: 'icon fa-solid fa-screwdriver-wrench' },
+            { title: 'HOA / Rental Properties', icon: 'icon fa-solid fa-screwdriver-wrench' }
+        ],
+
+         homesecurity: [
+            { title: 'Fiber Cement / Premium', icon: 'icon fa-solid fa-screwdriver-wrench' },
+            { title: 'ComVinyl / Budget-Friendlymercial', icon: 'icon fa-solid fa-screwdriver-wrench' },
+            { title: 'Storm Damage Claim', icon: 'icon fa-solid fa-screwdriver-wrench' },
+            { title: 'Insulated / Energy Upgrade', icon: 'icon fa-solid fa-screwdriver-wrench' },
+            { title: 'Full Exterior Bundle', icon: 'icon fa-solid fa-screwdriver-wrench' },
+            { title: 'HOA / Rental Properties', icon: 'icon fa-solid fa-screwdriver-wrench' }
+        ],
     };
 
 
@@ -711,7 +1716,7 @@ export class DataService {
 
         bathroom: {
             tag: 'WHAT WE DO?',
-            title: "bathroom Solutions Tailored to Your Situation",
+            title: "Bathroom Solutions Tailored to Your Situation",
 
             services: [
                 {
@@ -876,11 +1881,348 @@ export class DataService {
                 }
             ]
         },
+
+        kitchen: {
+            tag: 'WHAT WE DO?',
+            title: "Siding That Fits Your Home, Your Climate, and Your Budget",
+
+            services: [
+                {
+                    title: 'Fiber Cement / Premium',
+                    img: 'https://hadiman-next.vercel.app/images/services/3-1.jpg',
+                    desc:
+                        'James Hardie or LP SmartSide for homeowners who want the best — rot-proof, fire-resistant, 50-year warranty. The last siding your home will ever need.'
+                },
+                {
+                    title: 'Vinyl / Budget-Friendly',
+                    img: 'https://hadiman-next.vercel.app/images/services/3-2.jpg',
+                    desc:
+                        'Premium vinyl with a lifetime warranty. The most affordable path to a dramatically improved exterior. 100+ color options.'
+                },
+                {
+                    title: 'Storm Damage Claim',
+                    img: 'https://hadiman-next.vercel.app/images/services/3-3.jpg',
+                    desc:
+                        'Full insurance claim assistance from inspection to installation. We document damage, meet your adjuster, and ensure maximum payout.'
+                },
+                {
+                    title: 'Insulated / Energy Upgrade',
+                    img: 'https://hadiman-next.vercel.app/images/services/3-4.jpg',
+                    desc:
+                        'Foam-backed insulated siding reduces heat transfer and drafts. Pairs with new windows for whole-envelope energy efficiency.'
+                },
+                {
+                    title: 'Full Exterior Bundle',
+                    img: 'https://hadiman-next.vercel.app/images/services/3-1.jpg',
+                    desc: 'Siding + windows + gutters replaced in one project. Maximum value, single crew, one point of contact from start to finish.'
+                },
+                {
+                    title: 'HOA / Rental Properties',
+                    img: 'https://hadiman-next.vercel.app/images/services/3-4.jpg',
+                    desc: 'HOA-compliant color and material selection with documentation. Bulk pricing for rental portfolios and multi-unit properties.'
+                }
+            ]
+        },
+
+        plumbing: {
+            tag: 'WHAT WE DO?',
+            title: "Siding That Fits Your Home, Your Climate, and Your Budget",
+
+            services: [
+                {
+                    title: 'Fiber Cement / Premium',
+                    img: 'https://hadiman-next.vercel.app/images/services/3-1.jpg',
+                    desc:
+                        'James Hardie or LP SmartSide for homeowners who want the best — rot-proof, fire-resistant, 50-year warranty. The last siding your home will ever need.'
+                },
+                {
+                    title: 'Vinyl / Budget-Friendly',
+                    img: 'https://hadiman-next.vercel.app/images/services/3-2.jpg',
+                    desc:
+                        'Premium vinyl with a lifetime warranty. The most affordable path to a dramatically improved exterior. 100+ color options.'
+                },
+                {
+                    title: 'Storm Damage Claim',
+                    img: 'https://hadiman-next.vercel.app/images/services/3-3.jpg',
+                    desc:
+                        'Full insurance claim assistance from inspection to installation. We document damage, meet your adjuster, and ensure maximum payout.'
+                },
+                {
+                    title: 'Insulated / Energy Upgrade',
+                    img: 'https://hadiman-next.vercel.app/images/services/3-4.jpg',
+                    desc:
+                        'Foam-backed insulated siding reduces heat transfer and drafts. Pairs with new windows for whole-envelope energy efficiency.'
+                },
+                {
+                    title: 'Full Exterior Bundle',
+                    img: 'https://hadiman-next.vercel.app/images/services/3-1.jpg',
+                    desc: 'Siding + windows + gutters replaced in one project. Maximum value, single crew, one point of contact from start to finish.'
+                },
+                {
+                    title: 'HOA / Rental Properties',
+                    img: 'https://hadiman-next.vercel.app/images/services/3-4.jpg',
+                    desc: 'HOA-compliant color and material selection with documentation. Bulk pricing for rental portfolios and multi-unit properties.'
+                }
+            ]
+        },
+
+        door: {
+            tag: 'WHAT WE DO?',
+            title: "Siding That Fits Your Home, Your Climate, and Your Budget",
+
+            services: [
+                {
+                    title: 'Fiber Cement / Premium',
+                    img: 'https://hadiman-next.vercel.app/images/services/3-1.jpg',
+                    desc:
+                        'James Hardie or LP SmartSide for homeowners who want the best — rot-proof, fire-resistant, 50-year warranty. The last siding your home will ever need.'
+                },
+                {
+                    title: 'Vinyl / Budget-Friendly',
+                    img: 'https://hadiman-next.vercel.app/images/services/3-2.jpg',
+                    desc:
+                        'Premium vinyl with a lifetime warranty. The most affordable path to a dramatically improved exterior. 100+ color options.'
+                },
+                {
+                    title: 'Storm Damage Claim',
+                    img: 'https://hadiman-next.vercel.app/images/services/3-3.jpg',
+                    desc:
+                        'Full insurance claim assistance from inspection to installation. We document damage, meet your adjuster, and ensure maximum payout.'
+                },
+                {
+                    title: 'Insulated / Energy Upgrade',
+                    img: 'https://hadiman-next.vercel.app/images/services/3-4.jpg',
+                    desc:
+                        'Foam-backed insulated siding reduces heat transfer and drafts. Pairs with new windows for whole-envelope energy efficiency.'
+                },
+                {
+                    title: 'Full Exterior Bundle',
+                    img: 'https://hadiman-next.vercel.app/images/services/3-1.jpg',
+                    desc: 'Siding + windows + gutters replaced in one project. Maximum value, single crew, one point of contact from start to finish.'
+                },
+                {
+                    title: 'HOA / Rental Properties',
+                    img: 'https://hadiman-next.vercel.app/images/services/3-4.jpg',
+                    desc: 'HOA-compliant color and material selection with documentation. Bulk pricing for rental portfolios and multi-unit properties.'
+                }
+            ]
+        },
+
+        flooring: {
+            tag: 'WHAT WE DO?',
+            title: "Siding That Fits Your Home, Your Climate, and Your Budget",
+
+            services: [
+                {
+                    title: 'Fiber Cement / Premium',
+                    img: 'https://hadiman-next.vercel.app/images/services/3-1.jpg',
+                    desc:
+                        'James Hardie or LP SmartSide for homeowners who want the best — rot-proof, fire-resistant, 50-year warranty. The last siding your home will ever need.'
+                },
+                {
+                    title: 'Vinyl / Budget-Friendly',
+                    img: 'https://hadiman-next.vercel.app/images/services/3-2.jpg',
+                    desc:
+                        'Premium vinyl with a lifetime warranty. The most affordable path to a dramatically improved exterior. 100+ color options.'
+                },
+                {
+                    title: 'Storm Damage Claim',
+                    img: 'https://hadiman-next.vercel.app/images/services/3-3.jpg',
+                    desc:
+                        'Full insurance claim assistance from inspection to installation. We document damage, meet your adjuster, and ensure maximum payout.'
+                },
+                {
+                    title: 'Insulated / Energy Upgrade',
+                    img: 'https://hadiman-next.vercel.app/images/services/3-4.jpg',
+                    desc:
+                        'Foam-backed insulated siding reduces heat transfer and drafts. Pairs with new windows for whole-envelope energy efficiency.'
+                },
+                {
+                    title: 'Full Exterior Bundle',
+                    img: 'https://hadiman-next.vercel.app/images/services/3-1.jpg',
+                    desc: 'Siding + windows + gutters replaced in one project. Maximum value, single crew, one point of contact from start to finish.'
+                },
+                {
+                    title: 'HOA / Rental Properties',
+                    img: 'https://hadiman-next.vercel.app/images/services/3-4.jpg',
+                    desc: 'HOA-compliant color and material selection with documentation. Bulk pricing for rental portfolios and multi-unit properties.'
+                }
+            ]
+        },
+
+        gutter: {
+            tag: 'WHAT WE DO?',
+            title: "Siding That Fits Your Home, Your Climate, and Your Budget",
+
+            services: [
+                {
+                    title: 'Fiber Cement / Premium',
+                    img: 'https://hadiman-next.vercel.app/images/services/3-1.jpg',
+                    desc:
+                        'James Hardie or LP SmartSide for homeowners who want the best — rot-proof, fire-resistant, 50-year warranty. The last siding your home will ever need.'
+                },
+                {
+                    title: 'Vinyl / Budget-Friendly',
+                    img: 'https://hadiman-next.vercel.app/images/services/3-2.jpg',
+                    desc:
+                        'Premium vinyl with a lifetime warranty. The most affordable path to a dramatically improved exterior. 100+ color options.'
+                },
+                {
+                    title: 'Storm Damage Claim',
+                    img: 'https://hadiman-next.vercel.app/images/services/3-3.jpg',
+                    desc:
+                        'Full insurance claim assistance from inspection to installation. We document damage, meet your adjuster, and ensure maximum payout.'
+                },
+                {
+                    title: 'Insulated / Energy Upgrade',
+                    img: 'https://hadiman-next.vercel.app/images/services/3-4.jpg',
+                    desc:
+                        'Foam-backed insulated siding reduces heat transfer and drafts. Pairs with new windows for whole-envelope energy efficiency.'
+                },
+                {
+                    title: 'Full Exterior Bundle',
+                    img: 'https://hadiman-next.vercel.app/images/services/3-1.jpg',
+                    desc: 'Siding + windows + gutters replaced in one project. Maximum value, single crew, one point of contact from start to finish.'
+                },
+                {
+                    title: 'HOA / Rental Properties',
+                    img: 'https://hadiman-next.vercel.app/images/services/3-4.jpg',
+                    desc: 'HOA-compliant color and material selection with documentation. Bulk pricing for rental portfolios and multi-unit properties.'
+                }
+            ]
+        },
+
+        fencing: {
+            tag: 'WHAT WE DO?',
+            title: "Siding That Fits Your Home, Your Climate, and Your Budget",
+
+            services: [
+                {
+                    title: 'Fiber Cement / Premium',
+                    img: 'https://hadiman-next.vercel.app/images/services/3-1.jpg',
+                    desc:
+                        'James Hardie or LP SmartSide for homeowners who want the best — rot-proof, fire-resistant, 50-year warranty. The last siding your home will ever need.'
+                },
+                {
+                    title: 'Vinyl / Budget-Friendly',
+                    img: 'https://hadiman-next.vercel.app/images/services/3-2.jpg',
+                    desc:
+                        'Premium vinyl with a lifetime warranty. The most affordable path to a dramatically improved exterior. 100+ color options.'
+                },
+                {
+                    title: 'Storm Damage Claim',
+                    img: 'https://hadiman-next.vercel.app/images/services/3-3.jpg',
+                    desc:
+                        'Full insurance claim assistance from inspection to installation. We document damage, meet your adjuster, and ensure maximum payout.'
+                },
+                {
+                    title: 'Insulated / Energy Upgrade',
+                    img: 'https://hadiman-next.vercel.app/images/services/3-4.jpg',
+                    desc:
+                        'Foam-backed insulated siding reduces heat transfer and drafts. Pairs with new windows for whole-envelope energy efficiency.'
+                },
+                {
+                    title: 'Full Exterior Bundle',
+                    img: 'https://hadiman-next.vercel.app/images/services/3-1.jpg',
+                    desc: 'Siding + windows + gutters replaced in one project. Maximum value, single crew, one point of contact from start to finish.'
+                },
+                {
+                    title: 'HOA / Rental Properties',
+                    img: 'https://hadiman-next.vercel.app/images/services/3-4.jpg',
+                    desc: 'HOA-compliant color and material selection with documentation. Bulk pricing for rental portfolios and multi-unit properties.'
+                }
+            ]
+        },
+
+        solar: {
+            tag: 'WHAT WE DO?',
+            title: "Siding That Fits Your Home, Your Climate, and Your Budget",
+
+            services: [
+                {
+                    title: 'Fiber Cement / Premium',
+                    img: 'https://hadiman-next.vercel.app/images/services/3-1.jpg',
+                    desc:
+                        'James Hardie or LP SmartSide for homeowners who want the best — rot-proof, fire-resistant, 50-year warranty. The last siding your home will ever need.'
+                },
+                {
+                    title: 'Vinyl / Budget-Friendly',
+                    img: 'https://hadiman-next.vercel.app/images/services/3-2.jpg',
+                    desc:
+                        'Premium vinyl with a lifetime warranty. The most affordable path to a dramatically improved exterior. 100+ color options.'
+                },
+                {
+                    title: 'Storm Damage Claim',
+                    img: 'https://hadiman-next.vercel.app/images/services/3-3.jpg',
+                    desc:
+                        'Full insurance claim assistance from inspection to installation. We document damage, meet your adjuster, and ensure maximum payout.'
+                },
+                {
+                    title: 'Insulated / Energy Upgrade',
+                    img: 'https://hadiman-next.vercel.app/images/services/3-4.jpg',
+                    desc:
+                        'Foam-backed insulated siding reduces heat transfer and drafts. Pairs with new windows for whole-envelope energy efficiency.'
+                },
+                {
+                    title: 'Full Exterior Bundle',
+                    img: 'https://hadiman-next.vercel.app/images/services/3-1.jpg',
+                    desc: 'Siding + windows + gutters replaced in one project. Maximum value, single crew, one point of contact from start to finish.'
+                },
+                {
+                    title: 'HOA / Rental Properties',
+                    img: 'https://hadiman-next.vercel.app/images/services/3-4.jpg',
+                    desc: 'HOA-compliant color and material selection with documentation. Bulk pricing for rental portfolios and multi-unit properties.'
+                }
+            ]
+        },
+
+        homesecurity: {
+            tag: 'WHAT WE DO?',
+            title: "Siding That Fits Your Home, Your Climate, and Your Budget",
+
+            services: [
+                {
+                    title: 'Fiber Cement / Premium',
+                    img: 'https://hadiman-next.vercel.app/images/services/3-1.jpg',
+                    desc:
+                        'James Hardie or LP SmartSide for homeowners who want the best — rot-proof, fire-resistant, 50-year warranty. The last siding your home will ever need.'
+                },
+                {
+                    title: 'Vinyl / Budget-Friendly',
+                    img: 'https://hadiman-next.vercel.app/images/services/3-2.jpg',
+                    desc:
+                        'Premium vinyl with a lifetime warranty. The most affordable path to a dramatically improved exterior. 100+ color options.'
+                },
+                {
+                    title: 'Storm Damage Claim',
+                    img: 'https://hadiman-next.vercel.app/images/services/3-3.jpg',
+                    desc:
+                        'Full insurance claim assistance from inspection to installation. We document damage, meet your adjuster, and ensure maximum payout.'
+                },
+                {
+                    title: 'Insulated / Energy Upgrade',
+                    img: 'https://hadiman-next.vercel.app/images/services/3-4.jpg',
+                    desc:
+                        'Foam-backed insulated siding reduces heat transfer and drafts. Pairs with new windows for whole-envelope energy efficiency.'
+                },
+                {
+                    title: 'Full Exterior Bundle',
+                    img: 'https://hadiman-next.vercel.app/images/services/3-1.jpg',
+                    desc: 'Siding + windows + gutters replaced in one project. Maximum value, single crew, one point of contact from start to finish.'
+                },
+                {
+                    title: 'HOA / Rental Properties',
+                    img: 'https://hadiman-next.vercel.app/images/services/3-4.jpg',
+                    desc: 'HOA-compliant color and material selection with documentation. Bulk pricing for rental portfolios and multi-unit properties.'
+                }
+            ]
+        },
     };
 
     // *\----------------------------- comparison Content  ------------------------------------\*
 
     comparisonContent: any = {
+
         roofing: {
             tag: 'WHAT WE DO?',
             title: "We Know What's Keeping You Up at Night",
@@ -1110,12 +2452,359 @@ export class DataService {
                 },
             ]
         },
+
+         kitchen: {
+            tag: 'WHAT WE DO?',
+            title: "Siding That Fits Your Home, Your Climate, and Your Budget",
+
+            features: [
+                {
+                    feature: 'Quote Turnaround',
+                    others: '5–7 days',
+                    homeyy: 'Same day'
+                },
+                {
+                    feature: 'Material Recommendation',
+                    others: 'Push highest-margin product ',
+                    homeyy: 'Recommend based on your climate & budget'
+                },
+                {
+                    feature: 'Storm Damage Assistance',
+                    others: 'You contact insurance yourself',
+                    homeyy: 'Free inspection + full claim assistance'
+                },
+                {
+                    feature: 'HOA Compliance Help',
+                    others: 'Not offered',
+                    homeyy: 'Full documentation & approval support'
+                },
+                {
+                    feature: 'Bundling',
+                    others: 'Siding only',
+                    homeyy: 'Siding + windows + gutters in one project'
+                },
+                {
+                    feature: 'Daily Site Cleanup',
+                    others: 'End of project only',
+                    homeyy: 'Every evening — yard always tidy'
+                },
+                {
+                    feature: 'Financing',
+                    others: 'Not available',
+                    homeyy: '0% financing on full exterior projects'
+                },
+            ]
+        },
+
+         plumbing: {
+            tag: 'WHAT WE DO?',
+            title: "Siding That Fits Your Home, Your Climate, and Your Budget",
+
+            features: [
+                {
+                    feature: 'Quote Turnaround',
+                    others: '5–7 days',
+                    homeyy: 'Same day'
+                },
+                {
+                    feature: 'Material Recommendation',
+                    others: 'Push highest-margin product ',
+                    homeyy: 'Recommend based on your climate & budget'
+                },
+                {
+                    feature: 'Storm Damage Assistance',
+                    others: 'You contact insurance yourself',
+                    homeyy: 'Free inspection + full claim assistance'
+                },
+                {
+                    feature: 'HOA Compliance Help',
+                    others: 'Not offered',
+                    homeyy: 'Full documentation & approval support'
+                },
+                {
+                    feature: 'Bundling',
+                    others: 'Siding only',
+                    homeyy: 'Siding + windows + gutters in one project'
+                },
+                {
+                    feature: 'Daily Site Cleanup',
+                    others: 'End of project only',
+                    homeyy: 'Every evening — yard always tidy'
+                },
+                {
+                    feature: 'Financing',
+                    others: 'Not available',
+                    homeyy: '0% financing on full exterior projects'
+                },
+            ]
+        },
+
+         door: {
+            tag: 'WHAT WE DO?',
+            title: "Siding That Fits Your Home, Your Climate, and Your Budget",
+
+            features: [
+                {
+                    feature: 'Quote Turnaround',
+                    others: '5–7 days',
+                    homeyy: 'Same day'
+                },
+                {
+                    feature: 'Material Recommendation',
+                    others: 'Push highest-margin product ',
+                    homeyy: 'Recommend based on your climate & budget'
+                },
+                {
+                    feature: 'Storm Damage Assistance',
+                    others: 'You contact insurance yourself',
+                    homeyy: 'Free inspection + full claim assistance'
+                },
+                {
+                    feature: 'HOA Compliance Help',
+                    others: 'Not offered',
+                    homeyy: 'Full documentation & approval support'
+                },
+                {
+                    feature: 'Bundling',
+                    others: 'Siding only',
+                    homeyy: 'Siding + windows + gutters in one project'
+                },
+                {
+                    feature: 'Daily Site Cleanup',
+                    others: 'End of project only',
+                    homeyy: 'Every evening — yard always tidy'
+                },
+                {
+                    feature: 'Financing',
+                    others: 'Not available',
+                    homeyy: '0% financing on full exterior projects'
+                },
+            ]
+        },
+
+         flooring: {
+            tag: 'WHAT WE DO?',
+            title: "Siding That Fits Your Home, Your Climate, and Your Budget",
+
+            features: [
+                {
+                    feature: 'Quote Turnaround',
+                    others: '5–7 days',
+                    homeyy: 'Same day'
+                },
+                {
+                    feature: 'Material Recommendation',
+                    others: 'Push highest-margin product ',
+                    homeyy: 'Recommend based on your climate & budget'
+                },
+                {
+                    feature: 'Storm Damage Assistance',
+                    others: 'You contact insurance yourself',
+                    homeyy: 'Free inspection + full claim assistance'
+                },
+                {
+                    feature: 'HOA Compliance Help',
+                    others: 'Not offered',
+                    homeyy: 'Full documentation & approval support'
+                },
+                {
+                    feature: 'Bundling',
+                    others: 'Siding only',
+                    homeyy: 'Siding + windows + gutters in one project'
+                },
+                {
+                    feature: 'Daily Site Cleanup',
+                    others: 'End of project only',
+                    homeyy: 'Every evening — yard always tidy'
+                },
+                {
+                    feature: 'Financing',
+                    others: 'Not available',
+                    homeyy: '0% financing on full exterior projects'
+                },
+            ]
+        },
+
+         gutter: {
+            tag: 'WHAT WE DO?',
+            title: "Siding That Fits Your Home, Your Climate, and Your Budget",
+
+            features: [
+                {
+                    feature: 'Quote Turnaround',
+                    others: '5–7 days',
+                    homeyy: 'Same day'
+                },
+                {
+                    feature: 'Material Recommendation',
+                    others: 'Push highest-margin product ',
+                    homeyy: 'Recommend based on your climate & budget'
+                },
+                {
+                    feature: 'Storm Damage Assistance',
+                    others: 'You contact insurance yourself',
+                    homeyy: 'Free inspection + full claim assistance'
+                },
+                {
+                    feature: 'HOA Compliance Help',
+                    others: 'Not offered',
+                    homeyy: 'Full documentation & approval support'
+                },
+                {
+                    feature: 'Bundling',
+                    others: 'Siding only',
+                    homeyy: 'Siding + windows + gutters in one project'
+                },
+                {
+                    feature: 'Daily Site Cleanup',
+                    others: 'End of project only',
+                    homeyy: 'Every evening — yard always tidy'
+                },
+                {
+                    feature: 'Financing',
+                    others: 'Not available',
+                    homeyy: '0% financing on full exterior projects'
+                },
+            ]
+        },
+
+         fencing: {
+            tag: 'WHAT WE DO?',
+            title: "Siding That Fits Your Home, Your Climate, and Your Budget",
+
+            features: [
+                {
+                    feature: 'Quote Turnaround',
+                    others: '5–7 days',
+                    homeyy: 'Same day'
+                },
+                {
+                    feature: 'Material Recommendation',
+                    others: 'Push highest-margin product ',
+                    homeyy: 'Recommend based on your climate & budget'
+                },
+                {
+                    feature: 'Storm Damage Assistance',
+                    others: 'You contact insurance yourself',
+                    homeyy: 'Free inspection + full claim assistance'
+                },
+                {
+                    feature: 'HOA Compliance Help',
+                    others: 'Not offered',
+                    homeyy: 'Full documentation & approval support'
+                },
+                {
+                    feature: 'Bundling',
+                    others: 'Siding only',
+                    homeyy: 'Siding + windows + gutters in one project'
+                },
+                {
+                    feature: 'Daily Site Cleanup',
+                    others: 'End of project only',
+                    homeyy: 'Every evening — yard always tidy'
+                },
+                {
+                    feature: 'Financing',
+                    others: 'Not available',
+                    homeyy: '0% financing on full exterior projects'
+                },
+            ]
+        },
+
+        solar: {
+            tag: 'WHAT WE DO?',
+            title: "Siding That Fits Your Home, Your Climate, and Your Budget",
+
+            features: [
+                {
+                    feature: 'Quote Turnaround',
+                    others: '5–7 days',
+                    homeyy: 'Same day'
+                },
+                {
+                    feature: 'Material Recommendation',
+                    others: 'Push highest-margin product ',
+                    homeyy: 'Recommend based on your climate & budget'
+                },
+                {
+                    feature: 'Storm Damage Assistance',
+                    others: 'You contact insurance yourself',
+                    homeyy: 'Free inspection + full claim assistance'
+                },
+                {
+                    feature: 'HOA Compliance Help',
+                    others: 'Not offered',
+                    homeyy: 'Full documentation & approval support'
+                },
+                {
+                    feature: 'Bundling',
+                    others: 'Siding only',
+                    homeyy: 'Siding + windows + gutters in one project'
+                },
+                {
+                    feature: 'Daily Site Cleanup',
+                    others: 'End of project only',
+                    homeyy: 'Every evening — yard always tidy'
+                },
+                {
+                    feature: 'Financing',
+                    others: 'Not available',
+                    homeyy: '0% financing on full exterior projects'
+                },
+            ]
+        },
+
+         homesecurity: {
+            tag: 'WHAT WE DO?',
+            title: "Siding That Fits Your Home, Your Climate, and Your Budget",
+
+            features: [
+                {
+                    feature: 'Quote Turnaround',
+                    others: '5–7 days',
+                    homeyy: 'Same day'
+                },
+                {
+                    feature: 'Material Recommendation',
+                    others: 'Push highest-margin product ',
+                    homeyy: 'Recommend based on your climate & budget'
+                },
+                {
+                    feature: 'Storm Damage Assistance',
+                    others: 'You contact insurance yourself',
+                    homeyy: 'Free inspection + full claim assistance'
+                },
+                {
+                    feature: 'HOA Compliance Help',
+                    others: 'Not offered',
+                    homeyy: 'Full documentation & approval support'
+                },
+                {
+                    feature: 'Bundling',
+                    others: 'Siding only',
+                    homeyy: 'Siding + windows + gutters in one project'
+                },
+                {
+                    feature: 'Daily Site Cleanup',
+                    others: 'End of project only',
+                    homeyy: 'Every evening — yard always tidy'
+                },
+                {
+                    feature: 'Financing',
+                    others: 'Not available',
+                    homeyy: '0% financing on full exterior projects'
+                },
+            ]
+        },
+
+
     };
 
 
     // *\----------------------------- testimonial Content  ------------------------------------\*
 
     testimonialContent: any = {
+
         roofing: {
             tag: 'TESTIMONIALS',
             titleLine1: 'What Our Clients',
@@ -1233,7 +2922,6 @@ export class DataService {
             ]
         },
 
-
         hvac: {
             tag: 'TESTIMONIALS',
             titleLine1: 'What Our Clients',
@@ -1273,7 +2961,6 @@ export class DataService {
             ]
         },
 
-
         siding: {
             tag: 'TESTIMONIALS',
             titleLine1: 'What Our Clients',
@@ -1312,6 +2999,319 @@ export class DataService {
                 }
             ]
         },
+
+         kitchen: {
+            tag: 'TESTIMONIALS',
+            titleLine1: 'What Our Clients',
+            titleLine2: 'Are Saying?',
+            description:
+                'Hear from our satisfied clients who trust us for top-quality service,reliable results, and exceptional customer care on every project.',
+
+            reviews: [
+                {
+                    name: 'Jim & Carol B',
+                    location: 'Mike D, Spain',
+                    image: '../../../../assets/images/home/client_1.png',
+                    review:
+                        "After the hailstorm, [Company] came out within 48 hours, documented all the damage with photos, and handled everything with my insurance company. New fiber cement siding installed 3 weeks later — looks like a completely different house."
+                },
+                {
+                    name: 'Amanda P',
+                    location: 'New York, USA',
+                    image: '../../../../assets/images/home/client_2.png',
+                    review:
+                        "We'd been putting off residing for 3 years because we were overwhelmed by the options. [Company]'s consultant spent an hour with us, brought samples, and helped us pick something that looks amazing. Neighbors keep stopping to ask who we used."
+                },
+                {
+                    name: 'Jim & Carol B',
+                    location: 'Mike D, Spain',
+                    image: '../../../../assets/images/home/client_1.png',
+                    review:
+                        "After the hailstorm, [Company] came out within 48 hours, documented all the damage with photos, and handled everything with my insurance company. New fiber cement siding installed 3 weeks later — looks like a completely different house."
+                },
+                {
+                    name: 'Amanda P',
+                    location: 'New York, USA',
+                    image: '../../../../assets/images/home/client_2.png',
+                    review:
+                        "We'd been putting off residing for 3 years because we were overwhelmed by the options. [Company]'s consultant spent an hour with us, brought samples, and helped us pick something that looks amazing. Neighbors keep stopping to ask who we used."
+                }
+            ]
+        },
+
+         plumbing: {
+            tag: 'TESTIMONIALS',
+            titleLine1: 'What Our Clients',
+            titleLine2: 'Are Saying?',
+            description:
+                'Hear from our satisfied clients who trust us for top-quality service,reliable results, and exceptional customer care on every project.',
+
+            reviews: [
+                {
+                    name: 'Jim & Carol B',
+                    location: 'Mike D, Spain',
+                    image: '../../../../assets/images/home/client_1.png',
+                    review:
+                        "After the hailstorm, [Company] came out within 48 hours, documented all the damage with photos, and handled everything with my insurance company. New fiber cement siding installed 3 weeks later — looks like a completely different house."
+                },
+                {
+                    name: 'Amanda P',
+                    location: 'New York, USA',
+                    image: '../../../../assets/images/home/client_2.png',
+                    review:
+                        "We'd been putting off residing for 3 years because we were overwhelmed by the options. [Company]'s consultant spent an hour with us, brought samples, and helped us pick something that looks amazing. Neighbors keep stopping to ask who we used."
+                },
+                {
+                    name: 'Jim & Carol B',
+                    location: 'Mike D, Spain',
+                    image: '../../../../assets/images/home/client_1.png',
+                    review:
+                        "After the hailstorm, [Company] came out within 48 hours, documented all the damage with photos, and handled everything with my insurance company. New fiber cement siding installed 3 weeks later — looks like a completely different house."
+                },
+                {
+                    name: 'Amanda P',
+                    location: 'New York, USA',
+                    image: '../../../../assets/images/home/client_2.png',
+                    review:
+                        "We'd been putting off residing for 3 years because we were overwhelmed by the options. [Company]'s consultant spent an hour with us, brought samples, and helped us pick something that looks amazing. Neighbors keep stopping to ask who we used."
+                }
+            ]
+        },
+
+         door: {
+            tag: 'TESTIMONIALS',
+            titleLine1: 'What Our Clients',
+            titleLine2: 'Are Saying?',
+            description:
+                'Hear from our satisfied clients who trust us for top-quality service,reliable results, and exceptional customer care on every project.',
+
+            reviews: [
+                {
+                    name: 'Jim & Carol B',
+                    location: 'Mike D, Spain',
+                    image: '../../../../assets/images/home/client_1.png',
+                    review:
+                        "After the hailstorm, [Company] came out within 48 hours, documented all the damage with photos, and handled everything with my insurance company. New fiber cement siding installed 3 weeks later — looks like a completely different house."
+                },
+                {
+                    name: 'Amanda P',
+                    location: 'New York, USA',
+                    image: '../../../../assets/images/home/client_2.png',
+                    review:
+                        "We'd been putting off residing for 3 years because we were overwhelmed by the options. [Company]'s consultant spent an hour with us, brought samples, and helped us pick something that looks amazing. Neighbors keep stopping to ask who we used."
+                },
+                {
+                    name: 'Jim & Carol B',
+                    location: 'Mike D, Spain',
+                    image: '../../../../assets/images/home/client_1.png',
+                    review:
+                        "After the hailstorm, [Company] came out within 48 hours, documented all the damage with photos, and handled everything with my insurance company. New fiber cement siding installed 3 weeks later — looks like a completely different house."
+                },
+                {
+                    name: 'Amanda P',
+                    location: 'New York, USA',
+                    image: '../../../../assets/images/home/client_2.png',
+                    review:
+                        "We'd been putting off residing for 3 years because we were overwhelmed by the options. [Company]'s consultant spent an hour with us, brought samples, and helped us pick something that looks amazing. Neighbors keep stopping to ask who we used."
+                }
+            ]
+        },
+
+         flooring: {
+            tag: 'TESTIMONIALS',
+            titleLine1: 'What Our Clients',
+            titleLine2: 'Are Saying?',
+            description:
+                'Hear from our satisfied clients who trust us for top-quality service,reliable results, and exceptional customer care on every project.',
+
+            reviews: [
+                {
+                    name: 'Jim & Carol B',
+                    location: 'Mike D, Spain',
+                    image: '../../../../assets/images/home/client_1.png',
+                    review:
+                        "After the hailstorm, [Company] came out within 48 hours, documented all the damage with photos, and handled everything with my insurance company. New fiber cement siding installed 3 weeks later — looks like a completely different house."
+                },
+                {
+                    name: 'Amanda P',
+                    location: 'New York, USA',
+                    image: '../../../../assets/images/home/client_2.png',
+                    review:
+                        "We'd been putting off residing for 3 years because we were overwhelmed by the options. [Company]'s consultant spent an hour with us, brought samples, and helped us pick something that looks amazing. Neighbors keep stopping to ask who we used."
+                },
+                {
+                    name: 'Jim & Carol B',
+                    location: 'Mike D, Spain',
+                    image: '../../../../assets/images/home/client_1.png',
+                    review:
+                        "After the hailstorm, [Company] came out within 48 hours, documented all the damage with photos, and handled everything with my insurance company. New fiber cement siding installed 3 weeks later — looks like a completely different house."
+                },
+                {
+                    name: 'Amanda P',
+                    location: 'New York, USA',
+                    image: '../../../../assets/images/home/client_2.png',
+                    review:
+                        "We'd been putting off residing for 3 years because we were overwhelmed by the options. [Company]'s consultant spent an hour with us, brought samples, and helped us pick something that looks amazing. Neighbors keep stopping to ask who we used."
+                }
+            ]
+        },
+
+         gutter: {
+            tag: 'TESTIMONIALS',
+            titleLine1: 'What Our Clients',
+            titleLine2: 'Are Saying?',
+            description:
+                'Hear from our satisfied clients who trust us for top-quality service,reliable results, and exceptional customer care on every project.',
+
+            reviews: [
+                {
+                    name: 'Jim & Carol B',
+                    location: 'Mike D, Spain',
+                    image: '../../../../assets/images/home/client_1.png',
+                    review:
+                        "After the hailstorm, [Company] came out within 48 hours, documented all the damage with photos, and handled everything with my insurance company. New fiber cement siding installed 3 weeks later — looks like a completely different house."
+                },
+                {
+                    name: 'Amanda P',
+                    location: 'New York, USA',
+                    image: '../../../../assets/images/home/client_2.png',
+                    review:
+                        "We'd been putting off residing for 3 years because we were overwhelmed by the options. [Company]'s consultant spent an hour with us, brought samples, and helped us pick something that looks amazing. Neighbors keep stopping to ask who we used."
+                },
+                {
+                    name: 'Jim & Carol B',
+                    location: 'Mike D, Spain',
+                    image: '../../../../assets/images/home/client_1.png',
+                    review:
+                        "After the hailstorm, [Company] came out within 48 hours, documented all the damage with photos, and handled everything with my insurance company. New fiber cement siding installed 3 weeks later — looks like a completely different house."
+                },
+                {
+                    name: 'Amanda P',
+                    location: 'New York, USA',
+                    image: '../../../../assets/images/home/client_2.png',
+                    review:
+                        "We'd been putting off residing for 3 years because we were overwhelmed by the options. [Company]'s consultant spent an hour with us, brought samples, and helped us pick something that looks amazing. Neighbors keep stopping to ask who we used."
+                }
+            ]
+        },
+
+         fencing: {
+            tag: 'TESTIMONIALS',
+            titleLine1: 'What Our Clients',
+            titleLine2: 'Are Saying?',
+            description:
+                'Hear from our satisfied clients who trust us for top-quality service,reliable results, and exceptional customer care on every project.',
+
+            reviews: [
+                {
+                    name: 'Jim & Carol B',
+                    location: 'Mike D, Spain',
+                    image: '../../../../assets/images/home/client_1.png',
+                    review:
+                        "After the hailstorm, [Company] came out within 48 hours, documented all the damage with photos, and handled everything with my insurance company. New fiber cement siding installed 3 weeks later — looks like a completely different house."
+                },
+                {
+                    name: 'Amanda P',
+                    location: 'New York, USA',
+                    image: '../../../../assets/images/home/client_2.png',
+                    review:
+                        "We'd been putting off residing for 3 years because we were overwhelmed by the options. [Company]'s consultant spent an hour with us, brought samples, and helped us pick something that looks amazing. Neighbors keep stopping to ask who we used."
+                },
+                {
+                    name: 'Jim & Carol B',
+                    location: 'Mike D, Spain',
+                    image: '../../../../assets/images/home/client_1.png',
+                    review:
+                        "After the hailstorm, [Company] came out within 48 hours, documented all the damage with photos, and handled everything with my insurance company. New fiber cement siding installed 3 weeks later — looks like a completely different house."
+                },
+                {
+                    name: 'Amanda P',
+                    location: 'New York, USA',
+                    image: '../../../../assets/images/home/client_2.png',
+                    review:
+                        "We'd been putting off residing for 3 years because we were overwhelmed by the options. [Company]'s consultant spent an hour with us, brought samples, and helped us pick something that looks amazing. Neighbors keep stopping to ask who we used."
+                }
+            ]
+        },
+
+         solar: {
+            tag: 'TESTIMONIALS',
+            titleLine1: 'What Our Clients',
+            titleLine2: 'Are Saying?',
+            description:
+                'Hear from our satisfied clients who trust us for top-quality service,reliable results, and exceptional customer care on every project.',
+
+            reviews: [
+                {
+                    name: 'Jim & Carol B',
+                    location: 'Mike D, Spain',
+                    image: '../../../../assets/images/home/client_1.png',
+                    review:
+                        "After the hailstorm, [Company] came out within 48 hours, documented all the damage with photos, and handled everything with my insurance company. New fiber cement siding installed 3 weeks later — looks like a completely different house."
+                },
+                {
+                    name: 'Amanda P',
+                    location: 'New York, USA',
+                    image: '../../../../assets/images/home/client_2.png',
+                    review:
+                        "We'd been putting off residing for 3 years because we were overwhelmed by the options. [Company]'s consultant spent an hour with us, brought samples, and helped us pick something that looks amazing. Neighbors keep stopping to ask who we used."
+                },
+                {
+                    name: 'Jim & Carol B',
+                    location: 'Mike D, Spain',
+                    image: '../../../../assets/images/home/client_1.png',
+                    review:
+                        "After the hailstorm, [Company] came out within 48 hours, documented all the damage with photos, and handled everything with my insurance company. New fiber cement siding installed 3 weeks later — looks like a completely different house."
+                },
+                {
+                    name: 'Amanda P',
+                    location: 'New York, USA',
+                    image: '../../../../assets/images/home/client_2.png',
+                    review:
+                        "We'd been putting off residing for 3 years because we were overwhelmed by the options. [Company]'s consultant spent an hour with us, brought samples, and helped us pick something that looks amazing. Neighbors keep stopping to ask who we used."
+                }
+            ]
+        },
+
+         homesecurity: {
+            tag: 'TESTIMONIALS',
+            titleLine1: 'What Our Clients',
+            titleLine2: 'Are Saying?',
+            description:
+                'Hear from our satisfied clients who trust us for top-quality service,reliable results, and exceptional customer care on every project.',
+
+            reviews: [
+                {
+                    name: 'Jim & Carol B',
+                    location: 'Mike D, Spain',
+                    image: '../../../../assets/images/home/client_1.png',
+                    review:
+                        "After the hailstorm, [Company] came out within 48 hours, documented all the damage with photos, and handled everything with my insurance company. New fiber cement siding installed 3 weeks later — looks like a completely different house."
+                },
+                {
+                    name: 'Amanda P',
+                    location: 'New York, USA',
+                    image: '../../../../assets/images/home/client_2.png',
+                    review:
+                        "We'd been putting off residing for 3 years because we were overwhelmed by the options. [Company]'s consultant spent an hour with us, brought samples, and helped us pick something that looks amazing. Neighbors keep stopping to ask who we used."
+                },
+                {
+                    name: 'Jim & Carol B',
+                    location: 'Mike D, Spain',
+                    image: '../../../../assets/images/home/client_1.png',
+                    review:
+                        "After the hailstorm, [Company] came out within 48 hours, documented all the damage with photos, and handled everything with my insurance company. New fiber cement siding installed 3 weeks later — looks like a completely different house."
+                },
+                {
+                    name: 'Amanda P',
+                    location: 'New York, USA',
+                    image: '../../../../assets/images/home/client_2.png',
+                    review:
+                        "We'd been putting off residing for 3 years because we were overwhelmed by the options. [Company]'s consultant spent an hour with us, brought samples, and helped us pick something that looks amazing. Neighbors keep stopping to ask who we used."
+                }
+            ]
+        },
+
     };
 
 }

@@ -101,8 +101,8 @@ export class HomeComponent implements OnInit, AfterViewInit {
 
   redirect_to(data: any) {
     const Pages = ['roofing', 'hvac', 'window', 'siding', 'bathroom'];
-    this.router.navigateByUrl(Pages.includes(data.path) ? `/services-list/${data.path}` : `/services/${data.path}`
-    );
+    this.router.navigateByUrl(Pages.includes(data.path) ? `/services-list/${data.path}` : `/services/${data.path}`);
+    // this.router.navigateByUrl(`/services-list/${data.path}`);
   }
   // ========================================================
 
@@ -169,9 +169,19 @@ export class HomeComponent implements OnInit, AfterViewInit {
   //     `inset(0 ${100 - value}% 0 0)`;
   // }
 
+
+  redirect(){
+    this.router.navigate(['/']);
+  setTimeout(() => {
+   this.router.navigate(['/'], { fragment: 'contact' });
+  }, 10);
 }
 
+ redirect_two(path: any) {
+    this.router.navigateByUrl(`${path}`);
+  }
 
+}
 
 
 

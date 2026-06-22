@@ -7,6 +7,7 @@ import { FormsModule, ReactiveFormsModule } from '@angular/forms';
 import { StatsFormModule } from '../../common/stats-form/stats-form.module';
 import { ContactFormModule } from '../../common/contact-form/contact-form.module';
 import { CarouselModule } from 'ngx-owl-carousel-o';
+import { ServicesFormModule } from '../../common/services-from/services-form.module';
 
 @NgModule({
   declarations: [
@@ -19,8 +20,8 @@ import { CarouselModule } from 'ngx-owl-carousel-o';
     CarouselModule,
     ReactiveFormsModule,
     StatsFormModule,
-    ContactFormModule
-
+    ContactFormModule,
+    ServicesFormModule
   ],
   providers: [],
 })

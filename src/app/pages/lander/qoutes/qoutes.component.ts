@@ -1,123 +1,214 @@
 import { Component, OnInit } from '@angular/core';
 import { ActivatedRoute } from '@angular/router';
+import { FormsService } from 'src/app/services/forms.service';
+
+interface FormField {
+  label: string;
+  key: string;
+  placeholder: string;
+  type: string;
+}
+
+interface Step {
+  title: string;
+  subtitle?: string;
+  type: 'intro' | 'buttons' | 'form' | 'location' | 'contact' | 'success';
+  field?: string;
+  options?: string[];
+  fields?: FormField[];
+}
 
 @Component({
   selector: 'app-qoutes',
   templateUrl: './qoutes.component.html',
-  styleUrls: ['./qoutes.component.scss'],
+  styleUrls: ['./qoutes.component.scss']
 })
 export class QoutesComponent implements OnInit {
+
   step = 1;
-  totalSteps = 8;
+  totalSteps = 1;
+
+  path_name: any;
+  imageUrl = '';
+  data: any;
+
+  steps: Step[] = [];
 
   form: any = {
     zip: '',
-    service: '',
+    projectType: '',
+    roofType: '',
+    systemType: '',
+    homeOwner: '',
     timeline: '',
-    serivce_one: '',
-    service_two: '',
+
     firstName: '',
     lastName: '',
+
     address: '',
     zipcode: '',
+    purchaseTimeFrame: '',
+    authorized: false,
+
+    phone: '',
+    bestTimeToCall: '',
     email: ''
   };
-
-  qoutes = [
-    { title: 'AC & Heat', path: "hvac", icon: '../../../../assets/images/services/hvac.jpg' },
-    { title: 'Bathroom', path: "bathroom", icon: '../../../../assets/images/services/bathroom.jpg' },
-    { title: 'Kitchen', path: "kitchen", icon: '../../../../assets/images/services/kitchen.jpg' },
-    { title: 'Plumbing', path: "plumbing", icon: '../../../../assets/images/services/plumbing.jpg' },
-    { title: 'Window', path: "window", icon: '../../../../assets/images/services/windows.webp' },
-    { title: 'Door', path: "door", icon: '../../../../assets/images/services/door.jpg' },
-    { title: 'Flooring', path: "flooring", icon: '../../../../assets/images/services/flooring.jpg' },
-    { title: 'Gutter', path: "gutter", icon: '../../../../assets/images/services/gutter.jpg' },
-    { title: 'Fencing', path: "fencing", icon: '../../../../assets/images/services/fencing.jpg' },
-    { title: 'Solar', path: "solar", icon: '../../../../assets/images/services/solar.jpg' },
-    { title: 'Roofing', path: "roofing", icon: '../../../../assets/images/services/roofing.webp' },
-    { title: 'Home Security', path: "home-security", icon: '../../../../assets/images/services/security.jpg' },
-    { title: 'Siding', path: "siding", icon: '../../../../assets/images/services/siding.jpg' }
-  ]
-  path_name: any;
-  data: any;
-  imageUrl: string;
+  service_name: any;
 
   constructor(
-    private ActivateRoute: ActivatedRoute,
-  ) {
-    this.path_name = this.ActivateRoute.snapshot.paramMap.get('qoute-name');
-
-    this.data=this.qoutes.filter((s:any)=>s.path===this.path_name);
-    this.imageUrl=this.data[0].icon;
-    console.log(this.imageUrl);
-  }
+    private activatedRoute: ActivatedRoute,
+    public formsService: FormsService
+  ) { }
 
   ngOnInit(): void {
 
+    this.path_name = this.activatedRoute.snapshot.paramMap.get('qoute-name');
+    this.service_name = this.path_name === 'hvac' ? 'HVAC' : this.path_name;
+    this.data = this.formsService.qoutes.find(x => x.path === this.path_name);
+
+    if (this.data) {
+      this.imageUrl = this.data.icon;
+    }
+
+    this.loadSteps(this.path_name);
   }
 
+  loadSteps(service: string): void {
 
-  nextStep() {
-    if (this.step === 1 && !this.form.zip) return;
-    this.step++;
+    const configs: { [key: string]: Step[] } = {
+
+      solar: this.formsService.solar,
+      kitchen: this.formsService.kitchen,
+      plumbing: this.formsService.plumbing,
+      door: this.formsService.door,
+      flooring: this.formsService.flooring,
+      gutter: this.formsService.gutter,
+      fencing: this.formsService.fencing,
+      homesecurity: this.formsService.homesecurity,
+      roofing: this.formsService.roofing,
+      hvac: this.formsService.hvac,
+      window: this.formsService.window,
+      bathroom: this.formsService.bathroom,
+      siding: this.formsService.siding
+
+    };
+
+    this.steps = [
+
+      {
+        title: `Get Free Quotes on New, Affordable ${this.service_name}`,
+        subtitle:
+          `The fastest way to compare ${this.service_name} prices. Get a free quote on new ${this.service_name} for your home.`,
+        type: 'intro'
+      },
+
+      ...(configs[service] || configs['homesecurity']),
+
+      {
+        title: 'What is your name?',
+        type: 'form',
+        fields: [
+          {
+            label: 'First Name',
+            key: 'firstName',
+            placeholder: 'First Name',
+            type: 'text'
+          },
+          {
+            label: 'Last Name',
+            key: 'lastName',
+            placeholder: 'Last Name',
+            type: 'text'
+          }
+        ]
+      },
+
+      {
+        title: 'Where will this project take place?',
+        type: 'location',
+        options: [
+          'Immediately',
+          'Within 1 Month',
+          '1-3 Months',
+          '3+ Months'
+        ],
+        fields: [
+          {
+            label: 'Address',
+            key: 'address',
+            placeholder: '123 Your Street',
+            type: 'text'
+          },
+        ]
+      },
+
+      {
+        title: 'Please enter your phone number and email',
+        type: 'contact',
+        options: [
+          'Morning',
+          'Afternoon',
+          'Evening',
+          'Anytime'
+        ]
+      },
+
+      {
+        title: 'Thank you for your application!',
+        type: 'success'
+      }
+    ];
+
+    this.totalSteps = this.steps.length;
   }
 
-  select(val: string) {
-    if (this.step === 2) this.form.service = val;
-    if (this.step === 3) this.form.timeline = val;
-    if (this.step === 4) this.form.timeline = val;
-    if (this.step === 5) this.form.timeline = val;
+  nextStep(): void {
+
+    if (
+      this.steps[this.step - 1]?.type === 'intro' &&
+      !this.form.zip
+    ) {
+      return;
+    }
+
+    if (this.step < this.totalSteps) {
+      this.step++;
+    }
+  }
+
+  previousStep(): void {
+
+    if (this.step > 1) {
+      this.step--;
+    }
+  }
+
+  selectOption(field: string | undefined, value: string): void {
+    if (!field) {
+      return;
+    }
+    this.form[field] = value;
+    this.nextStep();
+  }
+
+  submitForm(): void {
+    // const currentStep =
+    //   this.steps[this.step - 1];
+    // if (currentStep.type === 'contact') {
+    //   if (
+    //     !this.form.phone ||
+    //     !this.form.email
+    //   ) {
+    //     alert('Please complete all fields');
+    //     return;
+    //   }
+    // }
+
+    // console.log('FORM DATA', this.form);
 
     this.nextStep();
   }
 
-  reset() {
-    this.step = 1;
-    this.form = {
-      zip: '',
-      service: '',
-      timeline: '',
-      serivce_one: '',
-      service_two: '',
-      firstName: '',
-      lastName: '',
-      address: '',
-      zipcode: '',
-      email: ''
-    };
-  }
-
-  submitForm() {
-    if (!this.form.firstName || !this.form.lastName) {
-      alert('Please fill all fields');
-      return;
-    }
-
-    console.log('Final Data:', this.form);
-
-    this.step = 7; // optional thank you step
-  }
-
-
-  submit_Form() {
-    if (!this.form.address || !this.form.zipcode || !this.form.email) {
-      alert('Please fill all fields');
-      return;
-    }
-
-    console.log('Final Data:', this.form);
-
-    this.step = 8;
-  }
-
 
 }
-
-
-
-
-
-
-
-
-

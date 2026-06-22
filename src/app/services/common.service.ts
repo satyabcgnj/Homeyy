@@ -33,9 +33,9 @@ export class CommonService {
 
   public GenerateTags(tags: any) {
     tags = {
-      title: 'HVAC Master',
-      description: 'HVAC Master',
-      keywords: 'HVAC Master',
+      title: 'Homeyy',
+      description: 'Homeyy',
+      keywords: 'Homeyy',
       image: '',
       path: '',
       ...tags

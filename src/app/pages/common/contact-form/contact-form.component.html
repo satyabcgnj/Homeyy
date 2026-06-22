@@ -12,17 +12,17 @@
             <form [formGroup]="contact_Form">
                 <div class="form-grid">
                     <div>
-                        <input type="text" placeholder="First name here" formControlName="Name">
+                        <input type="text" placeholder="Name here" formControlName="Name">
                         <div *ngIf="Submitted && this.contact_Form.get('Name').hasError('required')"
                             class="invalid_feedback">
-                            First name is required.</div>
+                            Name is required.</div>
                     </div>
 
                     <div>
-                        <input type="text" placeholder="Last name here" formControlName="Last_Name">
-                        <div *ngIf="Submitted && this.contact_Form.get('Last_Name').hasError('required')"
+                        <input type="text" placeholder="Mobile no" formControlName="Mobile" max="10">
+                        <div *ngIf="Submitted && this.contact_Form.get('Mobile').hasError('required')"
                             class="invalid_feedback">
-                            Last name is required.</div>
+                            Mobile no is required.</div>
                     </div>
 
                     <div>
@@ -34,10 +34,13 @@
                     </div>
 
                     <div>
-                        <input type="text" placeholder="How can we help you?" formControlName="Mobile" maxlength="10">
-                        <div *ngIf="Submitted && this.contact_Form.get('Mobile').hasError('required')"
+                        <select formControlName="Service">
+                            <option value="" disabled selected>Select a service</option>
+                            <option *ngFor="let service of services" [value]="service">{{ service }}</option>
+                        </select>
+                        <div *ngIf="Submitted && contact_Form.get('Service').hasError('required')"
                             class="invalid_feedback">
-                            This field is required.</div>
+                            Please select a service.</div>
                     </div>
 
                 </div>

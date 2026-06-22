@@ -36,9 +36,7 @@ export class ServicesComponent implements OnInit {
 
 
   redirect_to(data: any) {
-    const Pages = ['roofing', 'hvac', 'window', 'siding', 'bathroom'];
-     this.router.navigateByUrl(Pages.includes(data.path)? `/services-list/${data.path}`: `/services/${data.path}`
-  );
+     this.router.navigateByUrl(`/services/${data.path}`);
   }
 
 }

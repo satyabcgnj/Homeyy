@@ -18,7 +18,7 @@
                 <!-- CENTER: MENU -->
                 <ul class="navbar-nav nav-center">
                     <li class="nav-item" *ngFor="let item of navItems" routerLinkActive="active">
-                        <a class="nav-link" [routerLink]="item.link">
+                        <a class="nav-link" (click)="redirect_to(item)">
                             <span>{{ item.label }}</span>
                         </a>
                     </li>
@@ -26,7 +26,7 @@
 
                 <!-- RIGHT: BUTTON -->
                 <div class="nav-right">
-                    <button class="quote-btn">
+                    <button class="quote-btn" (click)="redirect()">
                         <span>GET A QUOTE</span>
                         <i class="corner top-left"></i>
                         <i class="corner bottom-right"></i>
