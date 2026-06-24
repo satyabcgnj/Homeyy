@@ -100,84 +100,18 @@ export class HomeComponent implements OnInit, AfterViewInit {
 
 
   redirect_to(data: any) {
-    const Pages = ['roofing', 'hvac', 'window', 'siding', 'bathroom'];
-    this.router.navigateByUrl(Pages.includes(data.path) ? `/services-list/${data.path}` : `/services/${data.path}`);
-    // this.router.navigateByUrl(`/services-list/${data.path}`);
+    const url = `/services-list/${data.path}`;
+    window.open(url, '_blank');
   }
-  // ========================================================
 
-  //  projects = [
-  //   {
-  //     after: 'https://hadiman-next.vercel.app/images/projects/1-1.jpg',
-  //     before: 'https://hadiman-next.vercel.app/images/projects/1-2.jpg',
-  //     position: 50
-  //   },
-
-  // ];
-
-
-  //   @ViewChild('container') container!: ElementRef;
-  // @ViewChild('afterWrapper') afterWrapper!: ElementRef;
-  // @ViewChild('slider') slider!: ElementRef;
-
-  // isDragging = false;
-
-  // // 🔥 Smooth values
-  // current = 50;
-  // target = 50;
-
-  // startDrag(e: MouseEvent | TouchEvent) {
-  //   e.preventDefault();
-  //   this.isDragging = true;
-  // }
-
-  // @HostListener('window:mouseup')
-  // @HostListener('window:touchend')
-  // stopDrag() {
-  //   this.isDragging = false;
-  // }
-
-  // @HostListener('window:mousemove', ['$event'])
-  // @HostListener('window:touchmove', ['$event'])
-  // onMove(e: MouseEvent | TouchEvent) {
-  //   if (!this.isDragging) return;
-
-  //   const rect = this.container.nativeElement.getBoundingClientRect();
-
-  //   let clientX = e instanceof MouseEvent
-  //     ? e.clientX
-  //     : e.touches[0].clientX;
-
-  //   let percent = ((clientX - rect.left) / rect.width) * 100;
-  //   this.target = Math.max(0, Math.min(100, percent));
-  // }
-
-  // // 🔥 MAGIC SMOOTH LOOP
-  // animate() {
-  //   requestAnimationFrame(() => this.animate());
-
-  //   // easing (smooth follow)
-  //   this.current += (this.target - this.current) * 0.1;
-
-  //   const value = this.current;
-
-  //   // move slider
-  //   this.slider.nativeElement.style.left = `${value}%`;
-
-  //   // reveal image using clip-path (GPU fast)
-  //   this.afterWrapper.nativeElement.style.clipPath =
-  //     `inset(0 ${100 - value}% 0 0)`;
-  // }
-
-
-  redirect(){
+  redirect() {
     this.router.navigate(['/']);
-  setTimeout(() => {
-   this.router.navigate(['/'], { fragment: 'contact' });
-  }, 10);
-}
+    setTimeout(() => {
+      this.router.navigate(['/'], { fragment: 'contact' });
+    }, 10);
+  }
 
- redirect_two(path: any) {
+  redirect_two(path: any) {
     this.router.navigateByUrl(`${path}`);
   }
 

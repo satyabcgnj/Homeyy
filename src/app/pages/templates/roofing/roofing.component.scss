@@ -940,6 +940,7 @@
   width: 100%;
   overflow: hidden;
   padding-bottom: 60px;
+  padding-top: 60px;
 
   .marquee-track {
     display: flex;
@@ -985,6 +986,7 @@
 @media (max-width: 1199px) {
   .marquee-container {
     padding-bottom: 50px;
+    padding-top: 50px;
 
     .marquee-content {
       gap: 40px;
@@ -1005,6 +1007,7 @@
 @media (max-width: 991px) {
   .marquee-container {
     padding-bottom: 40px;
+    padding-top: 40px;
 
     .marquee-content {
       gap: 30px;
@@ -1026,6 +1029,7 @@
 @media (max-width: 767px) {
   .marquee-container {
     padding-bottom: 30px;
+    padding-top: 30px;
 
     .marquee-track {
       animation-duration: 40s;

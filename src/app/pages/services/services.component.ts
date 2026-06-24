@@ -36,7 +36,8 @@ export class ServicesComponent implements OnInit {
 
 
   redirect_to(data: any) {
-     this.router.navigateByUrl(`/services/${data.path}`);
+    const url = `/services/${data.path}`;
+    window.open(url, '_blank');
   }
 
 }
