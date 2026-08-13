@@ -5,53 +5,51 @@ import { Component, ElementRef, Input, OnDestroy, OnInit } from '@angular/core';
   templateUrl: './stats-form.component.html',
   styleUrls: ['./stats-form.component.scss'],
 })
-export class StatsFormComponent implements OnInit,OnDestroy  {
- @Input() target = 0;
+export class StatsFormComponent implements OnInit, OnDestroy {
+
+  @Input() target = 0;
   @Input() duration = 2000; // ms
   @Input() suffix = '';
 
   value = 0;
-  private observer!: IntersectionObserver;
-  private animated = false;
+
+  private observer?: IntersectionObserver;
+  private timer?: any;
 
   constructor(private el: ElementRef) {}
 
   ngOnInit() {
-    this.initObserver();
-  }
-
-  ngOnDestroy() {
-    if (this.observer) {
-      this.observer.disconnect();
-    }
-  }
-
-  private initObserver() {
+    // Count up the first time the tile scrolls into view
     this.observer = new IntersectionObserver(entries => {
-      entries.forEach(entry => {
-        if (entry.isIntersecting && !this.animated) {
-          this.animated = true;
-          this.animateCount();
-        }
-      });
-    }, { threshold: 0.4 }); // 40% visible
+      if (entries.some(entry => entry.isIntersecting)) {
+        this.observer?.disconnect();
+        this.animateCount();
+      }
+    }, { threshold: 0.4 });
+
     this.observer.observe(this.el.nativeElement);
   }
 
-  private animateCount() {
-    const start = 0;
-    const end = this.target;
-    const range = end - start;
-    const increment = end > start ? 1 : -1;
-    const stepTime = Math.abs(Math.floor(this.duration / range));
+  ngOnDestroy() {
+    this.observer?.disconnect();
+    clearInterval(this.timer);
+  }
 
-    let current = start;
-    const timer = setInterval(() => {
-      current += increment;
-      this.value = current;
-      if (current === end) {
-        clearInterval(timer);
+  private animateCount() {
+    if (this.target <= 0) {
+      this.value = this.target;
+      return;
+    }
+
+    const stepTime = Math.abs(Math.floor(this.duration / this.target));
+
+    this.timer = setInterval(() => {
+      this.value++;
+
+      if (this.value === this.target) {
+        clearInterval(this.timer);
       }
     }, stepTime);
   }
+
 }

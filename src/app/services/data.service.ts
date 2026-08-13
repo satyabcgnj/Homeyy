@@ -7,91 +7,91 @@ export class DataService {
 
     heroContent: any = {
         roofing: {
-            title: `Get Free Quotes from Top <br>Local Roofing Contractors <br>under 2 hours.`,
-            description: `We have protected over 100 homes in your city over last 2 years. Licensed, insured, and backed by a lifetime workmanship warranty. Free inspection — same-day response`,
+            title: `Get Free Quotes from Top <br>Local Roofing Contractors `,
+            description: `We have protected over 100 homes in your city over last 2 years. Free inspection — same-day response`,
             buttonText: 'Get Free Affordable Quotes',
             backgroundImage: '../../../../assets/images/banners/roofing_banner.jpg'
         },
 
         bathroom: {
-            title: `Get Free Quotes your <br>Bathroom Remodelling <br>under 2 hours.`,
-            description: `Licensed contractors, designer-grade materials, and a fixed-price guarantee — your project stays on time and on budget.`,
+            title: `Get Free Quotes for your <br>Bathroom Remodelling `,
+            description: `Contractors, designer-grade materials, your project stays on time and on budget.`,
             buttonText: 'Get Free Affordable Quotes',
             backgroundImage: '../../../../assets/images/banners/Bathroom.jpg'
         },
 
         window: {
-            title: `Get Free Quotes your <br>Windows Remodelling <br>under 2 hours.`,
-            description: `Energy Star certified products, professional installation, and a lifetime warranty that transfers when you sell your home.`,
+            title: `Get Free Quotes for your <br>Windows Remodelling `,
+            description: `Energy Saving products, professional installation, that transfers when you sell your home.`,
             buttonText: 'Get Free Affordable Quotes',
             backgroundImage: '../../../../assets/images/banners/window.jpg'
         },
 
         hvac: {
-            title: `Get Free Quotes from Top <br>Local HVAC Contractors <br>under 2 hours.`,
-            description: `We have protected over 100 homes in your city over last 2 years. Licensed, insured, and backed by a lifetime workmanship warranty. Free inspection — same-day response.`,
+            title: `Get Free Quotes from Top <br>Local HVAC Contractors `,
+            description: `We have protected over 100 homes in your city over last 2 years. Free inspection — same-day response.`,
             buttonText: 'Get Free Affordable Quotes',
             backgroundImage: '../../../../assets/images/banners/hvac.jpg'
         },
 
         siding: {
-            title: `Get Free Quotes your <br>Siding Remodelling <br>under 2 hours.`,
-            description: `We have protected over 100 homes in your city over last 2 years. Licensed, insured, and backed by a lifetime workmanship warranty. Free inspection — same-day response.`,
+            title: `Get Free Quotes from <br>Siding Remodelling `,
+            description: `We have protected over 100 homes in your city over last 2 years. Free inspection — same-day response.`,
             buttonText: 'Get Free Affordable Quotes',
             backgroundImage: '../../../../assets/images/banners/siding.jpg'
         },
 
         plumbing: {
-            title: `Get Free Quotes your <br>Local Plumbing Contractors <br>under 2 hours.`,
-            description: `Homeyy has served 200+ homes and businesses across your city. Licensed master plumbers, flat-rate pricing, and a 100% satisfaction guarantee — we fix it right the first time or come back for free. `,
+            title: `Get Free Quotes from <br>Local Plumbing Contractors `,
+            description: `Homeyy has served 200+ homes and businesses across your city. Master plumbers, flat-rate pricing, we fix it right the first time or come back for free. `,
             buttonText: 'Get Free Affordable Quotes',
             backgroundImage: '../../../../assets/images/banners/plumbing.jpg'
         },
 
         door: {
-            title: `Get Free Quotes from <br>Top Local Contractors <br>under 2 hours.`,
-            description: `Homeyy has installed and replaced 200+ doors across your city. From entry doors to patio sliders — licensed carpenters, manufacturer-backed warranties, and a fixed-price guarantee on every job. `,
+            title: `Get Free Quotes from <br>Top Local Contractors `,
+            description: `Homeyy has installed and replaced 200+ doors across your city. From entry doors to patio sliders.`,
             buttonText: 'Get My Free Door Estimate',
             backgroundImage: '../../../../assets/images/banners/door.jpg'
         },
 
         flooring: {
-            title: `Get Free Quotes your <br> Top Local Flooring Contractors <br>under 2 hours.`,
-            description: `Homeyy has installed 200+ flooring projects across your city. Hardwood, LVP, tile, carpet, and more - licensed flooring specialists, fixed-price quotes, and a lifetime installation warranty on every job. `,
+            title: `Get Free Quotes from <br> Top Local Flooring Contractors `,
+            description: `Homeyy has installed 200+ flooring projects across your city. Hardwood, LVP, tile, carpet, and more - Flooring specialists, fixed-price quotes, and installation on every job. `,
             buttonText: 'Get Free Affordable Quotes',
             backgroundImage: '../../../../assets/images/banners/flooring.jpg'
         },
 
         gutter: {
-            title: `Get Free Quotes your <br> Top Local Gutter Contractors <br>under 2 hours.`,
-            description: `Homeyy has protected 200+ homes across your city. Seamless gutters, gutter guards, cleaning, and repair — licensed installers, manufacturer-backed warranty, and same-week service on most jobs. `,
+            title: `Get Free Quotes from <br> Top Local Gutter Contractors `,
+            description: `Homeyy has protected 200+ homes across your city. Seamless gutters, gutter guards, cleaning, and repair and same-week service on most jobs. `,
             buttonText: 'Get Free Gutter Estimate ',
             backgroundImage: '../../../../assets/images/banners/gutter.jpg'
         },
 
         fencing: {
-            title: `Get Free Quotes from <br> Top Local Fencing Contractors <br>under 2 hours.`,
-            description: `Homeyy has installed 100+ fences across your city. Wood, vinyl, aluminium, and chain link — licensed fencing contractors, permit management, and a fixed-price guarantee on every project.`,
+            title: `Get Free Quotes from <br> Top Local Fencing Contractors `,
+            description: `Homeyy has installed 100+ fences across your city. Wood, vinyl, aluminium, and chain link — as per project requirement.`,
             buttonText: 'Get My Free Fence Estimate',
             backgroundImage: '../../../../assets/images/banners/fencing.jpg'
         },
 
         solar: {
-            title: `Get Free Quotes your <br>Top Local Solar Contractors <br>under 2 hours.`,
-            description: `Homeyy has installed 150+ solar systems across your city. NABCEP - certified installers, $0 down options, and a 25-year performance warranty — we handle permits, utility connection, and everything in between.`,
+            title: `Get Free Quotes from <br>Top Local Solar Contractors `,
+            description: `Homeyy has installed 150+ solar systems across your city. We handle, utility connection, and everything in between.`,
             buttonText: 'Get My Free Solar Assessment',
             backgroundImage: '../../../../assets/images/banners/solar.jpg'
         },
 
         kitchen: {
-            title: `Get Free Quotes your <br> Top Local Kitchen Contractors <br>under 2 hours.`,
-            description: `Homeyy has transformed 150+ kitchens across your city. From cabinet replacements to full gut renovations — fixed pricing, in-house designers, and a completion date guaranteed in writing.`,
+            title: `Get Free Quotes from <br> Top Local Kitchen Contractors `,
+            description: `Homeyy has transformed 150+ kitchens across your city. From cabinet replacements to full gut renovations — fixed pricing, designers, fast-delivery`,
             buttonText: 'Get My Free Kitchen Consultation',
             backgroundImage: '../../../../assets/images/banners/kitchen.jpg'
         },
 
         homesecurity: {
-            title: `Protect Your Home 24/7 <br>-Smart Security Systems <br>Installed Today.`,
+            title: `Protect Your Home 24/7 <br>with Smart Security Systems <br>Installed Today.`,
             description: `Homeyy has protected 150+ homes across your city. Professional security system installation, smart home integration, and 24/7 professional monitoring — no long-term contracts, no hidden fees.`,
             buttonText: 'Get My Free Security Assessment ',
             backgroundImage: '../../../../assets/images/banners/security.jpg'
@@ -104,8 +104,8 @@ export class DataService {
     features = [
         {
             img: '../../../../assets/images/home/home_01.svg',
-            line1: 'Financing',
-            line2: 'available'
+            line1: 'Compare',
+            line2: 'Quotations'
         },
         {
             img: '../../../../assets/images/home/home_03.svg',
@@ -126,7 +126,7 @@ export class DataService {
         roofing: {
             tag: 'ABOUT US',
             title: 'Reliable Roofing Services You Can Trust',
-            description: 'We provide expert roof repairs, replacements, and inspections for residential and commercial properties.',
+            description: 'We deliver reliable roofing solutions for everything from small repairs to major installations.',
             image: '../../../../assets/images/services/about/roofing.jpg',
             experience: '25+',
             experienceText: 'Year Of <br> Experience',
@@ -136,33 +136,33 @@ export class DataService {
                 {
                     icon: 'fa-solid fa-award',
                     title: 'Find top contractors',
-                    description: 'We make it easy to find top-rated and prescreened bathroom remodeling companies near you.'
+                    description: 'We make it easy to find top and prescreened roofing installation contractors near you.'
                 },
                 {
                     icon: 'fa-solid fa-hand-holding-dollar',
                     title: 'Compare Prices',
                     description:
-                        'The easiest way to get bids from several bathroom manufacturers and contractors.'
+                        'The easiest way to get bids from several roofing installation contractors.'
                 },
                 {
                     icon: 'fa-solid fa-hourglass-half',
                     title: 'Increase Home Value',
                     description:
-                        'Improve your curb appeal and invest in your home with premium bathroom.'
+                        'Improve your curb appeal and invest in your home with premium roofing installation services.'
                 },
                 {
                     icon: 'fa-solid fa-headset',
                     title: '100% Free Quote',
                     description:
-                        'Get free quotes from several of the top bathroom remodeling companies in your.'
+                        'Get free quotes from several of the top roofing installation contractors in your city.'
                 }
             ]
         },
 
         bathroom: {
             tag: 'ABOUT US',
-            title: 'Reliable Plumbing Services You Can Trust',
-            description: 'We deliver reliable plumbing solutions for everything from small repairs to major installations.',
+            title: 'Reliable Bathroom Services You Can Trust',
+            description: 'We deliver reliable bathroom solutions for everything from small repairs to major installations.',
             image: '../../../../assets/images/services/about/bathroom.jpg',
             experience: '25+',
             experienceText: 'Year Of <br> Experience',
@@ -172,33 +172,33 @@ export class DataService {
                 {
                     icon: 'fa-solid fa-award',
                     title: 'Find top contractors',
-                    description: 'We make it easy to find top-rated and prescreened bathroom remodeling companies near you.'
+                    description: 'We make it easy to find top and prescreened bathroom remodelling contractors near you.'
                 },
                 {
                     icon: 'fa-solid fa-hand-holding-dollar',
                     title: 'Compare Prices',
                     description:
-                        'The easiest way to get bids from several bathroom manufacturers and contractors.'
+                        'The easiest way to get bids from several bathroom remodelling contractors.'
                 },
                 {
                     icon: 'fa-solid fa-hourglass-half',
                     title: 'Increase Home Value',
                     description:
-                        'Improve your curb appeal and invest in your home with premium bathroom.'
+                        'Improve your curb appeal and invest in your home with premium bathroom remodelling services.'
                 },
                 {
                     icon: 'fa-solid fa-headset',
                     title: '100% Free Quote',
                     description:
-                        'Get free quotes from several of the top bathroom remodeling companies in your.'
+                        'Get free quotes from several of the top bathroom remodelling contractors in your city.'
                 }
             ]
         },
 
         window: {
             tag: 'ABOUT US',
-            title: 'Professional HVAC Experts',
-            description: 'Heating, cooling, installation, and maintenance services from certified technicians.',
+            title: 'Reliable Window Services You Can Trust',
+            description: 'We deliver reliable window solutions for everything from small repairs to major installations.',
             image: '../../../../assets/images/services/about/window.jpg',
             experience: '20+',
             experienceText: 'Year Of <br> Experience',
@@ -208,33 +208,33 @@ export class DataService {
                 {
                     icon: 'fa-solid fa-award',
                     title: 'Find top contractors',
-                    description: 'We make it easy to find top-rated and prescreened bathroom remodeling companies near you.'
+                    description: 'We make it easy to find top and prescreened window installation contractors near you.'
                 },
                 {
                     icon: 'fa-solid fa-hand-holding-dollar',
                     title: 'Compare Prices',
                     description:
-                        'The easiest way to get bids from several bathroom manufacturers and contractors.'
+                        'The easiest way to get bids from several window installation contractors.'
                 },
                 {
                     icon: 'fa-solid fa-hourglass-half',
                     title: 'Increase Home Value',
                     description:
-                        'Improve your curb appeal and invest in your home with premium bathroom.'
+                        'Improve your curb appeal and invest in your home with premium window installation services.'
                 },
                 {
                     icon: 'fa-solid fa-headset',
                     title: '100% Free Quote',
                     description:
-                        'Get free quotes from several of the top bathroom remodeling companies in your.'
+                        'Get free quotes from several of the top window installation contractors in your city.'
                 }
             ]
         },
 
         hvac: {
             tag: 'ABOUT US',
-            title: 'Reliable Plumbing Services You Can Trust',
-            description: 'We deliver reliable plumbing solutions for everything from small repairs to major installations.',
+            title: 'Reliable HVAC Services You Can Trust',
+            description: 'We deliver reliable hvac solutions for everything from small repairs to major installations.',
             image: '../../../../assets/images/services/about/hvac.jpg',
             experience: '25+',
             experienceText: 'Year Of <br> Experience',
@@ -244,33 +244,33 @@ export class DataService {
                 {
                     icon: 'fa-solid fa-award',
                     title: 'Find top contractors',
-                    description: 'We make it easy to find top-rated and prescreened bathroom remodeling companies near you.'
+                    description: 'We make it easy to find top and prescreened HVAC contractors near you.'
                 },
                 {
                     icon: 'fa-solid fa-hand-holding-dollar',
                     title: 'Compare Prices',
                     description:
-                        'The easiest way to get bids from several bathroom manufacturers and contractors.'
+                        'The easiest way to get bids from several HVAC contractors.'
                 },
                 {
                     icon: 'fa-solid fa-hourglass-half',
                     title: 'Increase Home Value',
                     description:
-                        'Improve your curb appeal and invest in your home with premium bathroom.'
+                        'Improve your curb appeal and invest in your home with HVAC services.'
                 },
                 {
                     icon: 'fa-solid fa-headset',
                     title: '100% Free Quote',
                     description:
-                        'Get free quotes from several of the top bathroom remodeling companies in your.'
+                        'Get free quotes from several of the top HVAC contractors in your city.'
                 }
             ]
         },
 
         siding: {
             tag: 'ABOUT US',
-            title: 'Reliable Plumbing Services You Can Trust',
-            description: 'We deliver reliable plumbing solutions for everything from small repairs to major installations.',
+            title: 'Reliable Siding Services You Can Trust',
+            description: 'We deliver reliable siding solutions for everything from small repairs to major installations.',
             image: '../../../../assets/images/services/about/siding.jpg',
             experience: '25+',
             experienceText: 'Year Of <br> Experience',
@@ -280,33 +280,33 @@ export class DataService {
                 {
                     icon: 'fa-solid fa-award',
                     title: 'Find top contractors',
-                    description: 'We make it easy to find top-rated and prescreened bathroom remodeling companies near you.'
+                    description: 'We make it easy to find top and prescreened siding installation contractors near you.'
                 },
                 {
                     icon: 'fa-solid fa-hand-holding-dollar',
                     title: 'Compare Prices',
                     description:
-                        'The easiest way to get bids from several bathroom manufacturers and contractors.'
+                        'The easiest way to get bids from several siding installation contractors.'
                 },
                 {
                     icon: 'fa-solid fa-hourglass-half',
                     title: 'Increase Home Value',
                     description:
-                        'Improve your curb appeal and invest in your home with premium bathroom.'
+                        'Improve your curb appeal and invest in your home with premium siding installation services.'
                 },
                 {
                     icon: 'fa-solid fa-headset',
                     title: '100% Free Quote',
                     description:
-                        'Get free quotes from several of the top bathroom remodeling companies in your.'
+                        'Get free quotes from several of the top siding installation contractors in your city.'
                 }
             ]
         },
 
         kitchen: {
             tag: 'ABOUT US',
-            title: 'Reliable Plumbing Services You Can Trust',
-            description: 'We deliver reliable plumbing solutions for everything from small repairs to major installations.',
+            title: 'Reliable Kitchen Services You Can Trust',
+            description: 'We deliver reliable kitchen solutions for everything from small repairs to major installations.',
             image: '../../../../assets/images/services/about/kitchen.jpg',
             experience: '25+',
             experienceText: 'Year Of <br> Experience',
@@ -316,25 +316,25 @@ export class DataService {
                 {
                     icon: 'fa-solid fa-award',
                     title: 'Find top contractors',
-                    description: 'We make it easy to find top-rated and prescreened bathroom remodeling companies near you.'
+                    description: 'We make it easy to find top and prescreened kitchen modeling contractors near you.'
                 },
                 {
                     icon: 'fa-solid fa-hand-holding-dollar',
                     title: 'Compare Prices',
                     description:
-                        'The easiest way to get bids from several bathroom manufacturers and contractors.'
+                        'The easiest way to get bids from several kitchen modeling contractors.'
                 },
                 {
                     icon: 'fa-solid fa-hourglass-half',
                     title: 'Increase Home Value',
                     description:
-                        'Improve your curb appeal and invest in your home with premium bathroom.'
+                        'Improve your curb appeal and invest in your home with premium kitchen modeling serices.'
                 },
                 {
                     icon: 'fa-solid fa-headset',
                     title: '100% Free Quote',
                     description:
-                        'Get free quotes from several of the top bathroom remodeling companies in your.'
+                        'Get free quotes from several of the top kitchen modeling contractors in your city.'
                 }
             ]
         },
@@ -352,33 +352,33 @@ export class DataService {
                 {
                     icon: 'fa-solid fa-award',
                     title: 'Find top contractors',
-                    description: 'We make it easy to find top-rated and prescreened bathroom remodeling companies near you.'
+                    description: 'We make it easy to find top and prescreened plumbing contractors near you.'
                 },
                 {
                     icon: 'fa-solid fa-hand-holding-dollar',
                     title: 'Compare Prices',
                     description:
-                        'The easiest way to get bids from several bathroom manufacturers and contractors.'
+                        'The easiest way to get bids from several plumbing contractors'
                 },
                 {
                     icon: 'fa-solid fa-hourglass-half',
                     title: 'Increase Home Value',
                     description:
-                        'Improve your curb appeal and invest in your home with premium bathroom.'
+                        'Improve your curb appeal and invest in your home with premium plumbing services.'
                 },
                 {
                     icon: 'fa-solid fa-headset',
                     title: '100% Free Quote',
                     description:
-                        'Get free quotes from several of the top bathroom remodeling companies in your.'
+                        'Get free quotes from several of the top plumbing contractors in your city.'
                 }
             ]
         },
 
         door: {
             tag: 'ABOUT US',
-            title: 'Reliable Plumbing Services You Can Trust',
-            description: 'We deliver reliable plumbing solutions for everything from small repairs to major installations.',
+            title: 'Reliable Door Services You Can Trust',
+            description: 'We deliver reliable door solutions for everything from small repairs to major installations.',
             image: '../../../../assets/images/services/about/door.jpg',
             experience: '25+',
             experienceText: 'Year Of <br> Experience',
@@ -388,33 +388,33 @@ export class DataService {
                 {
                     icon: 'fa-solid fa-award',
                     title: 'Find top contractors',
-                    description: 'We make it easy to find top-rated and prescreened bathroom remodeling companies near you.'
+                    description: 'We make it easy to find top and prescreened door installation contractors near you.'
                 },
                 {
                     icon: 'fa-solid fa-hand-holding-dollar',
                     title: 'Compare Prices',
                     description:
-                        'The easiest way to get bids from several bathroom manufacturers and contractors.'
+                        'The easiest way to get bids from several door installation contractors.'
                 },
                 {
                     icon: 'fa-solid fa-hourglass-half',
                     title: 'Increase Home Value',
                     description:
-                        'Improve your curb appeal and invest in your home with premium bathroom.'
+                        'Improve your curb appeal and invest in your home with premium door installation services.'
                 },
                 {
                     icon: 'fa-solid fa-headset',
                     title: '100% Free Quote',
                     description:
-                        'Get free quotes from several of the top bathroom remodeling companies in your.'
+                        'Get free quotes from several of the top door installation contractors in your city.'
                 }
             ]
         },
 
         flooring: {
             tag: 'ABOUT US',
-            title: 'Reliable Plumbing Services You Can Trust',
-            description: 'We deliver reliable plumbing solutions for everything from small repairs to major installations.',
+            title: 'Reliable Flooring Services You Can Trust',
+            description: 'We deliver reliable flooring solutions for everything from small repairs to major installations.',
             image: '../../../../assets/images/services/about/flooring.jpg',
             experience: '25+',
             experienceText: 'Year Of <br> Experience',
@@ -424,33 +424,33 @@ export class DataService {
                 {
                     icon: 'fa-solid fa-award',
                     title: 'Find top contractors',
-                    description: 'We make it easy to find top-rated and prescreened bathroom remodeling companies near you.'
+                    description: 'We make it easy to find top and prescreened flooring contractors near you.'
                 },
                 {
                     icon: 'fa-solid fa-hand-holding-dollar',
                     title: 'Compare Prices',
                     description:
-                        'The easiest way to get bids from several bathroom manufacturers and contractors.'
+                        'The easiest way to get bids from several flooring contractors.'
                 },
                 {
                     icon: 'fa-solid fa-hourglass-half',
                     title: 'Increase Home Value',
                     description:
-                        'Improve your curb appeal and invest in your home with premium bathroom.'
+                        'Improve your curb appeal and invest in your home with premium flooring services.'
                 },
                 {
                     icon: 'fa-solid fa-headset',
                     title: '100% Free Quote',
                     description:
-                        'Get free quotes from several of the top bathroom remodeling companies in your.'
+                        'Get free quotes from several of the top flooring contractors in your city.'
                 }
             ]
         },
 
         gutter: {
             tag: 'ABOUT US',
-            title: 'Reliable Plumbing Services You Can Trust',
-            description: 'We deliver reliable plumbing solutions for everything from small repairs to major installations.',
+            title: 'Reliable Gutter Services You Can Trust',
+            description: 'We deliver reliable gutter solutions for everything from small repairs to major installations.',
             image: '../../../../assets/images/services/about/gutter.jpg',
             experience: '25+',
             experienceText: 'Year Of <br> Experience',
@@ -460,33 +460,33 @@ export class DataService {
                 {
                     icon: 'fa-solid fa-award',
                     title: 'Find top contractors',
-                    description: 'We make it easy to find top-rated and prescreened bathroom remodeling companies near you.'
+                    description: 'We make it easy to find top and prescreened gutter installation contractors near you.'
                 },
                 {
                     icon: 'fa-solid fa-hand-holding-dollar',
                     title: 'Compare Prices',
                     description:
-                        'The easiest way to get bids from several bathroom manufacturers and contractors.'
+                        'The easiest way to get bids from several gutter installation contractors.'
                 },
                 {
                     icon: 'fa-solid fa-hourglass-half',
                     title: 'Increase Home Value',
                     description:
-                        'Improve your curb appeal and invest in your home with premium bathroom.'
+                        'Improve your curb appeal and invest in your home with premium gutter installation services.'
                 },
                 {
                     icon: 'fa-solid fa-headset',
                     title: '100% Free Quote',
                     description:
-                        'Get free quotes from several of the top bathroom remodeling companies in your.'
+                        'Get free quotes from several of the top gutter installation contractors in your city.'
                 }
             ]
         },
 
         fencing: {
             tag: 'ABOUT US',
-            title: 'Reliable Plumbing Services You Can Trust',
-            description: 'We deliver reliable plumbing solutions for everything from small repairs to major installations.',
+            title: 'Reliable Fencing Services You Can Trust',
+            description: 'We deliver reliable fencing solutions for everything from small repairs to major installations.',
             image: '../../../../assets/images/services/about/fencing.jpg',
             experience: '25+',
             experienceText: 'Year Of <br> Experience',
@@ -496,33 +496,33 @@ export class DataService {
                 {
                     icon: 'fa-solid fa-award',
                     title: 'Find top contractors',
-                    description: 'We make it easy to find top-rated and prescreened bathroom remodeling companies near you.'
+                    description: 'We make it easy to find top and prescreened fencing installation contractors near you.'
                 },
                 {
                     icon: 'fa-solid fa-hand-holding-dollar',
                     title: 'Compare Prices',
                     description:
-                        'The easiest way to get bids from several bathroom manufacturers and contractors.'
+                        'The easiest way to get bids from several fencing installation contractors.'
                 },
                 {
                     icon: 'fa-solid fa-hourglass-half',
                     title: 'Increase Home Value',
                     description:
-                        'Improve your curb appeal and invest in your home with premium bathroom.'
+                        'Improve your curb appeal and invest in your home with premium fencing installation services.'
                 },
                 {
                     icon: 'fa-solid fa-headset',
                     title: '100% Free Quote',
                     description:
-                        'Get free quotes from several of the top bathroom remodeling companies in your.'
+                        'Get free quotes from several of the top fencing installation contractors in your city.'
                 }
             ]
         },
 
         solar: {
             tag: 'ABOUT US',
-            title: 'Reliable Plumbing Services You Can Trust',
-            description: 'We deliver reliable plumbing solutions for everything from small repairs to major installations.',
+            title: 'Reliable Solar Services You Can Trust',
+            description: 'We deliver reliable solar solutions for everything from small repairs to major installations.',
             image: '../../../../assets/images/services/about/solar.jpg',
             experience: '25+',
             experienceText: 'Year Of <br> Experience',
@@ -532,33 +532,33 @@ export class DataService {
                 {
                     icon: 'fa-solid fa-award',
                     title: 'Find top contractors',
-                    description: 'We make it easy to find top-rated and prescreened bathroom remodeling companies near you.'
+                    description: 'We make it easy to find top and prescreened solar installation contractors near you.'
                 },
                 {
                     icon: 'fa-solid fa-hand-holding-dollar',
                     title: 'Compare Prices',
                     description:
-                        'The easiest way to get bids from several bathroom manufacturers and contractors.'
+                        'The easiest way to get bids from several solar installation contractors.'
                 },
                 {
                     icon: 'fa-solid fa-hourglass-half',
                     title: 'Increase Home Value',
                     description:
-                        'Improve your curb appeal and invest in your home with premium bathroom.'
+                        'Improve your curb appeal and invest in your home with premium solar installation services.'
                 },
                 {
                     icon: 'fa-solid fa-headset',
                     title: '100% Free Quote',
                     description:
-                        'Get free quotes from several of the top bathroom remodeling companies in your.'
+                        'Get free quotes from several of the top solar installation contractors in your city.'
                 }
             ]
         },
 
         homesecurity: {
             tag: 'ABOUT US',
-            title: 'Reliable Plumbing Services You Can Trust',
-            description: 'We deliver reliable plumbing solutions for everything from small repairs to major installations.',
+            title: 'Reliable Home Security Services You Can Trust',
+            description: 'We deliver reliable home security solutions for everything from small repairs to major installations.',
             image: '../../../../assets/images/services/about/security.jpg',
             experience: '25+',
             experienceText: 'Year Of <br> Experience',
@@ -568,25 +568,25 @@ export class DataService {
                 {
                     icon: 'fa-solid fa-award',
                     title: 'Find top contractors',
-                    description: 'We make it easy to find top-rated and prescreened bathroom remodeling companies near you.'
+                    description: 'We make it easy to find top and prescreened home security contractors near you.'
                 },
                 {
                     icon: 'fa-solid fa-hand-holding-dollar',
                     title: 'Compare Prices',
                     description:
-                        'The easiest way to get bids from several bathroom manufacturers and contractors.'
+                        'The easiest way to get bids from several home security contractors.'
                 },
                 {
                     icon: 'fa-solid fa-hourglass-half',
                     title: 'Increase Home Value',
                     description:
-                        'Improve your curb appeal and invest in your home with premium bathroom.'
+                        'Improve your curb appeal and invest in your home with premium home security services.'
                 },
                 {
                     icon: 'fa-solid fa-headset',
                     title: '100% Free Quote',
                     description:
-                        'Get free quotes from several of the top bathroom remodeling companies in your.'
+                        'Get free quotes from several of the top home security contractors in your city.'
                 }
             ]
         },
@@ -598,92 +598,94 @@ export class DataService {
     statsContent: any = {
 
         roofing: [
-            { target: 80, suffix: '+', title: 'Roofs Installed in your city' },
-            { target: 5, suffix: ' Yrs', title: 'Serving all arounf USA ' },
-            { target: 5, suffix: '.0 ★', title: 'Google Rating (200+ Reviews)' },
-            { target: 1, suffix: '-Day', title: 'Most Jobs Completed Same Day ' }
+            { target: 390, suffix: '+', title: 'Roofs Installed' },
+            { target: 200, suffix: '+', title: 'Contractors all around USA' },
+            { target: 50, suffix: '+', title: 'Cities served' },
+            { target: 0, suffix: '$', title: 'Hidden fees' }
         ],
 
         bathroom: [
-            { target: 200, suffix: ' +', title: 'Bathrooms Remodeled in your city' },
-            { target: 10, suffix: ' Yrs', title: 'Days Average Completion' },
-            { target: 5, suffix: '.0 ★', title: 'Google Rating (150+ Reviews)' },
-            { target: 100, suffix: '%', title: 'Fixed-Price Guarantee ' }
+            { target: 290, suffix: '+', title: 'Bathrooms Remodeled' },
+            { target: 200, suffix: '+', title: 'Contractors all around USA' },
+            { target: 50, suffix: '+', title: 'Cities served' },
+            { target: 0, suffix: '$', title: 'Hidden fees' }
         ],
 
         window: [
-            { target: 200, suffix: ' +', title: 'Windows Installed in your city' },
-            { target: 1, suffix: ' Day', title: 'Most Whole-Home Installs' },
-            { target: 5, suffix: '.0 ★', title: 'Google Rating (200+ Reviews)' },
-            { target: 30, suffix: '%', title: 'Avg. Energy Bill Reduction' }
+            { target: 300, suffix: '+', title: 'Windows Installed' },
+            { target: 200, suffix: '+', title: 'Contractors all around USA' },
+            { target: 50, suffix: '+', title: 'Cities served' },
+            { target: 0, suffix: '$', title: 'Hidden fees' }
         ],
 
         hvac: [
-            { target: 100, suffix: ' +', title: 'Systems Serviced in your city' },
-            { target: 90, suffix: ' Min', title: 'Emergency Response Time' },
-            { target: 5, suffix: '.0 ★', title: 'Google Rating (300+ Reviews)' },
-            { target: 1, suffix: 'st Visit', title: 'Fixed Right the First Time' }
+            { target: 320, suffix: '+', title: 'HVAC Systems Serviced' },
+            { target: 200, suffix: '+', title: 'Contractors all around USA' },
+            { target: 50, suffix: '+', title: 'Cities served' },
+            { target: 0, suffix: '$', title: 'Hidden fees' }
         ],
 
         siding: [
-            { target: 200, suffix: ' +', title: 'Homes Sided in your city' },
-            { target: 5, suffix: ' + Yrs', title: 'Certified Installer Experience' },
-            { target: 5, suffix: '.0 ★', title: 'Google Rating (200+ Reviews)' },
-            { target: 15, suffix: 'Yrs', title: 'Material Warranty (Fiber Cement)' }
+            { target: 260, suffix: '+', title: 'Homes Sided' },
+            { target: 200, suffix: '+', title: 'Contractors all around USA' },
+            { target: 50, suffix: '+', title: 'Cities served' },
+            { target: 0, suffix: '$', title: 'Hidden fees' }
         ],
 
         plumbing: [
-            { target: 200, suffix: ' +', title: 'Jobs Completed' },
-            { target: 60, suffix: ' Min', title: 'Emergency Response' },
-            { target: 5, suffix: '.0 ★', title: 'Google Rating (250+ Reviews)' },
-            { target: 1, suffix: '-Visit', title: 'Fixed Right First Time' }
+            { target: 350, suffix: '+', title: 'Jobs Completed' },
+            { target: 200, suffix: '+', title: 'Contractors all around USA' },
+            { target: 50, suffix: '+', title: 'Cities served' },
+            { target: 0, suffix: '$', title: 'Hidden fees' }
         ],
 
         door: [
-            { target: 200, suffix: ' +', title: 'Doors Installed in your city' },
-            { target: 1, suffix: ' Week', title: 'Typical Install Timeline' },
-            { target: 5, suffix: '.0 ★', title: 'Google Rating (150+ Reviews)' },
-            // { target: 0, suffix: '', title: 'Lifetime Frame Warranty' }
+            { target: 320, suffix: '+', title: 'Doors Installed' },
+            { target: 200, suffix: '+', title: 'Contractors all around USA' },
+            { target: 50, suffix: '+', title: 'Cities served' },
+            { target: 0, suffix: '$', title: 'Hidden fees' }
         ],
 
         flooring: [
-            { target: 200, suffix: ' +', title: 'Flooring Projects in your city' },
-            { target: 3, suffix: ' Days', title: 'Average Install Time' },
-            { target: 5, suffix: '.0 ★', title: 'Google Rating (180+ Reviews)' },
+            { target: 340, suffix: '+', title: 'Flooring Projects Completed' },
+            { target: 200, suffix: '+', title: 'Contractors all around USA' },
+            { target: 50, suffix: '+', title: 'Cities served' },
+            { target: 0, suffix: '$', title: 'Hidden fees' }
         ],
 
         gutter: [
-            { target: 200, suffix: ' +', title: 'Homes Protected' },
-            { target: 1, suffix: ' Day', title: 'Most Installs Completed' },
-            { target: 5, suffix: '.0 ★', title: 'Google Rating (130+ Reviews)' },
+            { target: 280, suffix: '+', title: 'Homes Protected' },
+            { target: 200, suffix: '+', title: 'Contractors all around USA' },
+            { target: 50, suffix: '+', title: 'Cities served' },
+            { target: 0, suffix: '$', title: 'Hidden fees' }
         ],
 
         fencing: [
-            { target: 150, suffix: ' +', title: 'Fences Installed' },
-            { target: 3, suffix: ' Days', title: 'Average Install Time' },
-            { target: 5, suffix: '.0 ★', title: 'Google Rating (200+ Reviews)' },
-            { target: 5, suffix: 'Yrs', title: 'Workmanship Warranty' }
+            { target: 220, suffix: '+', title: 'Fences Installed' },
+            { target: 200, suffix: '+', title: 'Contractors all around USA' },
+            { target: 50, suffix: '+', title: 'Cities served' },
+            { target: 0, suffix: '$', title: 'Hidden fees' }
         ],
 
         solar: [
-            { target: 100, suffix: ' +', title: 'Systems Installed in your city' },
-            { target: 50, suffix: ' %', title: 'Avg. Energy Bill Reduction' },
-            { target: 5, suffix: '.0 ★', title: 'Google Rating (200+ Reviews)' },
-            { target: 25, suffix: 'Yrs', title: 'Performance Warranty' }
+            { target: 260, suffix: '+', title: 'Solar Systems Installed' },
+            { target: 200, suffix: '+', title: 'Contractors all around USA' },
+            { target: 50, suffix: '+', title: 'Cities served' },
+            { target: 0, suffix: '$', title: 'Hidden fees' }
         ],
 
         homesecurity: [
-            { target: 200, suffix: ' +', title: 'Homes Protected' },
-            { target: 1, suffix: ' Day', title: 'Full System Installed' },
-            { target: 5, suffix: '.0 ★', title: 'Google Rating (200+ Reviews)' },
-            { target: 170, suffix: ' +', title: 'Long-Term Contracts' }
+            { target: 320, suffix: '+', title: 'Homes Protected' },
+            { target: 200, suffix: '+', title: 'Contractors all around USA' },
+            { target: 50, suffix: '+', title: 'Cities served' },
+            { target: 0, suffix: '$', title: 'Hidden fees' }
         ],
 
         kitchen: [
-            { target: 100, suffix: ' +', title: 'Kitchens Remodeled in your city' },
-            { target: 5, suffix: ' Weeks', title: 'Average Completion Time' },
-            { target: 5, suffix: '.0 ★', title: 'Google Rating (200+ Reviews)' },
-            { target: 100, suffix: ' %', title: 'Fixed-Price Guarantee' }
+            { target: 380, suffix: '+', title: 'Kitchens Remodeled' },
+            { target: 200, suffix: '+', title: 'Contractors all around USA' },
+            { target: 50, suffix: '+', title: 'Cities served' },
+            { target: 0, suffix: '$', title: 'Hidden fees' }
         ]
 
     };
@@ -696,7 +698,7 @@ export class DataService {
             tag: 'SERVICES',
             title: 'Every Roof Need — One Trusted Team',
             description:
-                ' From a single missing shingle to a full replacement, we handle it all with GAF-certified materials and a workmanship warranty that actually means something.',
+                ' From a single missing shingle to a full replacement, we handle it all with high quality materials that actually means something.',
             buttonText: 'View All Services',
 
             services: [
@@ -719,15 +721,9 @@ export class DataService {
                     image: '../../../../assets/images/services/roofing/03.jpg',
                     icon: 'fa-solid fa-wrench',
                     description:
-                        "Annual tune-ups that extend your roof's life by years — and keep your warranty valid"
+                        "Annual tune-ups that extend your roof's life by years."
                 },
-                {
-                    title: 'Storm Damage Repair',
-                    image: '../../../../assets/images/services/roofing/04.png',
-                    icon: 'fa-solid fa-temperature-high',
-                    description:
-                        'Hail, wind, and water damage. We document everything for your insurance claim - at no extra cost.'
-                },
+
                 {
                     title: 'Free Roof Inspection ',
                     image: '../../../../assets/images/services/roofing/05.jpg',
@@ -816,7 +812,7 @@ export class DataService {
             tag: 'SERVICES',
             title: 'Every Window Type. Every Style. One Expert Team.',
             description:
-                'From single broken panes to whole-home replacements, we carry every major window style and brand — with certified installation that keeps your warranty intact and your home weather-tight.',
+                'From single broken panes to whole-home replacements, we carry every major window style and brand — with installation that keeps your home weather-tight.',
             buttonText: 'View All Services',
 
             services: [
@@ -839,7 +835,7 @@ export class DataService {
                     image: '../../../../assets/images/services/window/03.jpg',
                     icon: 'fa-solid fa-wrench',
                     description:
-                        "Heavy-duty impact-resistant windows for storm protection. Lower insurance premiums, superior noise reduction."
+                        "Heavy-duty impact-resistant windows for storm protection. superior noise reduction."
                 },
                 {
                     title: 'Bay & Bow Windows',
@@ -882,7 +878,7 @@ export class DataService {
             tag: 'SERVICES',
             title: 'Heating, Cooling & Everything In Between',
             description:
-                'One call handles it all. Whether your AC is struggling in July or your furnace quits in January, our NATE-certified technicians are ready — with fully stocked trucks so most repairs are done in a single visit.',
+                'One call handles it all. Whether your AC is struggling in July or your furnace quits in January, our technicians are ready — with fully stocked trucks so most repairs are done in a single visit.',
             buttonText: 'View All Services',
 
             services: [
@@ -905,7 +901,7 @@ export class DataService {
                     image: '../../../../assets/images/services/hvac/03.jpg',
                     icon: 'fa-solid fa-wrench',
                     description:
-                        "Full system upgrade with energy-efficient units. 0% financing available, same-week installation."
+                        "Full system upgrade with energy-efficient units. Same-week installation."
                 },
                 {
                     title: 'Heat Pump Services',
@@ -919,7 +915,7 @@ export class DataService {
                     image: '../../../../assets/images/services/hvac/05.jpg',
                     icon: 'fa-solid fa-screwdriver-wrench',
                     description:
-                        'Annual tune-ups that prevent breakdowns, extend system life, and keep your warranty valid.'
+                        'Annual tune-ups that prevent breakdowns, extend system life.'
                 },
                 {
                     title: 'Indoor Air Quality',
@@ -948,7 +944,7 @@ export class DataService {
             tag: 'SERVICES',
             title: 'Complete Exterior Solutions — From Repair to Full Replacement',
             description:
-                " Whether you're replacing storm-damaged panels, upgrading your entire exterior, or bundling siding with windows and gutters for maximum value, our certified crew delivers lasting results.",
+                " Whether you're replacing storm-damaged panels, upgrading your entire exterior, or bundling siding with windows and gutters for maximum value, our crew delivers lasting results.",
             buttonText: 'View All Services',
 
             services: [
@@ -957,21 +953,21 @@ export class DataService {
                     image: '../../../../assets/images/services/siding/01.avif',
                     icon: 'fa-solid fa-faucet-drip',
                     description:
-                        'Cost-effective, low-maintenance, and available in 100+ colors. Lifetime fade and impact warranty on premium lines.'
+                        'Cost-effective, low-maintenance, and available in 100+ colors.'
                 },
                 {
                     title: 'Fiber Cement Siding',
                     image: '../../../../assets/images/services/siding/02.jpg',
                     icon: 'fa-solid fa-toilet',
                     description:
-                        'James Hardie and similar — fire-resistant, rot-proof, and virtually maintenance-free. 50-year material warranty.'
+                        'James Hardie and similar — fire-resistant, rot-proof, and virtually maintenance-free.'
                 },
                 {
                     title: 'Engineered Wood Siding',
                     image: '../../../../assets/images/services/siding/03.jpg',
                     icon: 'fa-solid fa-wrench',
                     description:
-                        "LP SmartSide and similar — the look of real wood with superior durability. Impact-resistant, paintable, 50-year warranty."
+                        "LP SmartSide and similar — the look of real wood with superior durability. Impact-resistant, paintable."
                 },
                 {
                     title: 'Insulated Siding',
@@ -985,14 +981,14 @@ export class DataService {
                     image: '../../../../assets/images/services/siding/05.jpg',
                     icon: 'fa-solid fa-screwdriver-wrench',
                     description:
-                        'Cracked, warped, or storm-damaged panels repaired with matched materials. Insurance documentation included.'
+                        'Cracked, warped, or storm-damaged panels repaired with matched materials.'
                 },
                 {
                     title: 'Storm Damage Replacement',
                     image: '../../../../assets/images/services/siding/06.jpg',
                     icon: 'fa-solid fa-toolbox',
                     description:
-                        'Fast response to hail and wind damage. Full insurance claim assistance — we handle the paperwork.'
+                        'Fast response to hail and wind damage. We handle everything for you.'
                 },
                 {
                     title: 'Trim & Soffit / Fascia',
@@ -1015,7 +1011,7 @@ export class DataService {
             tag: 'SERVICES',
             title: 'Every Plumbing Problem. One Expert Team.',
             description:
-                " From a dripping tap to a full sewer line replacement — our licensed plumbers arrive stocked, diagnose fast, and fix it right the first time.",
+                " From a dripping tap to a full sewer line replacement — our plumbers arrive stocked, diagnose fast, and fix it right the first time.",
             buttonText: 'View All Services',
 
             services: [
@@ -1066,7 +1062,7 @@ export class DataService {
                     image: '../../../../assets/images/services/plumbing/07.jpeg',
                     icon: 'fa-solid fa-screwdriver-wrench',
                     description:
-                        'Sewer camera inspection, clearing, repair, and trenchless replacement. Insurance documentation provided. '
+                        'Sewer camera inspection, clearing, repair, and trenchless replacement.'
                 },
 
             ]
@@ -1076,7 +1072,7 @@ export class DataService {
             tag: 'SERVICES',
             title: 'Every Door Type. Every Style. Expert Installation.',
             description:
-                " From a broken entry door to a full set of French patio doors — our licensed carpenters measure, supply, and install every door type with precision fit and lifetime weatherproofing.",
+                " From a broken entry door to a full set of French patio doors — our carpenters measure, supply, and install every door type with precision fit and lifetime weatherproofing.",
             buttonText: 'View All Services',
 
             services: [
@@ -1120,21 +1116,21 @@ export class DataService {
                     image: '../../../../assets/images/services/door/06.jpg',
                     icon: 'fa-solid fa-toolbox',
                     description:
-                        'Fast response to hail and wind damage. Full insurance claim assistance — we handle the paperwork.'
+                        'Fast response to hail and wind damage. We handle everything for you.'
                 },
                 {
                     title: 'Garage Side Doors',
                     image: '../../../../assets/images/services/door/07.jpg',
                     icon: 'fa-solid fa-screwdriver-wrench',
                     description:
-                        'Code-compliant fire-rated or standard steel access doors between garage and living space.'
+                        'Code-compliant fire or standard steel access doors between garage and living space.'
                 },
                 {
                     title: 'Security Door Upgrade',
                     image: '../../../../assets/images/services/door/08.jpg',
                     icon: 'fa-solid fa-toolbox',
                     description:
-                        'Multi-point locking systems, reinforced frames, and impact-rated glass — for entry doors that mean business.'
+                        'Multi-point locking systems, reinforced frames, and impact glass — for entry doors that mean business.'
                 },
                 {
                     title: 'Free In-Home Estimate',
@@ -1150,7 +1146,7 @@ export class DataService {
             tag: 'SERVICES',
             title: 'Every Floor Type. Expert Installation. One Team.',
             description:
-                "Whether you're replacing old carpet with hardwood, tiling a bathroom, or waterproofing a basement — our certified flooring installers deliver a perfect finish with a lifetime workmanship warranty. ",
+                "Whether you're replacing old carpet with hardwood, tiling a bathroom, or waterproofing a basement — our flooring installers deliver a perfect finish. ",
             buttonText: 'View All Services',
 
             services: [
@@ -1261,7 +1257,7 @@ export class DataService {
                     image: '../../../../assets/images/services/gutter/06.jpg',
                     icon: 'fa-solid fa-toolbox',
                     description:
-                        'Bent, detached, or crushed gutters repaired or replaced fast. Insurance documentation included.'
+                        'Bent, detached, or crushed gutters repaired or replaced fast.'
                 },
                 {
                     title: 'Fascia & Soffit Repair',
@@ -1284,7 +1280,7 @@ export class DataService {
             tag: 'SERVICES',
             title: 'Every Fence Type. Expert Installation. One Team.',
             description:
-                "From a simple chain link to a custom cedar privacy fence — our licensed contractors handle design, permits, and installation with a fixed price and a workmanship warranty that lasts years.",
+                "From a simple chain link to a custom cedar privacy fence — our contractors handle design, permits, and installation with a fixed price that lasts years.",
             buttonText: 'View All Services',
 
             services: [
@@ -1300,7 +1296,7 @@ export class DataService {
                     image: '../../../../assets/images/services/fencing/02.jpg',
                     icon: 'fa-solid fa-toilet',
                     description:
-                        'Low-maintenance, rot-proof, and UV-resistant vinyl in white, tan, or grey. Lifetime colour warranty.'
+                        'Low-maintenance, rot-proof, and UV-resistant vinyl in white, tan, or grey.'
                 },
                 {
                     title: 'Aluminium Fencing',
@@ -1360,7 +1356,7 @@ export class DataService {
                     image: '../../../../assets/images/services/solar/01.jpg',
                     icon: 'fa-solid fa-faucet-drip',
                     description:
-                        'Custom-designed rooftop solar systems for single-family homes. Tier 1 panels, $0 down, 25-year warranty.'
+                        'Custom-designed rooftop solar systems for single-family homes.'
                 },
                 {
                     title: 'Battery Storage',
@@ -1374,7 +1370,7 @@ export class DataService {
                     image: '../../../../assets/images/services/solar/03.jpg',
                     icon: 'fa-solid fa-wrench',
                     description:
-                        'Rooftop and ground-mount systems for businesses. Reduce operating costs and qualify for accelerated depreciation.'
+                        'Rooftop and ground-mount systems for businesses. Reduce operating costs for accelerated depreciation.'
                 },
                 {
                     title: 'Solar + Roof Bundle',
@@ -1494,7 +1490,7 @@ export class DataService {
                     image: '../../../../assets/images/services/security/01.jpg',
                     icon: 'fa-solid fa-faucet-drip',
                     description:
-                        'Full alarm system with door, window, and motion sensors — installed and configured by certified technicians in one day.'
+                        'Full alarm system with door, window, and motion sensors — installed and configured by technicians in one day.'
                 },
                 {
                     title: 'CCTV Camera Installation',
@@ -1558,7 +1554,7 @@ export class DataService {
             { title: 'Residential', icon: 'icon fa-solid fa-screwdriver-wrench' },
             { title: 'Commercial', icon: 'icon fa-solid fa-screwdriver-wrench' },
             { title: 'Solar-Ready Roofing', icon: 'icon fa-solid fa-screwdriver-wrench' },
-            { title: 'Insurance Claims', icon: 'icon fa-solid fa-screwdriver-wrench' },
+            // { title: 'Insurance Claims', icon: 'icon fa-solid fa-screwdriver-wrench' },
             { title: 'HOA & Multi-Family', icon: 'icon fa-solid fa-screwdriver-wrench' },
             { title: 'New Construction', icon: 'icon fa-solid fa-screwdriver-wrench' }
         ],
@@ -1686,7 +1682,7 @@ export class DataService {
                     title: 'Residential',
                     img: '../../../../assets/images/services/roofing/07.jpg',
                     desc:
-                        'Single-family homes, townhomes, and condos. Asphalt shingles, metal, tile, and flat roofs. Warranty-backed installation — done in a day.'
+                        'Single-family homes, townhomes, and condos. Asphalt shingles, metal, tile, and flat roofs.'
                 },
                 {
                     title: 'Commercial',
@@ -1700,12 +1696,12 @@ export class DataService {
                     desc:
                         'New roof? We install solar-compatible underlayment so your roof is panel-ready from day one.'
                 },
-                {
-                    title: 'Insurance Claims',
-                    img: '../../../../assets/images/home/solutions_4.png',
-                    desc:
-                        'We work directly with your insurance company. Free damage documentation, adjuster meetings, and claims navigation — at no charge.'
-                },
+                // {
+                //     title: 'Insurance Claims',
+                //     img: '../../../../assets/images/home/solutions_4.png',
+                //     desc:
+                //         'We work directly with your insurance company. Free damage documentation, adjuster meetings, and claims navigation — at no charge.'
+                // },
                 {
                     title: 'HOA & Multi-Family',
                     img: '../../../../assets/images/services/roofing/01.jpg',
@@ -1736,7 +1732,7 @@ export class DataService {
                     desc:
                         'Maximum visual impact for your budget. We identify the upgrades that deliver the biggest transformation per dollar.'
                 },
-               
+
                 {
                     title: 'Guest Bath Makeover',
                     img: '../../../../assets/images/services/bathroom/05.jpg',
@@ -1753,7 +1749,7 @@ export class DataService {
                     img: '../../../../assets/images/services/bathroom/04.jpg',
                     desc: 'ADA-compliant commercial restroom build-outs and renovations for offices, clinics, and retail spaces.'
                 },
-                 {
+                {
                     title: 'Aging-in-Place Solutions',
                     img: '../../../../assets/images/services/bathroom/06.jpg',
                     desc:
@@ -1771,19 +1767,19 @@ export class DataService {
                     title: 'Energy Efficiency Upgrade',
                     img: '../../../../assets/images/services/window/01.jpeg',
                     desc:
-                        'Triple-pane or Low-E glass that cuts heating and cooling bills by up to 30%. ENERGY STAR certified. ROI in 3–7 years.'
+                        'Triple-pane or Low-E glass that cuts heating and cooling bills by up to 30%. ROI in 3–7 years.'
                 },
                 {
                     title: 'Full Home Replacement',
                     img: '../../../../assets/images/services/window/02.jpeg',
                     desc:
-                        "Replace every window in a single project. Best pricing per unit, consistent look throughout, one installation crew visit."
+                        "Replace every window in a single project. Consistent look throughout, one installation crew visit."
                 },
                 {
                     title: 'Storm Damage Replacement',
                     img: '../../../../assets/images/services/window/03.jpg',
                     desc:
-                        'Broken or damaged windows repaired or replaced fast. We assist with insurance documentation and claims at no extra charge.'
+                        'Broken or damaged windows repaired or replaced fast. We assist with documentation and claims at no extra charge.'
                 },
                 {
                     title: 'Historic & Specialty Windows',
@@ -1819,7 +1815,7 @@ export class DataService {
                     title: 'New System Installation',
                     img: '../../../../assets/images/services/hvac/01.jpg',
                     desc:
-                        'Upgrading AC, furnace, or full HVAC. Energy-efficient units, 0% financing, same-week installation by certified techs.'
+                        'Upgrading AC, furnace, or full HVAC. Energy-efficient units, Same-week installation by techs.'
                 },
                 {
                     title: 'Commercial HVAC',
@@ -1836,7 +1832,7 @@ export class DataService {
                 {
                     title: 'Energy Efficiency Upgrades',
                     img: '../../../../assets/images/services/hvac/08.jpg',
-                    desc: 'High-SEER systems, heat pumps, smart thermostats, and insulation audits — lower bills guaranteed.'
+                    desc: 'High-SEER systems, heat pumps, smart thermostats, and insulation audits — lower bills.'
                 },
                 {
                     title: 'New Construction',
@@ -1855,19 +1851,13 @@ export class DataService {
                     title: 'Fiber Cement / Premium',
                     img: '../../../../assets/images/services/siding/05.jpg',
                     desc:
-                        'James Hardie or LP SmartSide for homeowners who want the best — rot-proof, fire-resistant, 50-year warranty. The last siding your home will ever need.'
+                        'For homeowners who want rot-proof, fire-resistant. The last siding your home will ever need.'
                 },
                 {
                     title: 'Vinyl / Budget-Friendly',
                     img: '../../../../assets/images/services/siding/10.jpg',
                     desc:
-                        'Premium vinyl with a lifetime warranty. The most affordable path to a dramatically improved exterior. 100+ color options.'
-                },
-                {
-                    title: 'Storm Damage Claim',
-                    img: '../../../../assets/images/services/siding/11.jpg',
-                    desc:
-                        'Full insurance claim assistance from inspection to installation. We document damage, meet your adjuster, and ensure maximum payout.'
+                        'The most affordable path to a dramatically improved exterior. 100+ color options.'
                 },
                 {
                     title: 'Insulated / Energy Upgrade',
@@ -1902,7 +1892,7 @@ export class DataService {
                     title: 'Residential Service',
                     img: '../../../../assets/images/services/plumbing/02.jpeg',
                     desc:
-                        'Homes and apartments across your city. Repairs, upgrades, and full replumbing — licensed, insured, guaranteed.'
+                        'Homes and apartments across your city. Repairs, upgrades, and full replumbing'
                 },
                 {
                     title: 'Commercial Plumbing',
@@ -1914,7 +1904,7 @@ export class DataService {
                     title: 'Water Heater Upgrade',
                     img: '../../../../assets/images/services/plumbing/03.jpeg',
                     desc:
-                        'Tankless or high-efficiency tank systems. Lower energy bills, endless hot water, and a 10-year warranty.'
+                        'Tankless or high-efficiency tank systems. Lower energy bills, endless hot water.'
                 },
                 {
                     title: 'Drain & Sewer',
@@ -1938,13 +1928,13 @@ export class DataService {
                     title: 'Curb Appeal Upgrade',
                     img: '../../../../assets/images/services/door/01.jpg',
                     desc:
-                        'New fibreglass or steel entry door in 50+ styles and colours. Instant visual impact, 20-year colour warranty.'
+                        'New fibreglass or steel entry door in 50+ styles and colours with instant visual impact.'
                 },
                 {
                     title: 'Security Replacement',
                     img: '../../../../assets/images/services/door/08.jpg',
                     desc:
-                        "Impact-rated doors with multi-point locks and reinforced frames. Upgrade your home's first line of defence"
+                        "Impact doors with multi-point locks and reinforced frames. Upgrade your home's first line of defence"
                 },
                 {
                     title: 'Energy Efficiency',
@@ -1952,12 +1942,7 @@ export class DataService {
                     desc:
                         "Triple-seal weatherstripping, insulated core doors, and low-E glass — stop drafts and cut heating bills."
                 },
-                {
-                    title: 'Storm Damage Replacement',
-                    img: '../../../../assets/images/services/door/06.jpg',
-                    desc:
-                        'Damaged door replaced fast with insurance documentation provided at no extra charge.'
-                },
+
                 {
                     title: 'Patio & Sliding',
                     img: '../../../../assets/images/services/door/03.jpg',
@@ -1980,7 +1965,7 @@ export class DataService {
                     title: 'Full Home Flooring',
                     img: '../../../../assets/images/services/flooring/02.jpg',
                     desc:
-                        'Replace every floor in your home in one project — best pricing per sq ft, consistent look throughout, one crew visit.'
+                        'Replace every floor in your home in one project — Consistent look throughout, one crew visit.'
                 },
                 {
                     title: 'Single Room Upgrade',
@@ -1998,7 +1983,7 @@ export class DataService {
                     title: 'Hardwood Refinishing',
                     img: '../../../../assets/images/services/flooring/05.jpg',
                     desc:
-                        'Restore damaged or dull hardwood without replacement. 70% cheaper than new floors — same dramatic transformation.'
+                        'Restore damaged or dull hardwood without replacement. 70% less than new floors — same dramatic transformation.'
                 },
                 {
                     title: 'Rental Property Flooring',
@@ -2022,7 +2007,7 @@ export class DataService {
                     title: 'Full Seamless System',
                     img: '../../../../assets/images/services/gutter/02.jpg',
                     desc:
-                        'New seamless gutters and guards installed in one day. Lifetime warranty, 30+ color options, Zero maintenance.'
+                        'New seamless gutters and guards installation. 30+ color options.'
                 },
                 {
                     title: 'Gutter Cleaning',
@@ -2034,14 +2019,9 @@ export class DataService {
                     title: 'Gutter Guard Upgrade',
                     img: '../../../../assets/images/services/gutter/04.jpg',
                     desc:
-                        'Add guards to your existing gutters — eliminate annual cleaning and prevent blockages. 20-year product warranty.'
+                        'Add guards to your existing gutters — eliminate annual cleaning and prevent blockages.',
                 },
-                {
-                    title: 'Storm Damage Replace',
-                    img: '../../../../assets/images/services/gutter/06.jpg',
-                    desc:
-                        'Hail or wind-damaged gutters replaced with insurance claim assistance. Fast turnaround, seamless match.'
-                },
+
                 {
                     title: 'Commercial Gutters',
                     img: '../../../../assets/images/services/gutter/08.jpg',
@@ -2072,7 +2052,7 @@ export class DataService {
                     title: 'Vinyl — Low Maintenance',
                     img: '../../../../assets/images/services/fencing/02.jpg',
                     desc:
-                        'Rot-proof, splinter-free vinyl that never needs painting. Lifetime colour warranty, 30+ styles.'
+                        'Rot-proof, splinter-free vinyl that never needs painting. 30+ styles.'
                 },
                 {
                     title: 'Pool Safety Fence',
@@ -2110,7 +2090,7 @@ export class DataService {
                     title: 'Full Solar System',
                     img: '../../../../assets/images/services/solar/01.jpg',
                     desc:
-                        'Custom-designed grid-tied solar system sized to offset 80–100% of your electricity bill. $0 down, 25-year warranty.'
+                        'Custom-designed grid-tied solar system sized to offset your electricity bill.'
                 },
                 {
                     title: 'Solar + Battery',
@@ -2154,7 +2134,7 @@ export class DataService {
                     title: 'Complete Smart System',
                     img: '../../../../assets/images/services/security/01.jpg',
                     desc:
-                        'Full alarm + cameras + smart locks + monitoring. One certified install, fully integrated, works with Alexa/Google/Apple.'
+                        'Full alarm + cameras + smart locks + monitoring. One installation, fully integrated, works with Alexa/Google/Apple.'
                 },
                 {
                     title: 'Cameras Only',
@@ -2261,11 +2241,6 @@ export class DataService {
                     homeyy: 'Fixed, locked-in price'
                 },
                 {
-                    feature: 'Insurance Assistance',
-                    others: 'You handle it',
-                    homeyy: 'We document & file for you'
-                },
-                {
                     feature: 'Project Timeline',
                     others: 'Open-ended',
                     homeyy: 'Completion date in writing'
@@ -2275,21 +2250,17 @@ export class DataService {
                     others: 'Subcontractors',
                     homeyy: 'Top Local Contractors'
                 },
-                {
-                    feature: 'Warranty',
-                    others: '1-year labour only',
-                    homeyy: 'Lifetime workmanship warranty'
-                },
+
                 {
                     feature: 'Cleanup',
                     others: 'Next-day or skip',
                     homeyy: 'Same-day, zero mess'
                 },
-                {
-                    feature: 'Certification',
-                    others: 'Unlisted / unknown',
-                    homeyy: 'GAF Master Elite Certified'
-                }
+                // {
+                //     feature: 'Certification',
+                //     others: 'Unlisted / unknown',
+                //     homeyy: 'GAF Master Elite'
+                // }
             ]
         },
 
@@ -2313,11 +2284,11 @@ export class DataService {
                     others: 'Quote changes mid-project',
                     homeyy: 'ixed price — locked in writing '
                 },
-                {
-                    feature: 'Project Duration',
-                    others: '3–6 weeks',
-                    homeyy: '5–15 business days average'
-                },
+                // {
+                //     feature: 'Project Duration',
+                //     others: '3–6 weeks',
+                //     homeyy: '5–15 business days average'
+                // },
                 {
                     feature: 'Hidden Damage Disclosure',
                     others: 'Billed as discovered',
@@ -2328,16 +2299,12 @@ export class DataService {
                     others: 'End of project only',
                     homeyy: 'Every day, without exception'
                 },
-                {
-                    feature: 'Warranty',
-                    others: '1-year workmanship',
-                    homeyy: 'Lifetime workmanship warranty'
-                },
-                {
-                    feature: 'Financing',
-                    others: 'Not available',
-                    homeyy: '0% financing on full remodels'
-                },
+
+                // {
+                //     feature: 'Financing',
+                //     others: 'Not available',
+                //     homeyy: '0% financing on full remodels'
+                // },
             ]
         },
 
@@ -2346,11 +2313,11 @@ export class DataService {
             title: "Window Shopping Is Exhausting. We Make It Simple.",
 
             features: [
-                {
-                    feature: 'Emergency Response',
-                    others: 'Next available (1–3 days)',
-                    homeyy: 'Within 90 minutes'
-                },
+                // {
+                //     feature: 'Emergency Response',
+                //     others: 'Next available (1–3 days)',
+                //     homeyy: 'Within 90 minutes'
+                // },
                 {
                     feature: 'Quote Process',
                     others: 'Phone estimate only',
@@ -2362,24 +2329,20 @@ export class DataService {
                     homeyy: 'Upfront flat-rate pricing'
                 },
                 {
-                    feature: 'Technician Certification',
-                    others: 'Uncertified / varies',
-                    homeyy: 'NATE-Certified techs'
+                    feature: 'Cabinet Lead',
+                    others: 'TimeSurprises after you sign',
+                    homeyy: 'Confirmed before project starts'
                 },
                 {
                     feature: 'Repair vs Replace Advice',
                     others: 'Push replacement for margin',
                     homeyy: 'Honest cost comparison — your choice'
                 },
+
                 {
-                    feature: 'Warranty',
-                    others: '90-day parts only',
-                    homeyy: '1-year labour + manufacturer warranty'
-                },
-                {
-                    feature: 'Financing',
-                    others: 'Not available',
-                    homeyy: '0% financing on new systems'
+                    feature: 'Material Quality',
+                    others: 'Builder-grade standard',
+                    homeyy: 'Premium materials, always'
                 },
             ]
         },
@@ -2389,11 +2352,11 @@ export class DataService {
             title: "We Know What's Keeping You Up at Night",
 
             features: [
-                {
-                    feature: 'Emergency Response',
-                    others: 'Next available (1–3 days)',
-                    homeyy: 'Within 90 minutes'
-                },
+                // {
+                //     feature: 'Emergency Response',
+                //     others: 'Next available (1–3 days)',
+                //     homeyy: 'Within 90 minutes'
+                // },
                 {
                     feature: 'Quote Process',
                     others: 'Phone estimate only',
@@ -2405,24 +2368,20 @@ export class DataService {
                     homeyy: 'Upfront flat-rate pricing'
                 },
                 {
-                    feature: 'Technician Certification',
-                    others: 'Uncertified / varies',
-                    homeyy: 'NATE-Certified techs'
+                    feature: 'Cabinet Lead',
+                    others: 'TimeSurprises after you sign',
+                    homeyy: 'Confirmed before project starts'
                 },
                 {
                     feature: 'Repair vs Replace Advice',
                     others: 'Push replacement for margin',
                     homeyy: 'Honest cost comparison — your choice'
                 },
-                {
-                    feature: 'Warranty',
-                    others: '90-day parts only',
-                    homeyy: '1-year labour + manufacturer warranty'
-                },
-                {
-                    feature: 'Financing',
-                    others: 'Not available',
-                    homeyy: '0% financing on new systems'
+
+               {
+                    feature: 'Material Quality',
+                    others: 'Builder-grade standard',
+                    homeyy: 'Premium materials, always'
                 },
             ]
         },
@@ -2442,11 +2401,7 @@ export class DataService {
                     others: 'Push highest-margin product ',
                     homeyy: 'Recommend based on your climate & budget'
                 },
-                {
-                    feature: 'Storm Damage Assistance',
-                    others: 'You contact insurance yourself',
-                    homeyy: 'Free inspection + full claim assistance'
-                },
+
                 {
                     feature: 'HOA Compliance Help',
                     others: 'Not offered',
@@ -2463,9 +2418,14 @@ export class DataService {
                     homeyy: 'Every evening — yard always tidy'
                 },
                 {
-                    feature: 'Financing',
-                    others: 'Not available',
-                    homeyy: '0% financing on full exterior projects'
+                    feature: 'Cabinet Lead',
+                    others: 'TimeSurprises after you sign',
+                    homeyy: 'Confirmed before project starts'
+                },
+                {
+                    feature: 'Material Quality',
+                    others: 'Builder-grade standard',
+                    homeyy: 'Premium materials, always'
                 },
             ]
         },
@@ -2475,11 +2435,11 @@ export class DataService {
             title: "What Sets Homeyy Apart Before We Even Pick Up a Tool ",
 
             features: [
-                {
-                    feature: 'Emergency Response',
-                    others: 'Next available slot (1–3 days)',
-                    homeyy: 'Within 60 minutes, 24/7'
-                },
+                // {
+                //     feature: 'Emergency Response',
+                //     others: 'Next available slot (1–3 days)',
+                //     homeyy: 'Within 60 minutes, 24/7'
+                // },
                 {
                     feature: 'Quote Process',
                     others: 'Phone estimate, changes on-site',
@@ -2490,11 +2450,7 @@ export class DataService {
                     others: 'Bill surprises at invoice',
                     homeyy: 'Fixed price — zero hidden fees'
                 },
-                {
-                    feature: 'Technician Licensing',
-                    others: 'Varies / unlisted',
-                    homeyy: 'Licensed Master Plumbers only'
-                },
+
                 {
                     feature: 'Drain Camera Inspection',
                     others: 'SidCharged separately',
@@ -2510,21 +2466,17 @@ export class DataService {
                     others: 'Parts ordered, return visit',
                     homeyy: 'Fully stocked vans — 1-visit fix'
                 },
-                {
-                    feature: 'Warranty',
-                    others: '30-day parts only',
-                    homeyy: '1-year labour + parts warranty'
-                },
+
                 {
                     feature: 'Follow-Up',
                     others: 'None',
                     homeyy: 'Post-job check-in call'
                 },
-                {
-                    feature: 'Financing',
-                    others: 'Not available',
-                    homeyy: 'Flexible payment options'
-                },
+                // {
+                //     feature: 'Financing',
+                //     others: 'Not available',
+                //     homeyy: 'Flexible payment options'
+                // },
             ]
         },
 
@@ -2568,11 +2520,7 @@ export class DataService {
                     others: 'Extra charge',
                     homeyy: 'Included in every installation'
                 },
-                {
-                    feature: 'Warranty',
-                    others: '1-year install only',
-                    homeyy: 'Lifetime frame + 10-year hardware'
-                },
+
                 {
                     feature: 'Security Upgrade',
                     others: 'Door only',
@@ -2622,20 +2570,15 @@ export class DataService {
                     homeyy: 'Included in project price'
                 },
                 {
-                    feature: 'Warranty',
-                    others: 'Manufacturer only',
-                    homeyy: 'Lifetime workmanship + manufacturer'
-                },
-                {
                     feature: 'Post-Install Cleanup',
                     others: 'Debris left on-site',
                     homeyy: 'Full cleanup — floors ready to use'
                 },
-                {
-                    feature: 'Financing',
-                    others: 'Not available',
-                    homeyy: '0% financing available'
-                }
+                // {
+                //     feature: 'Financing',
+                //     others: 'Not available',
+                //     homeyy: '0% financing available'
+                // }
             ]
         },
 
@@ -2669,21 +2612,17 @@ export class DataService {
                     others: 'Not included',
                     homeyy: 'Checked and cleared every visit'
                 },
-                {
-                    feature: 'Insurance Assistance',
-                    others: 'Not offered',
-                    homeyy: 'Storm damage documentation provided'
-                },
+
                 {
                     feature: 'Debris Disposal',
                     others: 'Left for homeowner',
                     homeyy: 'Full debris removal included'
                 },
-                {
-                    feature: 'Financing',
-                    others: 'Not available',
-                    homeyy: '0% financing on full gutter systems'
-                }
+                // {
+                //     feature: 'Financing',
+                //     others: 'Not available',
+                //     homeyy: '0% financing on full gutter systems'
+                // }
             ]
         },
 
@@ -2705,18 +2644,18 @@ export class DataService {
                 {
                     feature: 'Property Line Check',
                     others: 'Not offered',
-                    homeyy: 'Survey review before every install'
+                    homeyy: 'Review before every install'
                 },
                 {
                     feature: 'Pricing',
                     others: 'Changes after material order',
                     homeyy: 'Fixed price locked before start'
                 },
-                {
-                    feature: 'Post Setting',
-                    others: 'Manual — may shift over time',
-                    homeyy: 'Concrete-set — guaranteed plumb'
-                },
+                // {
+                //     feature: 'Post Setting',
+                //     others: 'Manual — may shift over time',
+                //     homeyy: 'Concrete-set — guaranteed plumb'
+                // },
                 {
                     feature: 'Gate Hardware',
                     others: 'Basic latch included',
@@ -2732,16 +2671,12 @@ export class DataService {
                     others: 'Extra charge',
                     homeyy: 'Included in project price'
                 },
-                {
-                    feature: 'Warranty',
-                    others: '1-year posts only',
-                    homeyy: '5-year workmanship warranty'
-                },
-                {
-                    feature: 'Financing',
-                    others: 'Not available',
-                    homeyy: '0% financing on full installs'
-                }
+
+                // {
+                //     feature: 'Financing',
+                //     others: 'Not available',
+                //     homeyy: '0% financing on full installs'
+                // }
             ]
         },
 
@@ -2755,11 +2690,11 @@ export class DataService {
                     others: 'Generic online calculator',
                     homeyy: 'Free in-home energy assessment'
                 },
-                {
-                    feature: 'Financing',
-                    others: 'Loans with interest',
-                    homeyy: '$0 down, 0% financing available'
-                },
+                // {
+                //     feature: 'Financing',
+                //     others: 'Loans with interest',
+                //     homeyy: '$0 down, 0% financing available'
+                // },
                 {
                     feature: 'Tax Credit Guidance',
                     others: 'Not provided',
@@ -2785,11 +2720,7 @@ export class DataService {
                     others: 'Basic app only',
                     homeyy: '24/7 performance monitoring included'
                 },
-                {
-                    feature: 'Warranty',
-                    others: '10-year product only',
-                    homeyy: '25-year product + performance'
-                },
+
                 {
                     feature: 'Battery Storage',
                     others: 'Not offered',
@@ -2816,7 +2747,7 @@ export class DataService {
                 {
                     feature: 'Installation',
                     others: 'DIY self-install',
-                    homeyy: 'Professional certified install'
+                    homeyy: 'Professional installation'
                 },
                 {
                     feature: 'Monitoring Options',
@@ -2833,11 +2764,11 @@ export class DataService {
                     others: '720p basic cameras',
                     homeyy: '4K with night vision & AI detection'
                 },
-                {
-                    feature: 'Response Time',
-                    others: 'Alert sent to phone only',
-                    homeyy: '24/7 live monitoring centre'
-                },
+                // {
+                //     feature: 'Response Time',
+                //     others: 'Alert sent to phone only',
+                //     homeyy: '24/7 live monitoring centre'
+                // },
                 {
                     feature: 'System Expansion',
                     others: 'Locked to their ecosystem',
@@ -2848,11 +2779,11 @@ export class DataService {
                     others: 'System left behind',
                     homeyy: 'System moves with you'
                 },
-                {
-                    feature: 'Financing',
-                    others: 'Monthly rental only',
-                    homeyy: '0% purchase financing available'
-                }
+                // {
+                //     feature: 'Financing',
+                //     others: 'Monthly rental only',
+                //     homeyy: '0% purchase financing available'
+                // }
             ]
         },
 
@@ -2896,16 +2827,12 @@ export class DataService {
                     others: 'End of project only',
                     homeyy: 'Every day without exception'
                 },
-                {
-                    feature: 'Warranty',
-                    others: '1-year workmanship',
-                    homeyy: 'Lifetime workmanship warranty'
-                },
-                {
-                    feature: 'Financing',
-                    others: 'Not available',
-                    homeyy: '0% financing on full remodels'
-                }
+
+                // {
+                //     feature: 'Financing',
+                //     others: 'Not available',
+                //     homeyy: '0% financing on full remodels'
+                // }
             ]
         },
 
@@ -2936,7 +2863,7 @@ export class DataService {
                     location: 'New York, USA',
                     image: '../../../../assets/images/home/client_2.png',
                     review:
-                        "After the hailstorm I was overwhelmed. Homeyy handled everything — the inspection, photos, the insurance adjuster meeting. I didn't have to do anything except approve the work. Roof looks incredible"
+                        "After the hailstorm I was overwhelmed. Contractors handled everything — the inspection, photos. I didn't have to do anything except approve the work. Roof looks incredible"
                 },
                 {
                     name: 'Sarah M',
@@ -2950,7 +2877,7 @@ export class DataService {
                     location: 'New York, USA',
                     image: '../../../../assets/images/home/client_2.png',
                     review:
-                        "After the hailstorm I was overwhelmed. Homeyy handled everything — the inspection, photos, the insurance adjuster meeting. I didn't have to do anything except approve the work. Roof looks incredible"
+                        "After the hailstorm I was overwhelmed. Contractors handled everything — the inspection, photos. I didn't have to do anything except approve the work. Roof looks incredible"
                 },
             ]
         },
@@ -2968,28 +2895,28 @@ export class DataService {
                     location: 'Mike D, Spain',
                     image: '../../../../assets/images/home/client_1.png',
                     review:
-                        "We were nervous after a bad experience with another contractor. Homeyy walked us through every step, showed us samples, and finished 2 days ahead of schedule. The tile work is absolutely stunning."
+                        "We were nervous after a bad experience with another contractor. Contractors walked us through every step, showed us samples, and finished 2 days ahead of schedule. The tile work is absolutely stunning."
                 },
                 {
                     name: 'David M',
                     location: 'New York, USA',
                     image: '../../../../assets/images/home/client_2.png',
                     review:
-                        "I expected bathroom remodels to be stressful and over-budget. Homeyy gave me a fixed price, stuck to it, and transformed our outdated bathroom into something we're genuinely proud to show guests."
+                        "I expected bathroom remodels to be stressful and over-budget. Contractors gave me a fixed price, stuck to it, and transformed our outdated bathroom into something we're genuinely proud to show guests."
                 },
                 {
                     name: 'SaraRachel & Tom H',
                     location: 'Mike D, Spain',
                     image: '../../../../assets/images/home/client_1.png',
                     review:
-                        "We were nervous after a bad experience with another contractor. Homeyy walked us through every step, showed us samples, and finished 2 days ahead of schedule. The tile work is absolutely stunning."
+                        "We were nervous after a bad experience with another contractor. Contractors walked us through every step, showed us samples, and finished 2 days ahead of schedule. The tile work is absolutely stunning."
                 },
                 {
                     name: 'David M',
                     location: 'New York, USA',
                     image: '../../../../assets/images/home/client_2.png',
                     review:
-                        "I expected bathroom remodels to be stressful and over-budget. Homeyy gave me a fixed price, stuck to it, and transformed our outdated bathroom into something we're genuinely proud to show guests."
+                        "I expected bathroom remodels to be stressful and over-budget. Contractors gave me a fixed price, stuck to it, and transformed our outdated bathroom into something we're genuinely proud to show guests."
                 }
             ]
         },
@@ -3014,7 +2941,7 @@ export class DataService {
                     location: 'New York, USA',
                     image: '../../../../assets/images/home/client_2.png',
                     review:
-                        "Homeyy was the only company that explained the warranty in plain English before I signed. Two years later I had a seal failure and they replaced the pane within a week — no charge, no argument."
+                        'Hear from our satisfied clients who trust us for top-quality service, reliable results, and exceptional customer care on every project.',
                 },
                 {
                     name: 'Karen S',
@@ -3028,7 +2955,7 @@ export class DataService {
                     location: 'New York, USA',
                     image: '../../../../assets/images/home/client_2.png',
                     review:
-                        "Homeyy was the only company that explained the warranty in plain English before I signed. Two years later I had a seal failure and they replaced the pane within a week — no charge, no argument."
+                        'Hear from our satisfied clients who trust us for top-quality service, reliable results, and exceptional customer care on every project.'
                 },
             ]
         },
@@ -3046,28 +2973,28 @@ export class DataService {
                     location: 'Mike D, Spain',
                     image: '../../../../assets/images/home/client_1.png',
                     review:
-                        "Our AC died at 9pm on a Friday during a heat wave. I called Homeyy and a tech was at our door by 10:30. Fixed it in 45 minutes — cost exactly what they quoted. Unbelievable service."
+                        "Our AC died at 9pm on a Friday during a heat wave. I called Contractors and a tech was at our door by 10:30. Fixed it in 45 minutes — cost exactly what they quoted. Unbelievable service."
                 },
                 {
                     name: 'Linda K',
                     location: 'New York, USA',
                     image: '../../../../assets/images/home/client_2.png',
                     review:
-                        "I got 3 quotes for a new HVAC system. Homeyy was the only one who showed me a repair-vs-replace breakdown and didn't pressure me. Went with them. Install was clean, fast, and the energy bill dropped $80/month."
+                        "I got 3 quotes for a new HVAC system. Contractors was the only one who showed me a repair-vs-replace breakdown and didn't pressure me. Went with them. Install was clean, fast, and the energy bill dropped $80/month."
                 },
                 {
                     name: 'Sarah M',
                     location: 'Mike D, Spain',
                     image: '../../../../assets/images/home/client_1.png',
                     review:
-                        "Our AC died at 9pm on a Friday during a heat wave. I called Homeyy and a tech was at our door by 10:30. Fixed it in 45 minutes — cost exactly what they quoted. Unbelievable service."
+                        "Our AC died at 9pm on a Friday during a heat wave. I called Contractors and a tech was at our door by 10:30. Fixed it in 45 minutes — cost exactly what they quoted. Unbelievable service."
                 },
                 {
                     name: 'Linda K',
                     location: 'New York, USA',
                     image: '../../../../assets/images/home/client_2.png',
                     review:
-                        "I got 3 quotes for a new HVAC system. Homeyy was the only one who showed me a repair-vs-replace breakdown and didn't pressure me. Went with them. Install was clean, fast, and the energy bill dropped $80/month."
+                        "I got 3 quotes for a new HVAC system. Contractors was the only one who showed me a repair-vs-replace breakdown and didn't pressure me. Went with them. Install was clean, fast, and the energy bill dropped $80/month."
                 },
             ]
         },
@@ -3085,28 +3012,28 @@ export class DataService {
                     location: 'Mike D, Spain',
                     image: '../../../../assets/images/home/client_1.png',
                     review:
-                        "After the hailstorm, Homeyy came out within 48 hours, documented all the damage with photos, and handled everything with my insurance company. New fiber cement siding installed 3 weeks later — looks like a completely different house."
+                        "After the hailstorm, Contractors came out within 48 hours, documented all the damage with photos. New fiber cement siding installed 3 weeks later — looks like a completely different house."
                 },
                 {
                     name: 'Amanda P',
                     location: 'New York, USA',
                     image: '../../../../assets/images/home/client_2.png',
                     review:
-                        "We'd been putting off residing for 3 years because we were overwhelmed by the options. Homeyy's consultant spent an hour with us, brought samples, and helped us pick something that looks amazing. Neighbors keep stopping to ask who we used."
+                        "We'd been putting off residing for 3 years because we were overwhelmed by the options. Contractor's consultant spent an hour with us, brought samples, and helped us pick something that looks amazing. Neighbors keep stopping to ask who we used."
                 },
                 {
                     name: 'Jim & Carol B',
                     location: 'Mike D, Spain',
                     image: '../../../../assets/images/home/client_1.png',
                     review:
-                        "After the hailstorm, Homeyy came out within 48 hours, documented all the damage with photos, and handled everything with my insurance company. New fiber cement siding installed 3 weeks later — looks like a completely different house."
+                        "After the hailstorm, Contractors came out within 48 hours, documented all the damage with photos.. New fiber cement siding installed 3 weeks later — looks like a completely different house."
                 },
                 {
                     name: 'Amanda P',
                     location: 'New York, USA',
                     image: '../../../../assets/images/home/client_2.png',
                     review:
-                        "We'd been putting off residing for 3 years because we were overwhelmed by the options. Homeyy's consultant spent an hour with us, brought samples, and helped us pick something that looks amazing. Neighbors keep stopping to ask who we used."
+                        "We'd been putting off residing for 3 years because we were overwhelmed by the options. Contractor's consultant spent an hour with us, brought samples, and helped us pick something that looks amazing. Neighbors keep stopping to ask who we used."
                 }
             ]
         },
@@ -3124,28 +3051,28 @@ export class DataService {
                     location: 'Mike D, Spain',
                     image: '../../../../assets/images/home/client_1.png',
                     review:
-                        "Pipe burst at 11pm on a Sunday. Homeyy had a plumber at my door by midnight and the pipe fixed by 1am. Price was exactly what they quoted over the phone. Absolutely incredible service."
+                        "Pipe burst at 11pm on a Sunday. Contractors had a plumber at my door by midnight and the pipe fixed by 1am. Price was exactly what they quoted over the phone. Absolutely incredible service."
                 },
                 {
                     name: 'Sandra P',
                     location: 'New York, USA',
                     image: '../../../../assets/images/home/client_2.png',
                     review:
-                        "Tried two other plumbers who couldn't find our slab leak. Homeyy used a camera and found it in 20 minutes. Fixed, tested, and cleaned up the same afternoon. Should have called them first."
+                        "Tried two other plumbers who couldn't find our slab leak. Contractors used a camera and found it in 20 minutes. Fixed, tested, and cleaned up the same afternoon. Should have called them first."
                 },
                 {
                     name: 'Derek M',
                     location: 'Mike D, Spain',
                     image: '../../../../assets/images/home/client_1.png',
                     review:
-                        "Pipe burst at 11pm on a Sunday. Homeyy had a plumber at my door by midnight and the pipe fixed by 1am. Price was exactly what they quoted over the phone. Absolutely incredible service."
+                        "Pipe burst at 11pm on a Sunday. Contractors had a plumber at my door by midnight and the pipe fixed by 1am. Price was exactly what they quoted over the phone. Absolutely incredible service."
                 },
                 {
                     name: 'Sandra P',
                     location: 'New York, USA',
                     image: '../../../../assets/images/home/client_2.png',
                     review:
-                        "Tried two other plumbers who couldn't find our slab leak. Homeyy used a camera and found it in 20 minutes. Fixed, tested, and cleaned up the same afternoon. Should have called them first."
+                        "Tried two other plumbers who couldn't find our slab leak. Contractors used a camera and found it in 20 minutes. Fixed, tested, and cleaned up the same afternoon. Should have called them first."
                 }
             ]
         },
@@ -3202,28 +3129,28 @@ export class DataService {
                     location: 'Mike D, Spain',
                     image: '../../../../assets/images/home/client_1.png',
                     review:
-                        "We had carpet in every room and always wanted hardwood. Homeyy came out with samples, gave us a fixed quote the same day, and installed everything in 3 days. The house is transformed. Every visitor comments on the floors."
+                        "We had carpet in every room and always wanted hardwood. Contractors came out with samples, gave us a fixed quote the same day, and installed everything in 3 days. The house is transformed. Every visitor comments on the floors."
                 },
                 {
                     name: 'Brian S',
                     location: 'New York, USA',
                     image: '../../../../assets/images/home/client_2.png',
                     review:
-                        "I was quoted $18,000 by another company for full-home LVP. Homeyy quoted $11,500 — fixed price, includes old floor removal and furniture moving. Same quality, done in 4 days. I can't recommend them enough."
+                        "I was quoted $18,000 by another company for full-home LVP. Contractors quoted $11,500 — fixed price, includes old floor removal and furniture moving. Same quality, done in 4 days. I can't recommend them enough."
                 },
                 {
                     name: 'Joanna & Pete L',
                     location: 'Mike D, Spain',
                     image: '../../../../assets/images/home/client_1.png',
                     review:
-                        "We had carpet in every room and always wanted hardwood. Homeyy came out with samples, gave us a fixed quote the same day, and installed everything in 3 days. The house is transformed. Every visitor comments on the floors."
+                        "We had carpet in every room and always wanted hardwood. Contractors came out with samples, gave us a fixed quote the same day, and installed everything in 3 days. The house is transformed. Every visitor comments on the floors."
                 },
                 {
                     name: 'Brian S',
                     location: 'New York, USA',
                     image: '../../../../assets/images/home/client_2.png',
                     review:
-                        "I was quoted $18,000 by another company for full-home LVP. Homeyy quoted $11,500 — fixed price, includes old floor removal and furniture moving. Same quality, done in 4 days. I can't recommend them enough."
+                        "I was quoted $18,000 by another company for full-home LVP. Contractors quoted $11,500 — fixed price, includes old floor removal and furniture moving. Same quality, done in 4 days. I can't recommend them enough."
                 }
             ]
         },
@@ -3241,7 +3168,7 @@ export class DataService {
                     location: 'Mike D, Spain',
                     image: '../../../../assets/images/home/client_1.png',
                     review:
-                        "Our gutters were overflowing every rain and pulling away from the fascia. Homeyy came the same week, showed us the rotted fascia we didn't know about, replaced it, and installed new seamless gutters with guards — all in one day. No more ladder trips."
+                        "Our gutters were overflowing every rain and pulling away from the fascia. Contractors came the same week, showed us the rotted fascia we didn't know about, replaced it, and installed new seamless gutters with guards — all in one day. No more ladder trips."
                 },
                 {
                     name: 'Andrea F',
@@ -3255,7 +3182,7 @@ export class DataService {
                     location: 'Mike D, Spain',
                     image: '../../../../assets/images/home/client_1.png',
                     review:
-                        "Our gutters were overflowing every rain and pulling away from the fascia. Homeyy came the same week, showed us the rotted fascia we didn't know about, replaced it, and installed new seamless gutters with guards — all in one day. No more ladder trips."
+                        "Our gutters were overflowing every rain and pulling away from the fascia. Contractors came the same week, showed us the rotted fascia we didn't know about, replaced it, and installed new seamless gutters with guards — all in one day. No more ladder trips."
                 },
                 {
                     name: 'Andrea F',
@@ -3280,28 +3207,28 @@ export class DataService {
                     location: 'Mike D, Spain',
                     image: '../../../../assets/images/home/client_1.png',
                     review:
-                        "Homeyy gave us a same-day quote, pulled the permit, and had our full cedar privacy fence installed in 2 days. The concrete-set posts are perfectly plumb and the finish is beautiful. Best investment we've made in our yard."
+                        "Contractors gave us a same-day quote, pulled the permit, and had our full cedar privacy fence installed in 2 days. The concrete-set posts are perfectly plumb and the finish is beautiful."
                 },
                 {
                     name: 'Kelly W',
                     location: 'New York, USA',
                     image: '../../../../assets/images/home/client_2.png',
                     review:
-                        "Our old fence was a hazard after a windstorm. Homeyy was out the next morning, removed the old fence, and installed new vinyl panels by end of day. Price was exactly as quoted. They even helped us with the HOA colour approval."
+                        "Our old fence was a hazard after a windstorm. Contractors was out the next morning, removed the old fence, and installed new vinyl panels by end of day. Price was exactly as quoted. They even helped us with the HOA colour approval."
                 },
                 {
                     name: 'JiChris & Dana M',
                     location: 'Mike D, Spain',
                     image: '../../../../assets/images/home/client_1.png',
                     review:
-                        "Homeyy gave us a same-day quote, pulled the permit, and had our full cedar privacy fence installed in 2 days. The concrete-set posts are perfectly plumb and the finish is beautiful. Best investment we've made in our yard."
+                        "Contractors gave us a same-day quote, pulled the permit, and had our full cedar privacy fence installed in 2 days. The concrete-set posts are perfectly plumb and the finish is beautiful."
                 },
                 {
                     name: 'Kelly W',
                     location: 'New York, USA',
                     image: '../../../../assets/images/home/client_2.png',
                     review:
-                        "Our old fence was a hazard after a windstorm. Homeyy was out the next morning, removed the old fence, and installed new vinyl panels by end of day. Price was exactly as quoted. They even helped us with the HOA colour approval."
+                        "Our old fence was a hazard after a windstorm. Contractors was out the next morning, removed the old fence, and installed new vinyl panels by end of day. Price was exactly as quoted. They even helped us with the HOA colour approval."
                 }
             ]
         },
@@ -3319,7 +3246,7 @@ export class DataService {
                     location: 'Mike D, Spain',
                     image: '../../../../assets/images/home/client_1.png',
                     review:
-                        "We were sceptical that solar would work for our home. Homeyy came out, showed us exactly how much we'd produce and save, and the numbers were better than we expected. System was installed in 3 weeks, and our last three bills have been under $20."
+                        "We were sceptical that solar would work for our home. Contractors came out, showed us exactly how much we'd produce and save, and the numbers were better than we expected. System was installed in 3 weeks, and our last three bills have been under $20."
                 },
                 {
                     name: 'Michelle R',
@@ -3333,7 +3260,7 @@ export class DataService {
                     location: 'Mike D, Spain',
                     image: '../../../../assets/images/home/client_1.png',
                     review:
-                        "We were sceptical that solar would work for our home. Homeyy came out, showed us exactly how much we'd produce and save, and the numbers were better than we expected. System was installed in 3 weeks, and our last three bills have been under $20."
+                        "We were sceptical that solar would work for our home. Contractors came out, showed us exactly how much we'd produce and save, and the numbers were better than we expected. System was installed in 3 weeks, and our last three bills have been under $20."
                 },
                 {
                     name: 'Michelle R',
@@ -3358,28 +3285,28 @@ export class DataService {
                     location: 'Mike D, Spain',
                     image: '../../../../assets/images/home/client_1.png',
                     review:
-                        "I'd been burned by a big security company's 3-year contract before. [Company] installed a full system — cameras, sensors, smart locks — in one day, I own everything, and I choose month-to-month monitoring. Exactly what I wanted."
+                        "I'd been burned by a big security company's 3-year contract before. Contractors installed a full system — cameras, sensors, smart locks — in one day, I own everything, and I choose month-to-month monitoring. Exactly what I wanted."
                 },
                 {
                     name: 'Priya M',
                     location: 'New York, USA',
                     image: '../../../../assets/images/home/client_2.png',
                     review:
-                        "After a break-in two streets over, I called [Company] the same day. They did a full assessment, pointed out vulnerabilities I hadn't thought of, and had cameras and a full alarm installed by the following afternoon. I sleep so much better now."
+                        "After a break-in two streets over, I called Contractors the same day. They did a full assessment, pointed out vulnerabilities I hadn't thought of, and had cameras and a full alarm installed by the following afternoon. I sleep so much better now."
                 },
                 {
                     name: 'James L',
                     location: 'Mike D, Spain',
                     image: '../../../../assets/images/home/client_1.png',
                     review:
-                        "I'd been burned by a big security company's 3-year contract before. [Company] installed a full system — cameras, sensors, smart locks — in one day, I own everything, and I choose month-to-month monitoring. Exactly what I wanted."
+                        "I'd been burned by a big security company's 3-year contract before. Contractors installed a full system — cameras, sensors, smart locks — in one day, I own everything, and I choose month-to-month monitoring. Exactly what I wanted."
                 },
                 {
                     name: 'Priya M',
                     location: 'New York, USA',
                     image: '../../../../assets/images/home/client_2.png',
                     review:
-                        "After a break-in two streets over, I called [Company] the same day. They did a full assessment, pointed out vulnerabilities I hadn't thought of, and had cameras and a full alarm installed by the following afternoon. I sleep so much better now."
+                        "After a break-in two streets over, I called Contractors the same day. They did a full assessment, pointed out vulnerabilities I hadn't thought of, and had cameras and a full alarm installed by the following afternoon. I sleep so much better now."
                 }
             ]
         },
@@ -3397,7 +3324,7 @@ export class DataService {
                     location: 'Mike D, Spain',
                     image: '../../../../assets/images/home/client_1.png',
                     review:
-                        "We were quoted 10 weeks by two other contractors. [Company] came in with a 3D rendering on the first visit, gave us a fixed price, and finished in 7 weeks. The kitchen looks like something out of a magazine. Best money we’ve ever spent on our home."
+                        "We were quoted 10 weeks by two other contractors. Contractors came in with a 3D rendering on the first visit, gave us a fixed price, and finished in 7 weeks. The kitchen looks like something out of a magazine."
                 },
                 {
                     name: 'Thomas R',
@@ -3411,7 +3338,7 @@ export class DataService {
                     location: 'Mike D, Spain',
                     image: '../../../../assets/images/home/client_1.png',
                     review:
-                        "We were quoted 10 weeks by two other contractors. [Company] came in with a 3D rendering on the first visit, gave us a fixed price, and finished in 7 weeks. The kitchen looks like something out of a magazine. Best money we’ve ever spent on our home."
+                        "We were quoted 10 weeks by two other contractors. Contractors came in with a 3D rendering on the first visit, gave us a fixed price, and finished in 7 weeks. The kitchen looks like something out of a magazine."
                 },
                 {
                     name: 'Thomas R',

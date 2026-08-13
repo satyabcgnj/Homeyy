@@ -4,19 +4,10 @@
     <div class="hero-copy">
       <h1 [innerHTML]="heroData.title"></h1>
       <h5 class="sub_tag">{{ heroData.description }}</h5>
-
-      <div class="cta-group">
-        <button class="primary-btn" (click)="redirect()">{{ heroData.buttonText }} <i
-            class="fa-solid fa-arrow-right-long"></i>
-        </button>
-      </div>
     </div>
 
-    <!-- <app-services-form class="hero-quote-card"></app-services-form> -->
-
     <div class="hero-right">
-      <app-services-form class="hero-quote-card" [quoteSteps]="quoteSteps">
-      </app-services-form>
+      <app-services-form class="hero-quote-card" [quoteSteps]="path_name"></app-services-form>
     </div>
 
   </div>
@@ -67,23 +58,6 @@
           <div class="text">
             <h4>{{ item.title }}</h4>
             <p>{{ item.description }}</p>
-          </div>
-        </div>
-
-        <div class="bottom-section">
-          <button class="quote-btn" (click)="redirect_two('/about-us')">
-            <span>{{ aboutData.buttonText }}</span>
-            <i class="corner top-left"></i>
-            <i class="corner bottom-right"></i>
-          </button>
-
-          <div class="call-box">
-            <div class="call-icon"><i class="fa-solid fa-phone"></i></div>
-
-            <div>
-              <span>Call Us Now:</span>
-              <h5><a href="tel:+1 (561) 665 0332">+1 (561) 665 0332</a></h5>
-            </div>
           </div>
         </div>
 
@@ -180,7 +154,6 @@
 
             <div class="footer-expanded-content">
               <p class="description">{{ service.desc }}</p>
-              <!-- <a href="#" class="learn-more">Learn More</a> -->
             </div>
           </div>
         </div>
@@ -254,5 +227,3 @@
     </div>
   </div>
 </section>
-
-<app-contact-form id="contact"></app-contact-form>

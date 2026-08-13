@@ -1,11 +1,11 @@
-import { Component, OnInit } from '@angular/core';
+import { Component } from '@angular/core';
 
 @Component({
   selector: 'app-contactus',
   templateUrl: './contactus.component.html',
   styleUrls: ['./contactus.component.scss'],
 })
-export class ContactusComponent implements OnInit {
+export class ContactusComponent {
 
   contacts = [
     {
@@ -27,21 +27,4 @@ export class ContactusComponent implements OnInit {
     }
   ];
 
-  constructor() {
-
-  }
-
-  ngOnInit(): void {
-
-  }
-
 }
-
-
-
-
-
-
-
-
-

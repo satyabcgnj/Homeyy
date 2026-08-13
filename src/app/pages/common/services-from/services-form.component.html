@@ -6,13 +6,13 @@
           [ngClass]="{ active: currentStep === i + 1, completed: currentStep > i + 1 }"> {{ i + 1 }}
         </div>
       </div>
-      <h2 class="capatilize">{{ steps[currentStep]?.title }}</h2>
-      <p *ngIf="steps[currentStep]?.subtitle">{{ steps[currentStep]?.subtitle }} </p>
+      <h2 class="capatilize">{{ activeStep?.title }}</h2>
+      <p *ngIf="activeStep?.subtitle">{{ activeStep?.subtitle }} </p>
     </div>
 
     <div class="wizard-body">
       <form [formGroup]="form" class="quote-form">
-        <ng-container [ngSwitch]="steps[currentStep]?.type">
+        <ng-container [ngSwitch]="activeStep?.type">
 
           <ng-container *ngSwitchCase="'intro'">
             <div class="intro-page">
@@ -36,21 +36,21 @@
           </ng-container>
 
           <ng-container *ngSwitchCase="'buttons'">
-            <button *ngFor="let option of steps[currentStep]?.options; let last = last" class="primary-btn"
+            <button *ngFor="let option of activeStep?.options; let last = last" class="primary-btn"
               type="button"
               [class.mb-15]="!last"
-              [class.selected]="form.get(steps[currentStep]?.field || '')?.value === option"
-              (click)="selectOption(steps[currentStep]?.field, option)">{{ option }}
+              [class.selected]="form.get(activeStep?.field || '')?.value === option"
+              (click)="selectOption(activeStep?.field, option)">{{ option }}
             </button>
 
-            <div class="field-error" *ngIf="steps[currentStep]?.field && isFieldInvalid(steps[currentStep]?.field!)">
+            <div class="field-error" *ngIf="activeStep?.field && isFieldInvalid(activeStep?.field!)">
               Please choose an option to continue.
             </div>
           </ng-container>
 
 
           <ng-container *ngSwitchCase="'inputs'">
-            <div class="form-group" *ngFor="let field of steps[currentStep]?.fields">
+            <div class="form-group" *ngFor="let field of activeStep?.fields">
               <label>{{ field.label }}</label>
               <input [type]="field.inputType" [placeholder]="field.placeholder" [formControlName]="field.key">
               <div class="field-error" *ngIf="isFieldInvalid(field.key)">
@@ -61,7 +61,7 @@
           </ng-container>
 
           <ng-container *ngSwitchCase="'location'">
-            <div class="form-group" *ngFor="let field of steps[currentStep]?.fields">
+            <div class="form-group" *ngFor="let field of activeStep?.fields">
               <label>{{ field.label }}</label>
               <input [type]="field.inputType" [placeholder]="field.placeholder" [formControlName]="field.key">
               <div class="field-error" *ngIf="isFieldInvalid(field.key)">
@@ -70,25 +70,14 @@
             </div>
 
             <div class="form-group">
-              <label>Purchase Time Frame</label>
+              <label>Purchase Time Frame <span class="optional">(optional)</span></label>
               <div class="option-grid">
-                <button type="button" class="option-btn" *ngFor="let option of steps[currentStep]?.options"
+                <button type="button" class="option-btn" *ngFor="let option of activeStep?.options"
                   [class.selected]="form.get('purchaseTimeFrame')?.value === option"
-                  (click)="selectOption('purchaseTimeFrame', option)">
+                  (click)="setValue('purchaseTimeFrame', option)">
                   {{ option }}
                 </button>
               </div>
-              <div class="field-error" *ngIf="isFieldInvalid('purchaseTimeFrame')">
-                Please select when you want to start the project.
-              </div>
-            </div>
-
-            <div class="checkbox-row">
-              <input type="checkbox" formControlName="authorized">
-              <span> I am authorized to make changes to the property </span>
-            </div>
-            <div class="field-error" *ngIf="isFieldInvalid('authorized')">
-              You must confirm authorization to continue.
             </div>
 
             <button class="primary-btn mt-2" type="button" (click)="next()"> Continue</button>
@@ -108,7 +97,7 @@
             <div class="form-group">
               <label>Best time to call</label>
               <div class="option-grid">
-                <button type="button" class="option-btn" *ngFor="let option of steps[currentStep]?.options"
+                <button type="button" class="option-btn" *ngFor="let option of activeStep?.options"
                   [class.selected]="form.get('bestTimeToCall')?.value === option"
                   (click)="selectOption('bestTimeToCall', option)">
                   {{ option }}

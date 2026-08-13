@@ -57,8 +57,13 @@
         }
     }
 
-    .capatilize {
+    .capitalize {
         text-transform: capitalize;
+    }
+
+    .optional {
+        font-weight: 400;
+        color: #888;
     }
 
     .input-group {
@@ -103,18 +108,17 @@
         }
     }
 
-    .grid {
-        display: grid !important;
-        grid-template-columns: repeat(2, 1fr);
-        gap: 12px;
-    }
-
     .options {
         display: flex;
         gap: 12px;
 
         &.full {
             flex-direction: column;
+        }
+
+        &.grid {
+            display: grid;
+            grid-template-columns: repeat(2, 1fr);
         }
 
         button {
@@ -127,24 +131,10 @@
             cursor: pointer;
             transition: .3s;
 
-
             &:hover,
             &.active {
                 background: var(--color-primary);
             }
-        }
-    }
-
-    .checkbox-row {
-        display: flex;
-        gap: 10px;
-        align-items: center;
-        margin: 20px 0;
-
-        span {
-            font-size: 13px;
-            color: #555;
-            font-weight: 600;
         }
     }
 
@@ -197,25 +187,19 @@
         }
     }
 
-    .success-content {
-        margin-top: 30px;
-
-        h3,
-        h4 {
-            font-size: 16px;
-            line-height: 1.7;
-            color: #666;
-            font-weight: 700;
-        }
-
-        p {
-            font-size: 14px;
-            color: #666;
-        }
-    }
-
     .primary-btn {
         width: 100%;
+    }
+
+    .error-text {
+        margin-top: 6px;
+        font-size: 12px;
+        font-weight: 600;
+        color: #d93025;
+    }
+
+    .is-invalid {
+        box-shadow: inset 0 0 0 1px #d93025;
     }
 }
 
@@ -260,10 +244,12 @@
             }
         }
 
-        .grid,
         .options {
-            grid-template-columns: 1fr !important;
             flex-direction: column;
+
+            &.grid {
+                grid-template-columns: 1fr;
+            }
         }
 
         .hero_popup_image {
@@ -303,10 +289,6 @@
             }
         }
 
-        .checkbox-row span {
-            font-size: 11px;
-        }
-
         .disclaimer {
             font-size: 9px;
         }
@@ -340,6 +322,10 @@
     font-weight: bold;
     color: #2c2c2c;
     margin-bottom: 80px;
+
+    .service-name {
+      text-transform: capitalize;
+    }
   }
 
   .steps-wrapper {

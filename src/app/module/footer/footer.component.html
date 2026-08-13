@@ -1,67 +1,83 @@
 <footer class="footer-section">
-  <div class="container">
 
-    <div class="footer-top">
+    <div class="container" *ngIf="!showFooterBottomOnly; else bottomOnly">
 
-      <div class="footer-left">
-        <img src="assets/images/logo.png" class="logo" />
+        <div class="footer-top">
 
-        <h2>
-          Same-day quotes, fixed pricing, and zero surprises. Your home deserves better. So do you.
-        </h2>
-      </div>
+            <div class="footer-left">
+                <img src="assets/images/logo.png" class="logo" alt="Homeyy" />
 
-      <div class="footer-right">
+                <h2>
+                    Same-day quotes, fixed pricing, and zero surprises.
+                    Your home deserves better. So do you.
+                </h2>
+            </div>
 
-        <div class="footer-col">
-          <h4>Company</h4>
-          <ul>
-            <li (click)="redirect('/about-us')">About Us</li>
-            <li (click)="redirect('/careers')">Services </li>
-            <li (click)="redirect('/blogs')">Blogs</li>
-          </ul>
+            <div class="footer-right">
+
+                <div class="footer-col">
+                    <h4>Company</h4>
+
+                    <ul>
+                        <li (click)="redirect('/about-us')">About Us</li>
+                        <li (click)="redirect('/careers')">Services</li>
+                    </ul>
+                </div>
+
+                <div class="footer-col">
+                    <h4>Solutions</h4>
+
+                    <ul>
+                        <li (click)="redirect('/software-product-development')">Blogs</li>
+                        <li (click)="redirect('/cloud-devops')">Contact Us</li>
+                    </ul>
+                </div>
+
+                <div class="footer-col">
+                    <h4>Address:</h4>
+
+                    <p>
+                        15 Corporate Pl S Suite #210,<br>
+                        Piscataway, NJ, United States
+                    </p>
+
+                    <h4 class="mt">Contact:</h4>
+
+                    <p>
+                        <a href="tel:+15616650332">+1 (561) 665 0332</a>
+                    </p>
+
+                    <p>
+                        <a href="mailto:support@homeyy.com">support@homeyy.com</a>
+                    </p>
+                </div>
+
+            </div>
+
         </div>
 
-        <div class="footer-col">
-          <h4>Solutions</h4>
-          <ul>
-            <li (click)="redirect('/software-product-development')">Blogs</li>
-            <li (click)="redirect('/cloud-devops')">Contact Us</li>
-          </ul>
+        <div class="footer-bottom">
+            <ng-container *ngTemplateOutlet="bottomContent"></ng-container>
         </div>
-
-        <div class="footer-col">
-          <h4>Address:</h4>
-          <p>
-            15 Corporate Pl S Suite # 210,<br> Piscataway, NJ,
-            United States
-          </p>
-
-          <h4 class="mt">Contact:</h4>
-          <p style="text-decoration: underline;"><a href="tel:+1 (561) 665 0332">+1 (561) 665 0332</a></p>
-          <p style="text-decoration: underline;"><a href="mailto:support@homeyy.com">support@homeyy.com</a></p>
-        </div>
-
-      </div>
 
     </div>
 
+    <!-- Landing pages: copyright strip only -->
+    <ng-template #bottomOnly>
+        <div class="footer-bottom footer-bottom-only">
+            <ng-container *ngTemplateOutlet="bottomContent"></ng-container>
+        </div>
+    </ng-template>
 
-    <div class="footer-bottom">
+    <ng-template #bottomContent>
+        <p>
+            Copyright © {{ YEAR }} | All rights Reserved by Homeyy
+        </p>
 
-      <p>
-        Copyright © 2026 | All rights Reserved by Homeyy
-      </p>
+        <ul class="legal-links">
+            <li (click)="redirect('/privacy-policy')">Privacy Policy</li>
+            <li (click)="redirect('/terms-conditions')">Terms and Conditions</li>
+        </ul>
+    </ng-template>
 
-      <div class="social-icons">
-        <span><i class="fa-brands fa-twitter"></i></span>
-        <span><i class="fa-brands fa-facebook-f"></i></span>
-        <span><i class="fa-brands fa-youtube"></i></span>
-        <span><i class="fa-brands fa-linkedin"></i></span>
-        <span><i class="fa-brands fa-github"></i></span>
-      </div>
-
-    </div>
-
-  </div>
 </footer>

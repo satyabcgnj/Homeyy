@@ -1,17 +1,14 @@
-import { AfterViewInit, Component, ElementRef, HostListener, OnInit, QueryList, ViewChild, ViewChildren } from '@angular/core';
+import { AfterViewInit, Component } from '@angular/core';
 import { Router } from '@angular/router';
 
-import gsap from "gsap";
-import ScrollTrigger from "gsap/ScrollTrigger";
-gsap.registerPlugin(ScrollTrigger);
+import gsap from 'gsap';
 
 @Component({
   selector: 'app-home',
   templateUrl: './home.component.html',
   styleUrls: ['./home.component.scss'],
 })
-export class HomeComponent implements OnInit, AfterViewInit {
-  @ViewChildren('counterEl') counters!: QueryList<ElementRef>;
+export class HomeComponent implements AfterViewInit {
 
   features = [
     {
@@ -21,7 +18,7 @@ export class HomeComponent implements OnInit, AfterViewInit {
     },
     {
       title: 'Timely Response',
-      desc: 'Our team is committed to prompt service, guaranteeing quick responses to your air conditioning issues, minimizing downtime, and restoring your comfort efficiently.',
+      desc: 'Our team is committed to prompt service, quick responses to your air conditioning issues, minimizing downtime, and restoring your comfort efficiently.',
       icon: '<i class="fa-solid fa-stopwatch"></i>'
     },
     {
@@ -36,92 +33,53 @@ export class HomeComponent implements OnInit, AfterViewInit {
     }
   ];
 
-  marquee = [
-    { title: 'AC & Heat' },
-    { title: 'Bathroom' },
-    { title: 'Kitchen' },
-    { title: 'Plumbing' },
-    { title: 'Window' },
-    { title: 'Door' },
-    { title: 'Flooring' },
-    { title: 'Gutter' },
-    { title: 'Fencing' },
-    { title: 'Solar' },
-    { title: 'Roofing' },
-    { title: 'Home Security' },
-    { title: 'Siding' }
-  ]
-
+  // Drives both the service grid and the marquee strip
   services = [
-    { title: 'AC & Heat', path: "hvac", icon: '../../../assets/images/icons/ac.png' },
-    { title: 'Bathroom', path: "bathroom", icon: '../../../assets/images/icons/bathroom.png' },
-    { title: 'Kitchen', path: "kitchen", icon: '../../../assets/images/icons/kitchen.png' },
-    { title: 'Plumbing', path: "plumbing", icon: '../../../assets/images/icons/plumbing.png' },
-    { title: 'Window', path: "window", icon: '../../../assets/images/icons/windows.png' },
-    { title: 'Door', path: "door", icon: '../../../assets/images/icons/door.png' },
-    { title: 'Flooring', path: "flooring", icon: '../../../assets/images/icons/flooring.png' },
-    { title: 'Gutter', path: "gutter", icon: '../../../assets/images/icons/gutter.png' },
-    { title: 'Fencing', path: "fencing", icon: '../../../assets/images/icons/fencing.png' },
-    { title: 'Solar', path: "solar", icon: '../../../assets/images/icons/solar.png' },
-    { title: 'Roofing', path: "roofing", icon: '../../../assets/images/icons/roofing.png' },
-    { title: 'Home Security', path: "home-security", icon: '../../../assets/images/icons/security.png' },
-    { title: 'Siding', path: "siding", icon: '../../../assets/images/icons/siding.png' }
+    { title: 'AC & Heat', path: 'hvac-contractors', icon: '../../../assets/images/icons/ac.png' },
+    { title: 'Bathroom', path: 'bathroom-remodelling-contractors', icon: '../../../assets/images/icons/bathroom.png' },
+    { title: 'Kitchen', path: 'kitchen-modeling-contractors', icon: '../../../assets/images/icons/kitchen.png' },
+    { title: 'Plumbing', path: 'plumbing-contractors', icon: '../../../assets/images/icons/plumbing.png' },
+    { title: 'Window', path: 'window-installation-contractors', icon: '../../../assets/images/icons/windows.png' },
+    { title: 'Door', path: 'door-installation-contractors', icon: '../../../assets/images/icons/door.png' },
+    { title: 'Flooring', path: 'flooring-contractors', icon: '../../../assets/images/icons/flooring.png' },
+    { title: 'Gutter', path: 'gutter-installation-contractors', icon: '../../../assets/images/icons/gutter.png' },
+    { title: 'Fencing', path: 'fencing-installation-contractors', icon: '../../../assets/images/icons/fencing.png' },
+    { title: 'Solar', path: 'solar-installation-contractors', icon: '../../../assets/images/icons/solar.png' },
+    { title: 'Roofing', path: 'roofing-installation-contractors', icon: '../../../assets/images/icons/roofing.png' },
+    { title: 'Home Security', path: 'home-security-contractors', icon: '../../../assets/images/icons/security.png' },
+    { title: 'Siding', path: 'siding-installation-contractors', icon: '../../../assets/images/icons/siding.png' }
   ];
 
-
-  constructor(
-    public router: Router
-  ) {
-
-  }
-
-  ngOnInit(): void {
-
-  }
-
+  constructor(public router: Router) {}
 
   ngAfterViewInit() {
-
     this.text_animation();
-    // this.animate();
-
-
   }
+
+  // *\---------------- Text animation -----------------\*
 
   text_animation(): void {
-
-    const tl = gsap.timeline();
-
-    tl.from('.tagline', { y: 50, opacity: 0, duration: 0.8, ease: 'power3.out' })
-      .from('#hero h1', { y: 60, opacity: 0, duration: 1, ease: 'power3.out' }, "-=0.4")
-      .from('#hero h5', { y: 60, opacity: 0, duration: 1, ease: 'power3.out' }, "-=0.5")
-      .from('.cta-group', { y: 40, opacity: 0, duration: 0.8, ease: 'power3.out' }, "-=0.5");
+    gsap.timeline()
+      .from('.tagline', { y: 50, opacity: 0, duration: 0.8, ease: 'power3.out' })
+      .from('#hero h1', { y: 60, opacity: 0, duration: 1, ease: 'power3.out' }, '-=0.4')
+      .from('#hero h5', { y: 60, opacity: 0, duration: 1, ease: 'power3.out' }, '-=0.5')
+      .from('.cta-group', { y: 40, opacity: 0, duration: 0.8, ease: 'power3.out' }, '-=0.5');
   }
 
-
-  redirect_to(data: any) {
-    const url = `/services-list/${data.path}`;
-    window.open(url, '_blank');
+  redirect_to(data: { path: string }) {
+    window.open(`/${data.path}`, '_blank');
   }
 
   redirect() {
     this.router.navigate(['/']);
+
     setTimeout(() => {
       this.router.navigate(['/'], { fragment: 'contact' });
     }, 10);
   }
 
-  redirect_two(path: any) {
-    this.router.navigateByUrl(`${path}`);
+  redirect_two(path: string) {
+    this.router.navigateByUrl(path);
   }
 
 }
-
-
-
-
-
-
-
-
-

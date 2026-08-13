@@ -1,14 +1,17 @@
-import { Component, HostListener, OnInit } from '@angular/core';
+import { Component, OnDestroy, OnInit } from '@angular/core';
 import { Router } from '@angular/router';
-import { CommonService } from 'src/app/services/common.service';
+import { Subscription } from 'rxjs';
+import { isLanderRoute } from 'src/app/shared/lander-routes';
 
 @Component({
   selector: 'com-header',
   templateUrl: './header.component.html',
   styleUrls: ['./header.component.scss']
 })
-export class HeaderComponent implements OnInit {
+export class HeaderComponent implements OnInit, OnDestroy {
+
   isCollapsed = false;
+  showLogoOnly = false;
 
   navItems = [
     { label: 'Home', link: '/' },
@@ -18,34 +21,35 @@ export class HeaderComponent implements OnInit {
     { label: 'Contact Us', link: '/contact-us' }
   ];
 
-  constructor(
-    public CF: CommonService,
-    public router: Router
-  ) {
+  private routeSub?: Subscription;
 
-  }
+  constructor(public router: Router) {}
 
   ngOnInit(): void {
+    this.routeSub = isLanderRoute(this.router).subscribe(isLander => this.showLogoOnly = isLander);
+  }
+
+  ngOnDestroy(): void {
+    this.routeSub?.unsubscribe();
   }
 
   toggleNavbar() {
     this.isCollapsed = !this.isCollapsed;
   }
 
-  redirect_to(path: any) {
-    this.router.navigateByUrl(`${path.link}`)
-    this.isCollapsed = !this.isCollapsed;
+  redirect_to(item: { link: string }) {
+    this.router.navigateByUrl(item.link);
+    this.isCollapsed = false;
   }
-
 
   redirect() {
     this.router.navigate(['/']);
+
     setTimeout(() => {
       this.router.navigate(['/'], { fragment: 'contact' });
     }, 10);
-    this.isCollapsed = !this.isCollapsed;
+
+    this.isCollapsed = false;
   }
 
 }
-
-

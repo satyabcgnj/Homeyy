@@ -26,44 +26,68 @@ interface Step {
 })
 export class ServicesFormComponent implements OnInit {
 
-  @Input() quoteSteps: any[] = [];
+  // Service key, e.g. 'roofing' — decides which question steps get inserted
+  @Input() quoteSteps = '';
+
   currentStep = 0;
   steps: Step[] = [];
   form: FormGroup;
   submittedSteps: { [key: number]: boolean } = {};
 
+  // The step currently on screen — the template reads it instead of re-indexing steps[]
+  get activeStep(): Step | undefined {
+    return this.steps[this.currentStep];
+  }
+
+  links = [
+    { path: 'hvac', title: 'HVAC Systems' },
+    { path: 'bathroom', title: 'Bathroom Remodeling' },
+    { path: 'kitchen', title: 'Kitchen Remodeling' },
+    { path: 'plumbing', title: 'Plumbing Services' },
+    { path: 'window', title: 'Window Installation' },
+    { path: 'door', title: 'Door Installation' },
+    { path: 'flooring', title: 'Flooring Services' },
+    { path: 'gutter', title: 'Gutter Installation' },
+    { path: 'fencing', title: 'Fencing Installation' },
+    { path: 'solar', title: 'Solar Installation' },
+    { path: 'roofing', title: 'Roofing Installation' },
+    { path: 'siding', title: 'Siding Installation' },
+    { path: 'homesecurity', title: 'Home security systems' },
+  ];
+
   constructor(
     private fb: FormBuilder,
     public formService: FormsService
   ) {
+    // Controls shared by every service. The service specific question steps
+    // register their own controls in ensureDynamicControls().
     this.form = this.fb.group({
       zipCode: ['', [Validators.required, Validators.pattern(/^\d{5}$/)]],
-      projectType: ['', Validators.required],
-      roofType: ['', Validators.required],
-      homeOwner: ['', Validators.required],
-      bathrooms: ['', Validators.required],
-      windowCount: ['', Validators.required],
+      firstName: ['', Validators.required],
+      lastName: ['', Validators.required],
       address: ['', Validators.required],
-      purchaseTimeFrame: ['', Validators.required],
-      authorized: [false, Validators.requiredTrue],
+      purchaseTimeFrame: [''],
       phone: ['', [Validators.required, Validators.pattern(/^\(?\d{3}\)?[- ]?\d{3}[- ]?\d{4}$/)]],
       bestTimeToCall: ['', Validators.required],
       email: ['', [Validators.required, Validators.email]],
-      firstName: ['', Validators.required],
-      lastName: ['', Validators.required],
     });
   }
 
   ngOnInit(): void {
-    this.loadSteps(this.quoteSteps);
+    this.loadSteps();
   }
 
-  loadSteps(service: any): void {
-    const dynamicSteps = this.getDynamicSteps(service);
+  loadSteps(): void {
+    const dynamicSteps = this.getDynamicSteps(this.quoteSteps);
+
+    // Falls back to roofing to stay in step with getDynamicSteps()
+    const service = this.links.find(link => link.path === this.quoteSteps)
+      ?? { path: 'roofing', title: 'Roofing Installation' };
+
     this.steps = [
       {
-        title: `Get Free Quotes on New, Affordable ${this.quoteSteps}`,
-        subtitle: `The fastest way to compare ${this.quoteSteps} prices. Get a free quote on new ${this.quoteSteps} for your home.`,
+        title: `Get Free Quotes on New, Affordable ${service.title}`,
+        subtitle: `Enter your details below to compare ${service.title} prices in your city.`,
         type: 'intro'
       },
       ...dynamicSteps,
@@ -71,48 +95,23 @@ export class ServicesFormComponent implements OnInit {
         title: 'What is your name?',
         type: 'inputs',
         fields: [
-          {
-            label: 'First Name',
-            key: 'firstName',
-            placeholder: 'First Name',
-            inputType: 'text'
-          },
-          {
-            label: 'Last Name',
-            key: 'lastName',
-            placeholder: 'Last Name',
-            inputType: 'text'
-          }
+          { label: 'First Name', key: 'firstName', placeholder: 'First Name', inputType: 'text' },
+          { label: 'Last Name', key: 'lastName', placeholder: 'Last Name', inputType: 'text' }
         ]
       },
       {
         title: 'Where will this project take place?',
         type: 'location',
         optionField: 'purchaseTimeFrame',
-        options: [
-          'Immediately',
-          'Within 1 month',
-          '1-3 months',
-          '3+ months'
-        ],
+        options: ['Immediately', 'Within 1 month', '1-3 months', '3+ months'],
         fields: [
-          {
-            label: 'Address',
-            key: 'address',
-            placeholder: '123 Your St.',
-            inputType: 'text'
-          },
+          { label: 'Address', key: 'address', placeholder: '123 Your St.', inputType: 'text' }
         ]
       },
       {
         title: 'Please enter your phone number and email',
         type: 'contact',
-        options: [
-          'Morning',
-          'Afternoon',
-          'Evening',
-          'Anytime'
-        ]
+        options: ['Morning', 'Afternoon', 'Evening', 'Anytime']
       },
       {
         title: 'Thank you for your application!',
@@ -124,21 +123,20 @@ export class ServicesFormComponent implements OnInit {
   }
 
   getDynamicSteps(service: string): Step[] {
-
     const configs: { [key: string]: Step[] } = {
-      roofing:this.formService.roofing,
-      bathroom:this.formService.bathroom,
-      window:this.formService.window,
-      hvac:this.formService.hvac,
-      siding:this.formService.siding,
-      kitchen:this.formService.kitchen,
-      plumbing:this.formService.plumbing,
-      door:this.formService.door,
-      flooring:this.formService.flooring,
-      gutter:this.formService.gutter,
-      fencing:this.formService.fencing,
-      solar:this.formService.solar,
-      homesecurity:this.formService.homesecurity
+      hvac: this.formService.hvac,
+      bathroom: this.formService.bathroom,
+      kitchen: this.formService.kitchen,
+      plumbing: this.formService.plumbing,
+      window: this.formService.window,
+      door: this.formService.door,
+      flooring: this.formService.flooring,
+      gutter: this.formService.gutter,
+      fencing: this.formService.fencing,
+      solar: this.formService.solar,
+      roofing: this.formService.roofing,
+      siding: this.formService.siding,
+      homesecurity: this.formService.homesecurity
     };
 
     return configs[service] || configs['roofing'];
@@ -153,10 +151,9 @@ export class ServicesFormComponent implements OnInit {
   }
 
   next(): void {
-    const step = this.steps[this.currentStep];
     this.submittedSteps[this.currentStep] = true;
 
-    if (this.isStepValid(step) && this.currentStep < this.steps.length - 1) {
+    if (this.isStepValid(this.steps[this.currentStep]) && this.currentStep < this.steps.length - 1) {
       this.currentStep++;
     }
   }
@@ -167,23 +164,24 @@ export class ServicesFormComponent implements OnInit {
     }
   }
 
-  selectOption(field: string | undefined, value: string): void {
-    if (!field) {
-      return;
-    }
-
+  // Stores a choice without leaving the step, used by the optional questions
+  setValue(field: string, value: string): void {
     const control = this.form.get(field);
+
     if (control) {
       control.setValue(value);
       control.markAsTouched();
       control.markAsDirty();
     }
+  }
 
-    this.submittedSteps[this.currentStep] = true;
-
-    if (this.isStepValid(this.steps[this.currentStep]) && this.currentStep < this.steps.length - 1) {
-      this.currentStep++;
+  selectOption(field: string | undefined, value: string): void {
+    if (!field) {
+      return;
     }
+
+    this.setValue(field, value);
+    this.next();
   }
 
   submitForm(): void {
@@ -194,52 +192,47 @@ export class ServicesFormComponent implements OnInit {
     }
   }
 
-  isStepValid(step: Step): boolean {
-    const controlsToValidate: string[] = [];
+  // Control names the given step is responsible for
+  private stepControls(step: Step): string[] {
+    switch (step.type) {
+      case 'intro':
+        return ['zipCode'];
 
-    if (step.type === 'intro') {
-      controlsToValidate.push('zipCode');
+      case 'buttons':
+        return step.field ? [step.field] : [];
+
+      case 'inputs':
+        return (step.fields || []).map(field => field.key);
+
+      // Purchase time frame is optional, so only the fields are guarded here
+      case 'location':
+        return (step.fields || []).map(field => field.key);
+
+      case 'contact':
+        return ['phone', 'bestTimeToCall', 'email'];
+
+      default:
+        return [];
     }
+  }
 
-    if (step.type === 'buttons') {
-      if (step.field) {
-        controlsToValidate.push(step.field);
-      }
-    }
-
-    if (step.type === 'inputs') {
-      step.fields?.forEach(field => controlsToValidate.push(field.key));
-    }
-
-    if (step.type === 'location') {
-      step.fields?.forEach(field => controlsToValidate.push(field.key));
-      if (step.optionField) {
-        controlsToValidate.push(step.optionField);
-      }
-      controlsToValidate.push('authorized');
-    }
-
-    if (step.type === 'contact') {
-      controlsToValidate.push('phone', 'bestTimeToCall', 'email');
-    }
-
-    return controlsToValidate.every(controlName => {
+  private isStepValid(step: Step): boolean {
+    return this.stepControls(step).every(controlName => {
       const control = this.form.get(controlName);
+
       if (!control) {
         return true;
       }
+
       control.markAsTouched();
       control.updateValueAndValidity({ onlySelf: true });
+
       return control.valid;
     });
   }
 
-  getControl(controlName: string) {
-    return this.form.get(controlName);
-  }
-
   isFieldInvalid(controlName: string): boolean {
-    const control = this.getControl(controlName);
+    const control = this.form.get(controlName);
     return !!control && control.invalid && (control.touched || control.dirty || this.submittedSteps[this.currentStep]);
   }
 

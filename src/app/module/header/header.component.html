@@ -1,42 +1,35 @@
 <section id="Header">
     <div class="container-fluid">
-        <nav class="navbar navbar-expand-lg navbar-dark bg-dark">
+        <nav class="navbar navbar-expand-lg navbar-dark bg-dark" [class.logo-only]="showLogoOnly">
 
             <div class="nav-left">
-                <img class="img_height" src="../../../assets/images/logo.png" [routerLink]="['/']"
-                    style="cursor:pointer;" />
+                <img class="img_height" src="assets/images/logo.png" alt="Homeyy" [routerLink]="['/']" />
             </div>
 
-            <!-- TOGGLER -->
-            <button class="navbar-toggler" (click)="toggleNavbar()">
-                <span class="navbar-toggler-icon"></span>
-            </button>
+            <ng-container *ngIf="!showLogoOnly">
+                <button class="navbar-toggler" (click)="toggleNavbar()">
+                    <span class="navbar-toggler-icon"></span>
+                </button>
 
-            <!-- CENTER + RIGHT -->
-            <div class="collapse navbar-collapse" [ngClass]="{ show: isCollapsed }">
+                <div class="collapse navbar-collapse" [ngClass]="{ show: isCollapsed }">
+                    <ul class="navbar-nav nav-center">
+                        <li class="nav-item" *ngFor="let item of navItems" routerLinkActive="active">
+                            <a class="nav-link" (click)="redirect_to(item)">
+                                <span>{{ item.label }}</span>
+                            </a>
+                        </li>
+                    </ul>
 
-                <!-- CENTER: MENU -->
-                <ul class="navbar-nav nav-center">
-                    <li class="nav-item" *ngFor="let item of navItems" routerLinkActive="active">
-                        <a class="nav-link" (click)="redirect_to(item)">
-                            <span>{{ item.label }}</span>
-                        </a>
-                    </li>
-                </ul>
-
-                <!-- RIGHT: BUTTON -->
-                <div class="nav-right">
-                    <button class="quote-btn" (click)="redirect()">
-                        <span>GET A QUOTE</span>
-                        <i class="corner top-left"></i>
-                        <i class="corner bottom-right"></i>
-                    </button>
+                    <div class="nav-right">
+                        <button class="quote-btn" (click)="redirect()">
+                            <span>GET A QUOTE</span>
+                            <i class="corner top-left"></i>
+                            <i class="corner bottom-right"></i>
+                        </button>
+                    </div>
                 </div>
-
-            </div>
+            </ng-container>
 
         </nav>
-
     </div>
-
 </section>
