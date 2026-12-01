@@ -1,17 +1,13 @@
-import { AfterViewInit, Component, ElementRef, HostListener, Input, OnDestroy, OnInit, ViewChild } from '@angular/core';
+import { AfterViewInit, Component, ElementRef, HostListener, Input, NgZone, OnDestroy, ViewChild } from '@angular/core';
 
 @Component({
   selector: 'app-image-compare',
   templateUrl: './image-compare.component.html',
   styleUrls: ['./image-compare.component.scss'],
 })
-export class ImageCompareComponent implements OnInit,AfterViewInit  {
- 
-  constructor() {}
+export class ImageCompareComponent implements AfterViewInit, OnDestroy {
 
-  ngOnInit() {
-  }
- @Input() before!: string;
+  @Input() before!: string;
   @Input() after!: string;
 
   @ViewChild('container') container!: ElementRef;
@@ -23,8 +19,18 @@ export class ImageCompareComponent implements OnInit,AfterViewInit  {
   current = 50;
   target = 50;
 
+  private frameId = 0;
+
+  constructor(private zone: NgZone) {}
+
   ngAfterViewInit() {
-    this.animate();
+    // The loop only writes inline styles, so keep it out of the zone
+    // instead of running change detection on every frame.
+    this.zone.runOutsideAngular(() => this.animate());
+  }
+
+  ngOnDestroy() {
+    cancelAnimationFrame(this.frameId);
   }
 
   startDrag(e: MouseEvent | TouchEvent) {
@@ -45,24 +51,23 @@ export class ImageCompareComponent implements OnInit,AfterViewInit  {
 
     const rect = this.container.nativeElement.getBoundingClientRect();
 
-    let clientX = e instanceof MouseEvent
+    const clientX = e instanceof MouseEvent
       ? e.clientX
       : e.touches[0].clientX;
 
-    let percent = ((clientX - rect.left) / rect.width) * 100;
+    const percent = ((clientX - rect.left) / rect.width) * 100;
     this.target = Math.max(0, Math.min(100, percent));
   }
 
   animate() {
-    requestAnimationFrame(() => this.animate());
+    this.frameId = requestAnimationFrame(() => this.animate());
 
     this.current += (this.target - this.current) * 0.1;
 
     const value = this.current;
 
     this.slider.nativeElement.style.left = `${value}%`;
-
-    this.afterWrapper.nativeElement.style.clipPath =
-      `inset(0 ${100 - value}% 0 0)`;
+    this.afterWrapper.nativeElement.style.clipPath = `inset(0 ${100 - value}% 0 0)`;
   }
+
 }

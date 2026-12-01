@@ -3,7 +3,7 @@ import { CommonModule } from '@angular/common';
 
 import { QoutesRoutingModule } from './qoutes-routing.module';
 import { QoutesComponent } from './qoutes.component';
-import { FormsModule, ReactiveFormsModule } from '@angular/forms';
+import { ReactiveFormsModule } from '@angular/forms';
 
 @NgModule({
   declarations: [
@@ -12,7 +12,6 @@ import { FormsModule, ReactiveFormsModule } from '@angular/forms';
   imports: [
     CommonModule,
     QoutesRoutingModule,
-    FormsModule,
     ReactiveFormsModule,
   ],
   providers: [],

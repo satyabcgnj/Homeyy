@@ -1,244 +1,156 @@
-/* ================= HEADER WRAPPER ================= */
+/* ================= HEADER ================= */
+
 #Header {
-    position: absolute;
-    top: 0;
-    left: 0;
-    width: 100%;
-    z-index: 1000;
-    background: transparent;
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  z-index: 999;
 }
 
 .container-fluid {
-    padding-left: 0;
-    padding-right: 0;
+  padding: 0;
 }
 
 .navbar {
-    padding: 10px 40px;
-    display: flex;
-    align-items: center;
-    justify-content: space-between;
-    box-shadow: none;
-    background: rgba(0, 0, 0, 0.20) !important;
-    backdrop-filter: blur(6px);
-    -webkit-backdrop-filter: blur(10px);
+  padding: 16px 40px;
+  background: rgba(0, 0, 0, 0.2) !important;
+  backdrop-filter: blur(8px);
+  -webkit-backdrop-filter: blur(8px);
+  display: flex;
+  align-items: center;
 }
 
-.nav-left {
-    display: flex;
-    align-items: center;
+.logo-only {
+  justify-content: center;
 }
 
 .img_height {
-    width: 140px;
+  width: 190px;
+  max-width: 100%;
+  cursor: pointer;
 }
 
 .nav-center {
-    flex: 1;
-    display: flex;
-    justify-content: center;
-    align-items: center;
-}
-
-.navbar-nav {
-    list-style: none;
-    margin: 0;
-    padding: 0;
+  flex: 1;
+  display: flex;
+  justify-content: center;
 }
 
 .nav-item {
-    padding: 0 12px;
-    font-weight: 600;
+  margin: 0 10px;
 }
 
 .navbar-dark .nav-link {
-    color: #fff !important;
+  color: #fff !important;
+  font-weight: 600;
+  cursor: pointer;
 }
 
 .nav-link span {
-    position: relative;
-    padding-bottom: 6px;
-    cursor: pointer;
-    white-space: nowrap;
+  position: relative;
+  padding-bottom: 6px;
+  white-space: nowrap;
 }
 
-/* ================= UNDERLINE EFFECT ================= */
 .nav-link span::before,
 .nav-link span::after {
-    content: "";
-    position: absolute;
-    bottom: 0;
-    width: 3px;
-    height: 3px;
-    transition: 0.4s;
+  content: "";
+  position: absolute;
+  bottom: 0;
+  width: 0;
+  height: 2px;
+  background: var(--color-secondary);
+  transition: .4s;
 }
 
 .nav-link span::before {
-    right: 0;
+  left: 50%;
 }
 
 .nav-link span::after {
-    left: 0;
+  right: 50%;
 }
 
-.nav-link span:hover::before,
-.nav-link span:hover::after {
-    width: 50%;
-    height: 2px;
-    background: var(--color-secondary);
+.nav-link:hover span::before,
+.nav-link:hover span::after {
+  width: 50%;
 }
 
-.nav-link span:hover {
-    color: var(--color-secondary);
+.nav-link:hover {
+  color: var(--color-secondary) !important;
 }
 
 .nav-right {
-    display: flex;
-    align-items: center;
+  display: flex;
+  align-items: center;
 }
 
-/* ================= MOBILE ================= */
-@media (max-width: 768px) {
-
-    .navbar {
-        padding: 15px 20px;
-        flex-wrap: wrap;
-    }
-
-    .navbar-collapse {
-        width: 100%;
-        background: rgba(0, 0, 0, 0.85);
-        padding: 15px;
-        border-radius: 10px;
-        margin-top: 10px;
-    }
-
-    .nav-center {
-        flex-direction: column;
-        align-items: center;
-    }
-
-    .nav-item {
-        padding: 10px 0;
-    }
-
-    .nav-right {
-        justify-content: center;
-        margin-top: 15px;
-    }
+.navbar-toggler {
+  border: none;
+  box-shadow: none !important;
 }
 
+@media(max-width:991px){
 
-/* ================= UNDERLINE EFFECT ================= */
-.nav-link span {
-    position      : relative;
-    padding-bottom: 6px;
-    cursor        : pointer;
-    white-space   : nowrap;
+  .navbar{
+    padding:15px 20px;
+  }
+
+  .img_height{
+    width:160px;
+  }
+
+  .navbar-collapse{
+    margin-top:15px;
+    width:100%;
+    padding:20px;
+    border-radius:10px;
+  }
+
+  .nav-center{
+    flex-direction:column;
+    align-items:center;
+    width:100%;
+  }
+
+  .nav-item{
+    margin:8px 0;
+  }
+
+  .nav-link{
+    font-size:16px;
+  }
+
+  .nav-right{
+    justify-content:center;
+    width:100%;
+    margin-top:15px;
+  }
+
 }
 
-.nav-link span::before,
-.nav-link span::after {
-    content   : "";
-    position  : absolute;
-    bottom    : 0;
-    width     : 3px;
-    height    : 3px;
-    transition: 0.4s;
-}
+@media(max-width:576px){
 
-.nav-link span::before {
-    right: 0;
-}
+  .navbar{
+    padding:12px 15px;
+  }
 
-.nav-link span::after {
-    left: 0;
-}
+  .img_height{
+    width:140px;
+  }
 
-.nav-link span:hover::before,
-.nav-link span:hover::after {
-    width     : 50%;
-    height    : 2px;
-    background: var(--color-secondary);
-}
+  .navbar-collapse{
+    padding:15px;
+  }
 
-.nav-link span:hover {
-    color: #fff;
-}
+  .nav-link{
+    font-size:15px;
+  }
 
-/* ================= MOBILE ================= */
-@media (max-width: 768px) {
+  .quote-btn{
+    width:100%;
+    justify-content:center;
+  }
 
-    .nav-center {
-        flex-direction: column;
-        margin-top    : 10px;
-    }
-
-    .nav-right {
-        justify-content: center;
-        margin-top     : 10px;
-    }
-
-    .navbar {
-        flex-wrap: wrap;
-    }
-}
-
-// =========================================
-.underline-closing:after,
-.underline-closing:before {
-    position: absolute;
-    z-index : -1
-}
-
-.underline-closing:after {
-    content: "";
-    width  : 3px;
-    height : 3px;
-    bottom : 0;
-    left   : 0
-}
-
-.underline-closing:focus:after,
-.underline-closing:hover:after {
-    width : 50%;
-    height: 3px
-}
-
-.underline-closing:before {
-    content: "";
-    width  : 3px;
-    height : 3px;
-    bottom : 0;
-    right  : 0
-}
-
-.underline-closing:focus:before,
-.underline-closing:hover:before {
-    width : 50%;
-    height: 3px
-}
-
-span {
-    // font-size: 1.1em;
-    position       : relative;
-    z-index        : 2;
-    text-decoration: none;
-    padding        : 0px 0px 8px 0px;
-    white-space    : nowrap;
-    overflow       : hidden
-}
-
-span:after,
-span:before {
-    transition: all .5s ease 0s
-}
-
-span:focus:after,
-span:focus:before,
-span:hover:after,
-span:hover:before {
-    outline         : 0;
-    background-color: var(--color-secondary);
-    transition      : all 1s ease 0s
 }

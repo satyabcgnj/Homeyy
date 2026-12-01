@@ -1,22 +1,15 @@
-<section
-  id="hero"
-  [style.background-image]="'url(' + heroData.backgroundImage + ')'">
-
+<section id="hero" [style.background-image]="'url(' + heroData.backgroundImage + ')'">
   <div class="overlay"></div>
-
   <div class="container hero-content">
-    <h1 [innerHTML]="heroData.title"></h1>
-
-    <h5 class="sub_tag">
-      {{ heroData.description }}
-    </h5>
-
-    <div class="cta-group">
-      <button class="primary-btn">
-        {{ heroData.buttonText }}
-        <i class="fa-solid fa-arrow-right-long"></i>
-      </button>
+    <div class="hero-copy">
+      <h1 [innerHTML]="heroData.title"></h1>
+      <h5 class="sub_tag">{{ heroData.description }}</h5>
     </div>
+
+    <div class="hero-right">
+      <app-services-form class="hero-quote-card" [quoteSteps]="path_name"></app-services-form>
+    </div>
+
   </div>
 </section>
 
@@ -60,9 +53,7 @@
 
       <div class="about-content">
         <div class="feature-box" *ngFor="let item of aboutData.features">
-          <div class="icon">
-            <i [class]="item.icon"></i>
-          </div>
+          <div class="icon"><i [class]="item.icon"></i></div>
 
           <div class="text">
             <h4>{{ item.title }}</h4>
@@ -70,37 +61,15 @@
           </div>
         </div>
 
-        <div class="bottom-section">
-          <button class="quote-btn">
-            <span>{{ aboutData.buttonText }}</span>
-            <i class="corner top-left"></i>
-            <i class="corner bottom-right"></i>
-          </button>
-
-          <div class="call-box">
-            <div class="call-icon">
-              <i class="fa-solid fa-phone"></i>
-            </div>
-
-            <div>
-              <span>Call Us Now:</span>
-              <h5>{{ aboutData.phone }}</h5>
-            </div>
-          </div>
-        </div>
-
       </div>
     </div>
   </div>
 </section>
-
 <!-- *\----------------------------- stats ------------------------------------\* -->
 <section class="stats">
   <div class="stat" *ngFor="let stat of statsData">
     <stats-form [target]="stat.target" [suffix]="stat.suffix">
-
       <div title>{{ stat.title }}</div>
-
     </stats-form>
   </div>
 </section>
@@ -109,7 +78,6 @@
 
 <section id="services" *ngIf="servicesData">
   <div class="container">
-
     <div class="services-top">
       <div class="left-content">
         <span class="tag">{{ servicesData.tag }}</span>
@@ -120,11 +88,6 @@
         <p class="desc">
           {{ servicesData.description }}
         </p>
-
-        <a href="#">
-          {{ servicesData.buttonText }}
-          <i class="fa-solid fa-arrow-up-right-from-square"></i>
-        </a>
       </div>
     </div>
 
@@ -132,43 +95,33 @@
       <div class="service-card" *ngFor="let item of servicesData.services">
         <div class="service-image">
           <img [src]="item.image" [alt]="item.title">
-
           <div class="service-icon">
             <i [class]="item.icon"></i>
           </div>
         </div>
-
         <div class="service-content">
           <h3>{{ item.title }}</h3>
           <p>{{ item.description }}</p>
-
-          <a href="#">
-            Learn More
-            <i class="fa-solid fa-arrow-up-right-from-square"></i>
-          </a>
         </div>
       </div>
     </div>
-
   </div>
 </section>
+
 
 <!-- *\----------------------------- marquee-container ------------------------------------\* -->
 
 <div class="marquee-container">
   <div class="marquee-track">
     <div class="marquee-content">
-
       <span class="item" *ngFor="let item of marqueeData">
         <i [class]="item.icon"></i>
         <span>{{ item.title }}</span>
       </span>
-
       <span class="item" *ngFor="let item of marqueeData">
         <i [class]="item.icon"></i>
         <span>{{ item.title }}</span>
       </span>
-
     </div>
   </div>
 </div>
@@ -176,9 +129,7 @@
 <!-- *\----------------------------- services-container ------------------------------------\* -->
 
 <section class="services-container">
-
   <div class="container">
-
     <div class="services-top">
       <div class="left-content">
         <span class="tag">{{ sliderData.tag }}</span>
@@ -187,20 +138,15 @@
     </div>
 
     <div class="slider-wrapper">
-
       <div class="slider-track" [style.transform]="'translateX(-' + currentIndex * 25 + '%)'">
-
         <div class="service-card" *ngFor="let service of sliderData.services">
-
           <div class="image-wrapper">
             <img [src]="service.img" [alt]="service.title">
           </div>
 
           <div class="card-footer">
-
             <div class="footer-main-row">
               <span class="service-title">{{ service.title }}</span>
-
               <button class="arrow-btn">
                 <span class="arrow-icon">↗</span>
               </button>
@@ -208,22 +154,17 @@
 
             <div class="footer-expanded-content">
               <p class="description">{{ service.desc }}</p>
-              <a href="#" class="learn-more">Learn More</a>
             </div>
-
           </div>
         </div>
-
       </div>
     </div>
-
   </div>
 </section>
 
 <!-- *\----------------------------- table-wrapper ------------------------------------\* -->
 <div class="table-wrapper">
   <div class="container">
-
     <div class="services-top">
       <div class="left-content">
         <span class="tag">{{ comparisonData.tag }}</span>
@@ -239,20 +180,11 @@
           <th class="green">✓ Homeyy</th>
         </tr>
       </thead>
-
       <tbody>
         <tr *ngFor="let item of comparisonData.features">
-          <td class="blue_check">
-            <span>{{ item.feature }}</span>
-          </td>
-
-          <td class="cross">
-            <span>{{ item.others }}</span>
-          </td>
-
-          <td class="check">
-            <span>{{ item.homeyy }}</span>
-          </td>
+          <td class="blue_check"><span>{{ item.feature }}</span></td>
+          <td class="cross"> <span>{{ item.others }}</span> </td>
+          <td class="check"><span>{{ item.homeyy }}</span></td>
         </tr>
       </tbody>
     </table>
@@ -266,38 +198,24 @@
 
     <div class="testimonial-left">
       <span class="tag">{{ testimonialData.tag }}</span>
-
-      <h2 class="title">
-        {{ testimonialData.titleLine1 }}
-        <br>
-        {{ testimonialData.titleLine2 }}
-      </h2>
-
-      <p class="desc">
-        {{ testimonialData.description }}
-      </p>
+      <h2 class="title">{{ testimonialData.titleLine1 }} <br> {{ testimonialData.titleLine2 }}</h2>
+      <p class="desc"> {{ testimonialData.description }} </p>
     </div>
 
     <div class="testimonial-right">
       <div class="testimonial-slider" [style.transform]="'translateX(-' + currentIndex * 100 + '%)'">
-
         <div class="testimonial-card" *ngFor="let item of testimonialData.reviews">
-
           <div class="stars">★★★★★</div>
 
-          <blockquote>
-            "{{ item.review }}"
-          </blockquote>
+          <blockquote>"{{ item.review }}"</blockquote>
 
           <div class="client-info">
             <img [src]="item.image" [alt]="item.name">
-
             <div>
               <h4>{{ item.name }}</h4>
               <span>{{ item.location }}</span>
             </div>
           </div>
-
         </div>
       </div>
 
@@ -306,9 +224,6 @@
           [class.active]="i === currentIndex" (click)="currentIndex = i">
         </span>
       </div>
-
     </div>
   </div>
 </section>
-
-<app-contact-form></app-contact-form>

@@ -8,110 +8,140 @@
     <div class="content">
 
       <div class="left">
+        <form [formGroup]="quoteForm" (ngSubmit)="submitForm()" novalidate>
 
-        <div *ngIf="step === 1">
-          <h2>Get Free Quotes on <br> New, Affordable Roofing</h2>
-          <p>The fastest way to compare roofing prices. Get a free quote on new roofing for your home.</p>
-          <label>Zip Code</label>
-          <div class="input-group">
-            <input [(ngModel)]="form.zip" placeholder="Enter Zip Code">
-            <button (click)="nextStep()">➤</button>
+          <ng-container [ngSwitch]="activeStep?.type">
+
+            <!-- ================= INTRO STEP ================= -->
+            <div class="intro-step" *ngSwitchCase="'intro'">
+              <h2 class="capitalize">{{ activeStep?.title }}</h2>
+              <p>{{ activeStep?.subtitle }}</p>
+
+              <label>Zip Code</label>
+              <div class="input-group">
+                <input type="text" formControlName="zip" maxlength="10" placeholder="Enter Zip Code"
+                  [class.is-invalid]="isInvalid('zip')" (keydown.enter)="$event.preventDefault(); nextStep()">
+                <button type="button" (click)="nextStep()"> ➤ </button>
+              </div>
+
+              <div class="error-text" *ngIf="getError('zip') as error">{{ error }}</div>
+            </div>
+
+            <!-- ================= QUESTION STEP ================= -->
+            <div class="question-step" *ngSwitchCase="'buttons'">
+              <h2>{{ activeStep?.title }}</h2>
+
+              <div class="options full">
+                <button type="button" *ngFor="let option of activeStep?.options"
+                  (click)="selectOption(activeStep?.field, option)">{{ option }}</button>
+              </div>
+
+              <div class="error-text" *ngIf="getError(activeStep?.field || '', 'An option') as error">
+                {{ error }}
+              </div>
+            </div>
+
+            <!-- ================= NAME STEP ================= -->
+            <div class="form-step" *ngSwitchCase="'form'">
+              <h2>{{ activeStep?.title }}</h2>
+
+              <ng-container *ngTemplateOutlet="textFields"></ng-container>
+
+              <button type="button" class="primary-btn" (click)="nextStep()">Continue</button>
+            </div>
+
+            <!-- ================= LOCATION STEP ================= -->
+            <div class="form-step" *ngSwitchCase="'location'">
+              <h2>{{ activeStep?.title }}</h2>
+
+              <ng-container *ngTemplateOutlet="textFields"></ng-container>
+
+              <ng-container
+                *ngTemplateOutlet="optionGrid; context: { field: 'purchaseTimeFrame', label: 'Purchase Time Frame', optional: true }">
+              </ng-container>
+
+              <button type="button" class="primary-btn" (click)="nextStep()">Continue</button>
+            </div>
+
+            <!-- ================= CONTACT STEP ================= -->
+            <div class="form-step" *ngSwitchCase="'contact'">
+              <h2>{{ activeStep?.title }}</h2>
+
+              <div class="form-group">
+                <label>Mobile Number</label>
+                <input type="tel" placeholder="(XXX) XXX-XXXX" formControlName="phone" maxlength="14"
+                  [class.is-invalid]="isInvalid('phone')">
+                <div class="error-text" *ngIf="getError('phone') as error">{{ error }}</div>
+              </div>
+
+              <ng-container
+                *ngTemplateOutlet="optionGrid; context: { field: 'bestTimeToCall', label: 'Best Time To Call' }">
+              </ng-container>
+
+              <div class="form-group">
+                <label>Email Address</label>
+                <input type="email" placeholder="Enter Email" formControlName="email"
+                  [class.is-invalid]="isInvalid('email')">
+                <div class="error-text" *ngIf="getError('email') as error">{{ error }}</div>
+              </div>
+
+              <p class="disclaimer">
+                By clicking Get a quote today - no obligation!, you agree to the Terms of Service and Privacy Policy of
+                home-improvements.co, as well as Angi's Terms and Privacy Policy. You authorize home-improvements.co,
+                its partners, and its service professionals, or parties acting on their behalf, and Angi and its
+                service professionals, or parties acting on their behalf, to call and send text messages to the phone
+                number you provided using automated technology and prerecorded messages for marketing purposes,
+                including communications regarding my project and future projects. Reply STOP to opt out, HELP for
+                help. Message frequency varies. Msg & data rates may apply. By giving your authorization, you are not
+                obliged to purchase any products or services, and you understand that you may revoke your consent at
+                any time. For California residents, please refer to our CCPA privacy notice.
+              </p>
+
+              <button type="submit" class="primary-btn">Get A Quote Today</button>
+            </div>
+
+          </ng-container>
+
+          <!-- Text inputs described by the active step -->
+          <ng-template #textFields>
+            <div class="form-group" *ngFor="let field of activeStep?.fields">
+              <label>{{ field.label }}</label>
+              <input [type]="field.type" [placeholder]="field.placeholder" [formControlName]="field.key"
+                [class.is-invalid]="isInvalid(field.key)">
+              <div class="error-text" *ngIf="getError(field.key, field.label) as error">{{ error }}</div>
+            </div>
+          </ng-template>
+
+          <!-- Option buttons of the active step, bound to a single control -->
+          <ng-template #optionGrid let-field="field" let-label="label" let-optional="optional">
+            <div class="form-group">
+              <label>{{ label }} <span class="optional" *ngIf="optional">(optional)</span></label>
+              <div class="options grid">
+                <button type="button" class="option-btn" *ngFor="let option of activeStep?.options"
+                  [class.active]="quoteForm.value[field] === option" (click)="setValue(field, option)">
+                  {{ option }}
+                </button>
+              </div>
+              <div class="error-text" *ngIf="getError(field) as error">{{ error }}</div>
+            </div>
+          </ng-template>
+
+          <div class="back-btn-wrap" *ngIf="step > 1">
+            <button type="button" class="back-btn" (click)="previousStep()">
+              ❮ Go Back
+            </button>
           </div>
-        </div>
 
-        <div *ngIf="step === 2">
-          <h2>What do you need help with?</h2>
-          <div class="options full">
-            <button (click)="select('Install')">Roof Install</button>
-            <button (click)="select('Replace')">Roof Replace</button>
-            <button (click)="select('Repair')">Roof Repair</button>
-          </div>
-        </div>
-
-        <div *ngIf="step === 3">
-          <h2>What type of roofing do you need?</h2>
-          <div class="options full">
-            <button (click)="select('Urgent')">Asphalt Shingle</button>
-            <button (click)="select('Later')">Cedar Shake</button>
-            <button (click)="select('Later')">Metal</button>
-            <button (click)="select('Later')">Tar</button>
-            <button (click)="select('Later')">Tile</button>
-            <button (click)="select('Later')">Natural Slate</button>
-          </div>
-        </div>
-
-
-        <div *ngIf="step === 4">
-          <h2>How soon do you want to start?</h2>
-          <div class="options full">
-            <button (click)="select('Urgent')">Immediately</button>
-            <button (click)="select('Later')">Within 6 months</button>
-            <button (click)="select('Later')">Not sure</button>
-          </div>
-        </div>
-
-
-        <div *ngIf="step === 5">
-          <h2>Do you own your home?</h2>
-          <div class="options full">
-            <button (click)="select('Urgent')">Yes</button>
-            <button (click)="select('Later')">No</button>
-          </div>
-        </div>
-
-        <div *ngIf="step === 6" class="step form-step">
-          <h2>You're almost there!</h2>
-          <div class="form-group">
-            <label>First Name</label>
-            <input type="text" [(ngModel)]="form.firstName" placeholder="Enter first name">
-          </div>
-
-          <div class="form-group">
-            <label>Last Name</label>
-            <input type="text" [(ngModel)]="form.lastName" placeholder="Enter last name">
-          </div>
-          <button class="next-btn" (click)="submitForm()">Next</button>
-        </div>
-
-
-          <div *ngIf="step === 7" class="step form-step">
-          <h2>Contact Details</h2>
-          <div class="form-group">
-            <label>Address</label>
-            <input type="text" [(ngModel)]="form.address" placeholder="Enter address">
-          </div>
-
-          <div class="form-group">
-            <label>zipcode</label>
-            <input type="text" [(ngModel)]="form.zipcode" placeholder="Enter zipcode">
-          </div>
-
-          <div class="form-group">
-            <label>Email</label>
-            <input type="text" [(ngModel)]="form.email" placeholder="Enter Email">
-          </div>
-
-          <button class="next-btn" (click)="submit_Form()">Next</button>
-        </div>
-
-        <div *ngIf="step === 8" class="final">
-          <h2>Thank You 🎉</h2>
-          <p>We’ll connect you with contractors shortly.</p>
-        </div>
-
+        </form>
       </div>
 
       <div class="right">
         <div class="hero_popup_image">
 
-          <img src="../../../../assets/images/services/image_shape.png" class="radius_shape">
+          <img src="assets/images/services/image_shape.png" class="radius_shape" alt="">
 
           <div class="popup_image">
-            <picture>
-              <source 
-                type="image/webp">
-              <img [src]="imageUrl" alt="Roofing">
-            </picture>
+            <img [src]="imageUrl" [alt]="path_name">
           </div>
 
         </div>
@@ -121,3 +151,38 @@
   </div>
 </section>
 
+
+<section class="flooring-steps">
+  <div class="container">
+
+    <h2 class="section-title">
+      3 Easy Steps To Saving Big on New <span class="service-name">{{ service_name }}</span> :
+    </h2>
+
+    <div class="steps-wrapper">
+
+      <div class="step-card" *ngFor="let item of howItWorks">
+        <span class="step-number">{{ item.number }}</span>
+
+        <div class="icon-circle">
+          <img [src]="item.icon" [alt]="item.alt">
+        </div>
+
+        <p>{{ item.text }}</p>
+      </div>
+
+    </div>
+
+    <div class="disclaimer">
+      <strong>Home Services Campaign Disclaimer:</strong>
+      home-improvements.co is a free service to assist homeowners in connecting
+      with local service providers. All contractors/providers are independent
+      and home-improvements.co does not warrant or guarantee any work
+      performed. It is the responsibility of the homeowner to verify that the
+      hired contractor furnishes the necessary license required
+      for the work being performed. All persons depicted in a photo or video
+      are actors or models and not contractors listed on home-improvements.co.
+    </div>
+
+  </div>
+</section>
